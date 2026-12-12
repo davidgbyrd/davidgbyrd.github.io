@@ -1,0 +1,10 @@
+title: David G. Byrd
+description: Utah legislation and policy essays by David G. Byrd, with full version history.
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - HOW-TO-UPDATE.md
