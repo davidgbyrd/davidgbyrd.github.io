@@ -16,7 +16,7 @@ Meanwhile the Legislature appropriates tens of billions of dollars a year with n
 
 ## What the bill does
 
-The bill bars any public official, including legislators, from being paid to influence a government decision. Proving a violation needs only three facts: the person's office, the payment, and the act. No proof of a corrupt agreement is required.
+The bill bars any public official, including legislators, from being paid to influence a government decision. Proving a violation needs only three facts: the person's office, the payment, and the act. No proof of a corrupt agreement is required, because the bill works the way conflict-of-interest and recusal rules do: the official has to stay out of the decision, so the bargain never needs to be proved. Where there is proof of an agreement, it is still strong evidence of intent.
 
 It does five things:
 
