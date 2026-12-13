@@ -73,7 +73,7 @@ That is limited government and local control written into statute, and it protec
 
 ## How this version was tested
 
-Version 1.0 was reviewed by a panel of AI reviewers, each assigned to read the bill the way a specialist on the other side would: bond counsel, a land title lawyer, a tax increment consultant, a lobbyist, a constitutional litigator, a developer's compliance officer, a political strategist and a fiscal analyst. Their job was to find ways around the bill. Version 2.0 is the result. The citations to existing Utah law were then checked against the current code on December 12, 2026. The [change log](CHANGELOG.md) describes what changed and why.
+Version 1.0 was reviewed by an AI red team, with each reviewer assigned to read the bill the way a specialist on the other side would: bond counsel, a land title lawyer, a tax increment consultant, a lobbyist, a constitutional litigator, a developer's compliance officer, a political strategist and a fiscal analyst. Their job was to find ways around the bill. Version 2.0 is the result. The citations to existing Utah law were then checked against the current code on December 12, 2026. The [change log](CHANGELOG.md) describes what changed and why.
 
 ## Sources
 

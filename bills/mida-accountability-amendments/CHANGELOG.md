@@ -10,7 +10,7 @@ This page records each version of the bill, what changed, and why.
 
 ## v2.0 — December 12, 2026
 
-A full redraft. Version 1.0 was put through an adversarial review: a panel of AI reviewers, each assigned to read the bill the way a specialist on the other side would (bond counsel, a land title lawyer, a tax increment consultant, a lobbyist, a constitutional litigator, a developer's compliance officer, a political strategist and a fiscal analyst). The review produced 27 findings. Nearly every fix was then attacked a second time before it went into the text. This entry explains what changed and why.
+A full redraft. Version 1.0 was put through an adversarial review by an AI red team, with each reviewer assigned to read the bill the way a specialist on the other side would (bond counsel, a land title lawyer, a tax increment consultant, a lobbyist, a constitutional litigator, a developer's compliance officer, a political strategist and a fiscal analyst). The review produced 27 findings. Nearly every fix was then attacked a second time before it went into the text. The net effect: the limits are harder to avoid, each local government controls its own share, and the terms are public before anyone votes. This entry explains what changed and why.
 
 **What the bill covers**
 
@@ -36,9 +36,9 @@ A full redraft. Version 1.0 was put through an adversarial review: a panel of AI
 **Who decides, and in public**
 
 - **The governance rules reach every body that decides, not only the authority's board.** A developer may apply and negotiate but may not sit on, staff or appoint the deciding body. The lobbyist bar now looks back two years and covers a lobbying firm's partners. A sitting official who is affected has 90 days to make a clean break or leave the seat.
-- **Recusal has definitions.** Version 1.0 required conflicted members to step aside without saying what a conflict was or what happens to a quorum.
-- **Terms are public before the vote.** Financing terms are posted 30 days ahead, a confidentiality claim cannot keep the amount or the recipient secret, and a developer must disclose who actually owns it.
-- **The state auditor selects the auditor** for the authority and its related entities.
+- **Recusal has definitions.** Version 1.0 required conflicted members to step aside without saying what a conflict was or what happens to a quorum. Version 2.0 defines both, so a conflicted member cannot keep voting by arguing the rule is unclear.
+- **Terms are public before the vote.** Financing terms are posted 30 days ahead, a confidentiality claim cannot keep the amount or the recipient secret, and a developer must disclose who actually owns it, so residents and the governments voting can read the deal before it is approved.
+- **The state auditor selects the auditor** for the authority and its related entities, so the authority does not choose who audits it.
 
 **How it applies**
 
