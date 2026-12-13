@@ -11,9 +11,9 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 ### MIDA Accountability Amendments: version 2.1
 
-**What was revised.** The rule for a facility that serves both a military installation and other land. The exception for a small off-base share is narrower (under 10% and under $1,000,000), the share is measured by both capacity and actual use, it is measured again every five years and before any expansion, and the exception no longer applies to money raised from an off-base project area.
+**What was revised.** One rule: what happens when something like a road or a water line serves both a military base and the private land next to it. Before, the private part could skip the bill's limits if it was less than 20% of the use. Now it can skip them only if it is less than 10% and costs less than $1 million. The private part is checked again every five years and before anything new is hooked up, and money raised from private development never gets the pass.
 
-**Why.** A percentage alone says nothing about dollars, and a share measured once can grow later. The exception is meant only for truly incidental use.
+**Why.** 19% of a $100 million project is $19 million of public money with no limits on it. And a private part that starts small can grow once the land around it is built out. The pass is for small overlaps only, like a base road that a few neighbors also drive on.
 
 [Full change log](/bills/mida-accountability-amendments/CHANGELOG.html)
 

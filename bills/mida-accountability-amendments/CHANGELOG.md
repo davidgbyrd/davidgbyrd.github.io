@@ -10,17 +10,17 @@ This page records each version of the bill, what changed, and why.
 
 ## v2.1 — December 12, 2026
 
-One subsection changed: the rule for a facility that serves both a military installation and other land (Subsection 63H-1-905(7)(f)).
+One rule changed: what happens when something like a road or a water line serves both a military base and the private land next to it (Subsection 63H-1-905(7)(f)).
 
 **What changed**
 
-- **The small-share exception is smaller.** Version 2.0 left a shared facility outside the limits when less than 20% of its use was off-base. Now the off-base share must be under 10% and under $1,000,000.
-- **The share is measured two ways,** by what the facility is built to carry and by how it is actually used, and the larger number controls.
-- **A piece that serves only off-base land counts as its own facility.**
-- **The share is measured again** every five years and before any new connection or expansion, and each measurement is posted.
-- **The exception never applies to money raised from an off-base project area.** That money is always subject to the limits.
+- **The pass is smaller.** In version 2.0 the private part could skip the bill's limits if it was less than 20% of the use. Now it must be less than 10% and cost less than $1 million.
+- **The private part is measured two ways:** by how much the thing is built to handle and by how much it is actually used. The bigger number counts.
+- **A piece that serves only private land is counted by itself.** It cannot hide inside a larger base project.
+- **It is checked again** every five years and before anything new is hooked up or added, and each check is posted online.
+- **Money raised from private development never gets the pass.** It always follows the limits.
 
-**Why.** A percentage alone says nothing about dollars: a small share of a very large facility can still be a large public subsidy, and a share measured once can grow afterward. The exception is meant for truly incidental use, and the text now says so.
+**Why.** 19% of a $100 million project is $19 million of public money with no limits on it. And a private part that starts small can grow once the land around it is built out. The pass is for small overlaps only, like a base road that a few neighbors also drive on.
 
 ## v2.0 — December 12, 2026
 
