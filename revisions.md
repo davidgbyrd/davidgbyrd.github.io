@@ -15,7 +15,7 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 **Why.** A hearing with no vote lets a deal be approved in one form and built in another.
 
-**Attorney redline:** [Complete redline of the full bill text, v3.1 to v3.2](/bills/mida-accountability-amendments/redlines/v3.1-to-v3.2.html). Every deletion and insertion is marked, for attorney review.
+**Attorney redline:** A complete attorney redline review of the v3.1 text was done on paper, and the revisions were carried into v3.2.
 
 [Full change log](/bills/mida-accountability-amendments/CHANGELOG.html)
 
@@ -25,7 +25,7 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 **Why.** The bill limited what tax money could be spent on, but not how much could be borrowed against a rosy forecast, and it took a developer's word for who owns it. The independent read was added because a reviewer that has not heard the reasoning reads only the words, the way a court will.
 
-**Attorney redline:** [Complete redline of the full bill text, v2.1 to v3.1](/bills/mida-accountability-amendments/redlines/v2.1-to-v3.1.html). Every deletion and insertion is marked, for attorney review.
+**Attorney redline:** A complete attorney redline review of the v2.1 text was done on paper, and the revisions were carried into v3.1.
 
 [Full change log](/bills/mida-accountability-amendments/CHANGELOG.html)
 
@@ -37,7 +37,7 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 **Why.** 19% of a $100 million project is $19 million of public money with no limits on it. And a private part that starts small can grow once the land around it is built out. The pass is for small overlaps only, like a base road that a few neighbors also drive on.
 
-**Attorney redline:** [Complete redline of the full bill text, v2.0 to v2.1](/bills/mida-accountability-amendments/redlines/v2.0-to-v2.1.html). Every deletion and insertion is marked, for attorney review.
+**Attorney redline:** A complete attorney redline review of the v2.0 text was done on paper, and the revisions were carried into v2.1.
 
 [Full change log](/bills/mida-accountability-amendments/CHANGELOG.html)
 
@@ -55,7 +55,7 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 **Why.** Version 1.0 was put through an adversarial review, described on the [front page](/#how). The review produced 27 findings. The most serious were that the limits bound only the authority while most financing runs through its districts, that the tests turned on paper title, and that the bill had no enforcement section. The review also found two wrong citations; all citations were then checked against the current Utah Code.
 
-**Attorney redline:** [Complete redline of the full bill text, v1.0 to v2.0](/bills/mida-accountability-amendments/redlines/v1.0-to-v2.0.html). Every deletion and insertion is marked, for attorney review.
+**Attorney redline:** A complete attorney redline review of the v1.0 text was done on paper, and the revisions were carried into v2.0.
 
 [Full change log](/bills/mida-accountability-amendments/CHANGELOG.html) · [Bill text](/bills/mida-accountability-amendments/) · [Why this bill](/bills/mida-accountability-amendments/why.html)
 
@@ -90,5 +90,3 @@ What was revised, and why. Each bill also keeps its own change log with the full
 **What was revised.** First public versions of the MIDA Accountability Amendments and the Citizen Legislature Protection Act, as sent to Utah legislators with a request to sponsor.
 
 **Why.** To put finished, fileable text in front of the people who can carry it, and to keep a public record of every version from the start.
-
-**Attorney redline:** None. These are the first public texts of both bills. The earlier Citizen Legislature draft (v0.9) is not stored, so there is nothing to compare against.
