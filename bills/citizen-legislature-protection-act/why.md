@@ -10,9 +10,7 @@ title: Why the Citizen Legislature Protection Act
 
 Utah runs on a part-time, citizen Legislature. That is a strength: legislators keep real jobs and stay connected to the people they represent. It is also the gap. A legislator can be on the payroll of a company that wants a state contract, and nothing in current law clearly stops them from helping it get one.
 
-Utah's bribery laws require proof of a corrupt agreement — a deal to trade an official act for a payment. That is almost never provable when the official is simply on the payer's payroll. No one writes the bargain down.
-
-The gap is easiest to see with a contractor. Suppose a company pays a sitting legislator as a consultant, and the legislator then helps that company pursue a state grant. To charge bribery, a prosecutor must prove the money was paid in exchange for the official act. The contract supplies a ready answer: the money was for consulting. Unless someone wrote the real bargain down, the corruption charge fails, and what is left are whatever paperwork crimes were committed along the way. That is an absurd result. This bill removes that answer. Pay for influence is unlawful whatever the arrangement is called.
+Utah's bribery laws require proof of a corrupt agreement: a deal to trade an official act for a payment. The gap is easiest to see with a contractor. Suppose a company pays a sitting legislator as a consultant, and the legislator then helps that company pursue a state grant. The contract supplies a ready answer: the money was for consulting. Unless someone wrote the real bargain down, the corruption charge fails, and what is left are whatever paperwork crimes were committed along the way. That is an absurd result. This bill removes that answer. Pay for influence is unlawful whatever the arrangement is called.
 
 Meanwhile the Legislature appropriates tens of billions of dollars a year with no independent oversight of its own members. The only check is members disclosing and policing themselves, and public trust in that check is gone.
 
