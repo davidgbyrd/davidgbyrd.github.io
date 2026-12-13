@@ -8,6 +8,22 @@ title: Change log — MIDA Accountability Amendments
 
 This page records each version of the bill, what changed, and why.
 
+## v3.3 — December 13, 2026
+
+The parts of the bill that were new in versions 3.1 and 3.2 were put through the same adversarial review as the rest, and the repairs were then tested a second time. This version carries those repairs. Nothing here changes what the bill sets out to do.
+
+- **A bond notice cannot run out before the vote.** A broken conflict-of-interest or public-posting rule can be raised against a bond for 30 days after notice. The notice could be posted early, so the 30 days could end before the board voted. Now the 30 days cannot start before the last vote that approves the bond. If a rule is broken after that vote, there are 30 days from the day the bond is issued, except against an outside buyer who paid for it.
+- **Each local government has its own starting point.** Whether a deal has changed enough to need a new vote is measured, for each local government, from the last proposal it held a hearing on and voted on. One government's later vote no longer resets the measure for the others. Every later posting must list each change since the first.
+- **What happens to the money of a local government that has not voted again.** After a big change, its taxes cannot back anything new, can pay no more than its proportionate share of other costs, and the rest goes back to it each year. Its share of older debt is set aside when new debt is tested, so one government that declines shrinks later phases and does not block them.
+- **Promised public improvements are tracked one by one.** The independent analysis must list each item, the public money for it, who will own it and the year it will be finished. Dropping an item, delaying it more than 12 months, attaching a new condition, or cutting its money by more than 10% needs a new vote. Finishing the item as described for less does not.
+- **Debt a developer holds.** Raising the interest rate above the rate the analysis states needs a new vote. After a big change, money not yet advanced or paid to a developer waits for that vote.
+- **Land that stops being military land.** The governor's approval now also covers a bond whose proceeds are spent on or for that land, and a later amendment that raises the amount or changes who is paid, what for, or for how long. One request can cover a described group of agreements, so ordinary construction contracts do not each need their own.
+- **Paying for land that comes with infrastructure.** Land the developer already had to dedicate is not paid for. An engineer must state in writing, before the transfer, that the land is no larger than the improvement needs. The land payment cannot be more than the construction amount, and it is certified and counted once like every other cost.
+- **Spending an approved bond.** Payments to a developer from a bond the governor approved stay under a stated ceiling for that developer, counted together and including payments routed through someone else.
+- **Smaller repairs.** A paid manager of a MIDA-owned commercial building is treated as using it for tax purposes. A board member with a stake in a bidder steps aside. A missed mailing can no longer keep land classified as military indefinitely. Audit and report costs outside the 5% cap are limited to actual cost. The borrowing pause cannot be avoided by alternating weak and strong years. A seasonal garage is judged on its real use after its first full season.
+
+**Why.** The two earlier versions were written quickly and had not been tested. Testing found that several of the new rules could be stepped around by timing, by relabeling money, or by describing a project loosely at the start.
+
 ## Section-by-Section Analysis added — December 13, 2026
 
 - A new [page](analysis.md) walks through version 3.2 one section at a time, with a short example for each. The bill text did not change.

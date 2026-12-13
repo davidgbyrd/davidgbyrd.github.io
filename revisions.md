@@ -29,6 +29,14 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 [Full change log](/bills/citizen-legislature-protection-act/CHANGELOG.html)
 
+### MIDA Accountability Amendments: version 3.3
+
+**What was revised.** The rules added in versions 3.1 and 3.2 were tested by the red team and repaired. The 30 days to challenge a bond can no longer run out before the board votes. Each local government's right to a new vote is measured from its own last vote, and the money of one that has not voted again cannot back anything new. Promised public improvements are tracked item by item. The governor's approval on land that stops being military land covers bonds spent on that land and later amendments. Land that comes with infrastructure is paid for only when the developer was not already required to hand it over, and never for more than the construction amount.
+
+**Why.** Several of the new rules could be stepped around by timing, by relabeling money, or by describing a project loosely at the start.
+
+[Full change log](/bills/mida-accountability-amendments/CHANGELOG.html)
+
 ### MIDA Accountability Amendments: version 3.2
 
 **What was revised.** If a deal changes in a way that costs the public more or gives the public less after the local governments have voted, each one must vote again before its taxes can back anything not yet signed. Changes that only help the public do not need a new vote. Separately, every new bond or agreement that uses public money from land that has stopped being military land needs the governor's written approval, whatever its size.
