@@ -7,6 +7,16 @@ permalink: /revisions/
 
 What was revised, and why. Each bill also keeps its own change log with the full detail.
 
+## December 13, 2026
+
+### MIDA Accountability Amendments: version 3.1
+
+**What was revised.** Three things were added. New debt must be backed by property that is already built and on the tax roll, not by forecasts. MIDA must post actual revenue next to the forecast every year, and new borrowing stops if revenue falls well short. A developer's list of owners is signed under oath and checked against the company's records, and hiding a public official who has a stake means paying the money back and a five-year ban. Benefits for service members at a developer's property, the way the 20 years are counted, and the penalty for a false ownership list were repaired. Then a separate reviewer read the finished bill cold, and about a dozen places where the wording fell short of the intent were fixed, including the test for public infrastructure, the window to challenge a bond, and enforcement of a developer's repayment promise.
+
+**Why.** The bill limited what tax money could be spent on, but not how much could be borrowed against a rosy forecast, and it took a developer's word for who owns it. The independent read was added because a reviewer that has not heard the reasoning reads only the words, the way a court will.
+
+[Full change log](/bills/mida-accountability-amendments/CHANGELOG.html)
+
 ## December 12, 2026
 
 ### MIDA Accountability Amendments: version 2.1

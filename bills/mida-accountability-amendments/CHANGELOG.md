@@ -8,6 +8,44 @@ title: Change log — MIDA Accountability Amendments
 
 This page records each version of the bill, what changed, and why.
 
+## v3.1 — December 13, 2026
+
+This is the first public version since 2.1. Version 3.0 was a private draft, so its changes are listed here too.
+
+**What was added (from 3.0)**
+
+Each of these was attacked by the review panel, fixed, and attacked again.
+
+- **No borrowing against buildings that don't exist yet.** New debt backed by property taxes must be covered 1.25 times by taxes from property that is already on the tax roll. Forecasts do not count. A building under construction counts only for the part already built, at the value the county assessor has already put on it.
+- **A bad-case forecast and a yearly report card.** The independent analysis must show what happens if everything takes one and a half times as long and is worth 25% less. After that, MIDA posts actual tax revenue next to the forecast every year.
+- **Ownership statements are checked.** A developer already had to list who owns it. Now the chief executive signs that list under oath, every large owner signs too, and the yearly audit compares the list with the company's own records. Above $5 million, the auditor reports first and the developer pays for the check. The list must say plainly when an owner is a public official or an official's relative, and which office.
+
+**What was repaired (from 3.0)**
+
+- **Hiding an official now has a price that sticks.** A company that knew, or never asked, repays the public money it got while the person was hidden, with interest, and is barred from public financing for five years. A court can order it, and it cannot be quietly settled away.
+- **Service members' benefits.** The bill allowed benefits for service members and veterans but also barred paying a developer, so a discounted room at a developer's hotel was unclear. Now it is allowed: MIDA pays after the stay, at no more than the lowest price anyone else paid for that date, and not for memberships or dues.
+- **The 20-year clock.** It is now counted in tax years. For private land next to a base it starts when that land first pays, and never later than five years after the project area was created. Years that have already passed count. Land cannot get a fresh 20 years by changing hands or moving to a different project area.
+
+**Repairs from an independent read (new in 3.1)**
+
+After 3.0 was drafted, a separate reviewer that had not seen any of the earlier work read the whole bill cold. It found places where the words did not do what the bill meant. The fixes are short. They have not yet been attacked by the review panel.
+
+- **Every kind of project must pass the public-infrastructure test.** A road or a park has to meet the same ownership and public-access conditions as anything else. The name alone is not enough.
+- **Real bases are protected.** The bill listed facts that do not make land military, such as MIDA leasing it. It now says those facts alone do not, so base land leased to MIDA is not ruled out by accident.
+- **Bidders are not developers.** A company no longer becomes a "project participant" just by bidding on a public contract.
+- **Shared garages.** A parking garage that mostly serves a resort's lifts, hotel and shops together is treated as part of the resort, even if no single one of them accounts for half the cars.
+- **Challenging a bond.** The 30-day window to challenge a bond now runs only from a full notice under this bill. If no notice is posted, older deadlines in other laws do not cut the challenge off. A broken meeting rule makes a vote open to challenge instead of automatically void.
+- **The repayment promise can be enforced.** A developer that takes public money makes yearly commitments and repays if it misses them. The enforcement section now names that claim, who can be sued, the deadline, and where the money goes.
+- **The borrowing freeze works forward, not backward.** If revenue comes in under 80% of the forecast for a year, MIDA cannot borrow against property taxes in the gap between the end of the next year and the posting of that year's numbers. A second year under 80% keeps the freeze on until there is a new analysis and the local governments vote again. No bond is undone after it is sold.
+- **Balloon payments count.** A debt is tested at its real yearly payments whenever those are higher than a level-payment figure. A floating-rate debt with no ceiling, or a debt with no end date, cannot pass.
+- **Service fees cannot be recycled.** Tax money can pay for police, fire, or utility service only for the part of the cost that fees do not cover.
+- **Buildings MIDA owns and a private company runs.** The bill now taxes the private operator's use of the building. The Utah Constitution exempts the building itself while a public body owns it.
+- **Notes and leases.** A loan is protected as an existing obligation only for the part the lender has actually paid in, whatever the paper is called.
+- **The cutoff date.** It is December 2, 2026, the day of a publicly noticed bond hearing that was canceled. The bill's finding now rests on that event.
+- **Smaller repairs.** Land a developer hands over with a road can be paid for only at the lower of what the developer paid or its assessed value before the project area existed. A developer's ownership list is due before the first public posting. Audit and county costs the bill creates are paid by MIDA and sit outside its 5% overhead cap. A developer can still speak at a public hearing like anyone else. A district board member appointed by a developer leaves the seat after 90 days. A secrecy clause is void without voiding the rest of the contract.
+
+**Why.** The bill limited what tax money could be spent on, but not how much could be borrowed against an optimistic forecast, and it took a developer's word for who owns it. An outside reader pointed out both gaps, and the bill was run against two real MIDA project areas, one at a ski resort and one at an Air Force base. The independent read came last. A reviewer that has not heard the reasoning reads only the words, which is how a court or an opposing lawyer will read them.
+
 ## v2.1 — December 12, 2026
 
 One rule changed: what happens when something like a road or a water line serves both a military base and the private land next to it (Subsection 63H-1-905(7)(f)).

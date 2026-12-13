@@ -6,7 +6,7 @@ title: Why the MIDA Accountability Amendments
 
 [← Bill text](index.md) · [Change log](CHANGELOG.md)
 
-*This page describes version 2.1 of the bill.*
+*This page describes version 3.1 of the bill.*
 
 ## The problem
 
@@ -33,10 +33,11 @@ The bill keeps MIDA's tools for real military projects and limits everything els
 - **Limits public money to public things.** Roads, water, sewer and similar infrastructure that the public owns and a public body runs. No lifts, snowmaking, golf courses, hotels, restaurants or shops.
 - **Pays developers only what public infrastructure cost.** The work must be competitively bid, the price is capped, and it is paid once.
 - **Makes promises enforceable.** If a developer misses the commitments it made to get public money, it pays the money back. Part of each payment is held until the commitments are met.
+- **No borrowing against buildings that don't exist yet.** New debt backed by property taxes must be covered 1.25 times by taxes from property already on the tax roll. If revenue falls well short of the forecast two years in a row, new borrowing stops until the local governments vote again.
 - **Sets one energy tax rate for everyone.** The rate is the same in every off-base project area, it is set by a recorded vote of the MIDA board after a public hearing, and no company gets a rebate or a side agreement.
 - **Requires the governor's written approval,** with published reasons, for a new off-base project area or a large financing.
 - **Keeps developers and lobbyists off the deciding bodies.** A developer may apply and negotiate, but may not sit on, staff or appoint the body that decides. Recent lobbyists are barred. Members with a conflict step aside.
-- **Opens the books.** The state auditor picks the auditor. Nondisclosure agreements about public financing are void. The terms of a deal are posted 30 days before the vote, and a developer must disclose who actually owns it.
+- **Opens the books.** The state auditor picks the auditor. Nondisclosure agreements about public financing are void. The terms of a deal are posted 30 days before the vote, and a developer must disclose who actually owns it. That list is signed under oath and checked against the company's own records. Hiding a public official who has a stake means paying the money back and a five-year ban.
 - **Follows the money.** The same rules apply to every district, subsidiary and other entity MIDA creates or controls, so the limits cannot be avoided by moving a deal to a different entity.
 - **Can be enforced.** A local government that loses revenue may sue, and so may the county or district attorney.
 
