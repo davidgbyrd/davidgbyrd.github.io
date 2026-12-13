@@ -8,6 +8,15 @@ title: Change log — MIDA Accountability Amendments
 
 This page records each version of the bill, what changed, and why.
 
+## v3.2 — December 13, 2026
+
+Two changes, both about who has to say yes again when something changes. They have not yet been attacked by the review panel.
+
+- **A changed deal needs a new vote.** In version 3.1, if a deal changed in a big way after the local governments voted, MIDA had to post a new analysis and hold a new hearing, but the old vote still counted. Now each local government must vote again before its taxes can back anything not yet signed. A change is big enough to count if it costs the public more or gives the public less: more public money, a longer payback, more tax revenue given up in any year, weaker or later promises from the developer, money moved to a different use, public infrastructure dropped from the plan, or a new company or new owners on the receiving end. A change that only helps the public, such as less public money or stronger promises, does not need a new vote.
+- **Land that stops being military land.** When land in a base project area stops qualifying as military land, every new bond or agreement that uses public money from that land needs the governor's written approval, whatever its size. Version 3.1 could be read either way.
+
+**Why.** A hearing with no vote lets a deal be approved in one form and built in another. The list of what counts is written from the public's side of the table so that routine changes, and changes in the public's favor, do not send a project back for a vote.
+
 ## v3.1 — December 13, 2026
 
 This is the first public version since 2.1. Version 3.0 was a private draft, so its changes are listed here too.

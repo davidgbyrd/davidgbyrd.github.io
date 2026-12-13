@@ -6,7 +6,7 @@ title: Why the MIDA Accountability Amendments
 
 [← Bill text](index.md) · [Change log](CHANGELOG.md)
 
-*This page describes version 3.1 of the bill.*
+*This page describes version 3.2 of the bill.*
 
 ## The problem
 
@@ -29,7 +29,7 @@ The bill keeps MIDA's tools for real military projects and limits everything els
 
 - **Sorts land into military and everything else.** Federal military land, and National Guard land the Guard actually occupies, stays under current law. Everything else is treated as ordinary development unless the board proves otherwise with title records, and handing a deed to the state does not change that.
 - **Caps the tax capture at 50% for 20 years,** with no extension. School taxes are off the table entirely.
-- **Gives each local government its own vote.** A county, city or district gives up its share only by a recorded vote in a public meeting, after an independent analysis of whether the project needs the subsidy at all. The local governments pick the analyst and the developer pays for it.
+- **Gives each local government its own vote.** A county, city or district gives up its share only by a recorded vote in a public meeting, after an independent analysis of whether the project needs the subsidy at all. The local governments pick the analyst and the developer pays for it. If the deal later changes in a way that costs the public more or gives the public less, each local government votes again.
 - **Limits public money to public things.** Roads, water, sewer and similar infrastructure that the public owns and a public body runs. No lifts, snowmaking, golf courses, hotels, restaurants or shops.
 - **Pays developers only what public infrastructure cost.** The work must be competitively bid, the price is capped, and it is paid once.
 - **Makes promises enforceable.** If a developer misses the commitments it made to get public money, it pays the money back. Part of each payment is held until the commitments are met.
