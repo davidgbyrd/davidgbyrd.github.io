@@ -27,8 +27,6 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 **Why.** Chapter 28 is already taken by a law passed in 2025.
 
-**Attorney redline:** Not applicable. Only the chapter number changed between v1.0 and v1.1.
-
 [Full change log](/bills/citizen-legislature-protection-act/CHANGELOG.html)
 
 ### MIDA Accountability Amendments: version 3.2
