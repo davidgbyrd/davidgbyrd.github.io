@@ -30,7 +30,7 @@ It also puts the company that pays at risk, because a contract obtained this way
 
 ## Why it matters
 
-A citizen Legislature only works if the public can trust that a legislator's day job isn't buying votes. This bill lets the Legislature keep its part-time character while closing the door that part-time service leaves open. If the majority wants the public's trust back, the clearest way is to pass a law that binds itself.
+A citizen Legislature only works if the public can trust that a legislator's day job as a "consultant," for groups seeking profitable contracts without the pressure of competition, isn't buying votes or enabling corruption. This bill lets the Legislature keep its part-time character while closing the door that part-time service leaves open. If the majority wants the public's trust back, the clearest way is to pass a law that binds itself.
 
 ## Design choices worth noting
 
