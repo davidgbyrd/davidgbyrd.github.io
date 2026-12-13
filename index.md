@@ -45,7 +45,7 @@ description: Utah bills by David G. Byrd, almost ready to file, each with a plai
 <p class="section-label" id="how">How these bills are written</p>
 
 <div class="card">
-  <h2>Drafted with AI, directed and reviewed by a licensed attorney</h2>
+  <h2>Directed and reviewed by a licensed attorney, with AI as a drafting tool</h2>
   <p>I draft with specialized AI legal research and drafting tools, including Anthropic's frontier Claude models, to research current law, stress-test language, and find gaps. I review every provision, cross-reference, and figure myself; and I am responsible for everything published here, including the errors due to knowledge and practice gaps.</p>
   <p><strong>How the review works.</strong> After a draft is written, I set a panel of AI reviewers against it. Each one gets a single role and is told to read the bill the way that specialist would if a client stood to profit from getting around it: a bond lawyer, a land title lawyer, a tax increment consultant, a lobbyist, a white-collar defense lawyer, a constitutional litigator, a contractor's compliance officer, and a political strategist. A separate reviewer checks every citation first, and a fiscal analyst prices the bill. A fresh reviewer then merges the findings, scores them, and proposes fixes, and the specialists attack the fixes a second time. I decide what changes. Version 2.0 of the MIDA bill is the first published result, and its change log says what the review changed and why. The Citizen Legislature bill's new version is in drafting.</p>
   <p>Every bill follows four rules:</p>
