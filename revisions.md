@@ -31,6 +31,12 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 **Why.** Sponsors and legislative staff read and cite bills in that format, by line number.
 
+### Front page header
+
+**What was revised.** The headline is now "Utah Bills" with a one-line description, and the site name was removed from the top bar. The headline no longer says the bills are almost ready to file.
+
+**Why.** The old header read like an advertisement and repeated what the page already says. A citizen also cannot file a bill; a sponsor does.
+
 ### How the bills are written
 
 **What was revised.** The front page now says that the bills are drafted with AI tools and directed and reviewed by a licensed attorney, and it describes the adversarial review step by step. The headline now says the bills are almost ready to file.

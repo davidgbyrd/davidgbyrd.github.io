@@ -1,11 +1,11 @@
 ---
 title: David G. Byrd — Utah Bills and Policy
-description: Utah bills by David G. Byrd, almost ready to file, each with a plain-English explainer and a public record of every revision.
+description: Draft Utah legislation by David G. Byrd, a private citizen, each bill with a plain-English explainer and a public record of every revision.
 ---
 
 <section class="hero">
-  <h1>Utah bills, almost ready to file</h1>
-  <p class="lede">I write legislation to fix specific problems in Utah government as a hobby. Each bill is drafted in Utah bill format so a sponsor can take it to Legislative Research and General Counsel, and every revision is public.</p>
+  <h1>Utah Bills</h1>
+  <p class="lede">Draft legislation by a private citizen, formatted for the Legislature and revised in public. It's a hobby.</p>
 </section>
 
 <p class="section-label" id="bills">Bills · 2027 General Session</p>
