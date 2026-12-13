@@ -45,8 +45,8 @@ description: Draft Utah legislation by David G. Byrd, a private citizen, each bi
 <p class="section-label" id="how">How these bills are written</p>
 
 <div class="card">
-  <p>I am an attorney. I draft these bills with AI legal research and drafting tools, including Anthropic's Claude models. Each draft then goes through adversarial review by an AI red team: a set of agents, each assigned one specialist role, such as public finance counsel, tax increment consultant, lobbyist, white-collar defense counsel, or constitutional litigator, and instructed to find how a motivated party could evade or defeat the bill. A separate agent verifies every citation, and another consolidates and scores the findings. I decide which changes are made, and responsibility for any error is mine.</p>
-  <p>The bills are comprehensive by design. A sponsor can narrow one to the provisions that can pass.</p>
+  <p>I am an attorney. I draft these bills with AI legal research and drafting tools, including Anthropic's Claude models. Each draft then goes through adversarial review by an AI red team: a set of agents, each assigned one specialist role, such as public finance counsel, tax increment consultant, lobbyist, white-collar defense counsel, or constitutional litigator, and instructed to find how a motivated party could evade or defeat the bill. A separate agent verifies every citation, and another consolidates and scores the findings. I decide which changes are made.</p>
+  <p>The bills are comprehensive by design. A sponsor can narrow one to the provisions that can pass. These are drafts and may contain errors; the Legislature's own attorneys review any bill before it is introduced.</p>
 </div>
 
 <p class="section-label" id="author">Contact</p>
