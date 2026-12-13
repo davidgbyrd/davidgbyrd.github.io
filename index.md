@@ -57,15 +57,6 @@ description: Draft Utah legislation by David G. Byrd, a private citizen, each bi
   </ul>
 </div>
 
-<p class="section-label" id="author">About the author</p>
+<p class="section-label" id="author">Contact</p>
 
-<div class="card">
-  <h2>David G. Byrd</h2>
-  <p>A licensed attorney whose practice is centered on health care fraud and the protection of vulnerable adults and children. My licenses are public, and anyone can look them up with each bar:</p>
-  <ul>
-    <li>Utah State Bar #17517, active</li>
-    <li>State Bar of California #327298, inactive status</li>
-    <li>Admitted to practice before the Supreme Court of the United States</li>
-  </ul>
-  <p>Legislators and staff are welcome to file, adapt, or borrow from any bill here without asking. Questions or requested changes: <a href="mailto:davidgbyrdesq@gmail.com">davidgbyrdesq@gmail.com</a>.</p>
-</div>
+<p><a href="mailto:davidgbyrdesq@gmail.com">davidgbyrdesq@gmail.com</a></p>

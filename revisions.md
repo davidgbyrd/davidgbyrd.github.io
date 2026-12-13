@@ -33,7 +33,7 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 ### Front page header
 
-**What was revised.** The headline is now "Utah Bills" with a one-line description, and the site name was removed from the top bar. The headline no longer says the bills are almost ready to file.
+**What was revised.** The headline is now "Utah Bills" with a one-line description, and the site name was removed from the top bar. The headline no longer says the bills are almost ready to file. The author section at the bottom is now a contact email.
 
 **Why.** The old header read like an advertisement and repeated what the page already says. A citizen also cannot file a bill; a sponsor does.
 
