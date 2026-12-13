@@ -17,7 +17,7 @@ The Military Installation Development Authority (MIDA) was created in 2007 to su
 - The money comes from 75% of the area's new property tax growth for 40 years. That is revenue the county and other local governments do not receive.
 - An adult day pass at that resort has been reported at more than $300.
 - MIDA has described 100 of a luxury hotel's 400 rooms as "a military installation."
-- The governor called the approval process for a MIDA data center project "not good."
+- The governor called the approval process for a MIDA data center project **"not good."**
 
 House leadership asked MIDA to pause the latest bond, and it did. A pause is not a fix.
 
