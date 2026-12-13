@@ -13,6 +13,8 @@ This page records each version of the bill, what changed, and why.
 - Renamed from "Public Integrity Act" to "Citizen Legislature Protection Act." The enforcement body keeps the name Public Integrity Commission.
 - Sent to incoming 2027 Utah legislators of both parties and both chambers with a request to sponsor.
 
+**Attorney redline:** A complete attorney redline review of the v0.9 text was done on paper, and the revisions were carried into v1.0.
+
 ## v0.9 — December 10, 2026
 
 - Sent under the earlier title "Public Integrity Act" to three legislators. This version predates this archive and its text is not stored here.

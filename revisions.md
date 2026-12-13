@@ -90,3 +90,5 @@ What was revised, and why. Each bill also keeps its own change log with the full
 **What was revised.** First public versions of the MIDA Accountability Amendments and the Citizen Legislature Protection Act, as sent to Utah legislators with a request to sponsor.
 
 **Why.** To put finished, fileable text in front of the people who can carry it, and to keep a public record of every version from the start.
+
+**Attorney redline:** For the Citizen Legislature Protection Act, a complete attorney redline review of the v0.9 text was done on paper, and the revisions were carried into v1.0.
