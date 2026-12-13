@@ -6,7 +6,7 @@ title: Military Installation Development Authority Accountability Amendments
 
 **2027 General Session, State of Utah. Citizen draft, prepared for sponsor review.**
 
-Current version: **v2.0** (December 12, 2026) · [Why this bill](why.md) · [Change log](CHANGELOG.md)
+Current version: **v2.1** (December 12, 2026) · [Why this bill](why.md) · [Change log](CHANGELOG.md)
 
 *The cutoff date in Section 63H-1-901 is shown in brackets because it has not been confirmed from a primary record. No other figure is bracketed.*
 
@@ -802,861 +802,895 @@ Current version: **v2.0** (December 12, 2026) · [Why this bill](why.md) · [Cha
 <div class="r i0" id="L784"><span class="n">784</span><span class="t">and for an obligation described in Subsection (1)(b) that is issued or incurred for a</span></div>
 <div class="r i0" id="L785"><span class="n">785</span><span class="t">purpose that this Subsection (5) permits.</span></div>
 <div class="r i0" id="L786"><span class="n">786</span><span class="t">(6) Subsection 63H-1-502(4) does not apply to this part, a finding of the board or of</span></div>
-<div class="r i0" id="L787"><span class="n">787</span><span class="t">the governing body of a related entity is not conclusive as to whether a use of public</span></div>
-<div class="r i0" id="L788"><span class="n">788</span><span class="t">financing complies with this section, and a court shall determine compliance without</span></div>
-<div class="r i0" id="L789"><span class="n">789</span><span class="t">deference to the finding.</span></div>
-<div class="r i0" id="L790"><span class="n">790</span><span class="t">(7) For purposes of this section:</span></div>
-<div class="r i1" id="L791"><span class="n">791</span><span class="t">(a) public financing is used when the authority, a related entity, or another</span></div>
-<div class="r i1" id="L792"><span class="n">792</span><span class="t">public entity pays, transfers, or applies the public financing;</span></div>
-<div class="r i1" id="L793"><span class="n">793</span><span class="t">(b) a person, other than the authority, a related entity, or a project participant,</span></div>
-<div class="r i1" id="L794"><span class="n">794</span><span class="t">that receives public financing in payment for goods, services, or property actually</span></div>
-<div class="r i1" id="L795"><span class="n">795</span><span class="t">provided, or in payment of an obligation, for a use that Subsection (1) permits</span></div>
-<div class="r i1" id="L796"><span class="n">796</span><span class="t">holds the amount free of this section;</span></div>
-<div class="r i1" id="L797"><span class="n">797</span><span class="t">(c) public financing that is granted, lent, or advanced to a person remains subject</span></div>
-<div class="r i1" id="L798"><span class="n">798</span><span class="t">to this section until the person spends the public financing for a purpose</span></div>
-<div class="r i1" id="L799"><span class="n">799</span><span class="t">described in Subsection (1);</span></div>
-<div class="r i1" id="L800"><span class="n">800</span><span class="t">(d) Subsection (1) does not apply to an administrative expense of the authority</span></div>
-<div class="r i1" id="L801"><span class="n">801</span><span class="t">that is paid from public financing derived from an installation project area;</span></div>
-<div class="r i1" id="L802"><span class="n">802</span><span class="t">(e) public financing is used for the benefit of land if the facility, service, or</span></div>
-<div class="r i1" id="L803"><span class="n">803</span><span class="t">payment that the public financing funds primarily serves the land or is primarily</span></div>
-<div class="r i1" id="L804"><span class="n">804</span><span class="t">used by the owners, occupants, or customers of the land; and</span></div>
-<div class="r i1" id="L805"><span class="n">805</span><span class="t">(f) if a facility serves both federal military land and other land, this section</span></div>
-<div class="r i1" id="L806"><span class="n">806</span><span class="t">applies to the share of the cost that is proportionate to use by the other land,</span></div>
-<div class="r i1" id="L807"><span class="n">807</span><span class="t">unless that share is less than 20%.</span></div>
-<div class="r i1 sec" id="L808" data-sec="63H-1-905.1"><span class="n">808</span><span class="t"><b>Section 6.</b> Section 63H-1-905.1 is enacted to read:</span></div>
-<div class="r i1 catch" id="L809"><span class="n">809</span><span class="t"><b>63H-1-905.1. Payment for infrastructure that a project participant conveys --</b></span></div>
-<div class="r i1 catch" id="L810"><span class="n">810</span><span class="t"><b>Eligible cost.</b></span></div>
-<div class="r i0" id="L811"><span class="n">811</span><span class="t">(1) As used in this section, "eligible cost" means the lesser of:</span></div>
-<div class="r i1" id="L812"><span class="n">812</span><span class="t">(a) the amount that a project participant actually paid to a person that is not a</span></div>
-<div class="r i1" id="L813"><span class="n">813</span><span class="t">project participant to construct the infrastructure under a contract that complies</span></div>
-<div class="r i1" id="L814"><span class="n">814</span><span class="t">with Subsection (7), plus the amount that the project participant actually paid to</span></div>
-<div class="r i1" id="L815"><span class="n">815</span><span class="t">a person that is not a project participant for design, engineering, surveying,</span></div>
-<div class="r i1" id="L816"><span class="n">816</span><span class="t">inspection, and testing of the infrastructure, not to exceed 10% of the</span></div>
-<div class="r i1" id="L817"><span class="n">817</span><span class="t">construction amount; and</span></div>
-<div class="r i1" id="L818"><span class="n">818</span><span class="t">(b) the reasonable cost of designing and constructing the infrastructure, as stated</span></div>
-<div class="r i1" id="L819"><span class="n">819</span><span class="t">in a written estimate that an engineer described in Subsection (8) delivers to the</span></div>
-<div class="r i1" id="L820"><span class="n">820</span><span class="t">receiving public entity before bids are opened, adjusted only for a change that the</span></div>
-<div class="r i1" id="L821"><span class="n">821</span><span class="t">engineer approves in writing, before the changed work is performed, as necessary</span></div>
-<div class="r i1" id="L822"><span class="n">822</span><span class="t">for the infrastructure.</span></div>
-<div class="r i0" id="L823"><span class="n">823</span><span class="t">(2) "Eligible cost" does not include:</span></div>
-<div class="r i1" id="L824"><span class="n">824</span><span class="t">(a) the value of land or an easement, unless the land or easement is conveyed at</span></div>
-<div class="r i1" id="L825"><span class="n">825</span><span class="t">the lesser of the project participant's acquisition cost from a person that is not</span></div>
-<div class="r i1" id="L826"><span class="n">826</span><span class="t">a project participant and the assessed value of the land on the day before the</span></div>
-<div class="r i1" id="L827"><span class="n">827</span><span class="t">project area was created;</span></div>
-<div class="r i1" id="L828"><span class="n">828</span><span class="t">(b) interest or another cost of financing, whether a project participant pays the</span></div>
-<div class="r i1" id="L829"><span class="n">829</span><span class="t">cost or a contractor includes the cost in a price, a developer, management, or</span></div>
-<div class="r i1" id="L830"><span class="n">830</span><span class="t">administrative fee, overhead, a legal cost, or profit of a project participant;</span></div>
-<div class="r i1" id="L831"><span class="n">831</span><span class="t">(c) an amount that a contractor, subcontractor, or supplier at any tier pays,</span></div>
-<div class="r i1" id="L832"><span class="n">832</span><span class="t">credits, rebates, or discounts to a project participant, and the value of any other</span></div>
-<div class="r i1" id="L833"><span class="n">833</span><span class="t">consideration that a project participant receives from a contractor, subcontractor,</span></div>
-<div class="r i1" id="L834"><span class="n">834</span><span class="t">or supplier in connection with the infrastructure;</span></div>
-<div class="r i1" id="L835"><span class="n">835</span><span class="t">(d) the amount by which change orders exceed, in total, 10% of the contract price</span></div>
-<div class="r i1" id="L836"><span class="n">836</span><span class="t">as bid;</span></div>
-<div class="r i1" id="L837"><span class="n">837</span><span class="t">(e) a cost incurred more than three years before the day of the conveyance;</span></div>
-<div class="r i1" id="L838"><span class="n">838</span><span class="t">(f) a cost of infrastructure, or of the portion of infrastructure, that:</span></div>
-<div class="r i2" id="L839"><span class="n">839</span><span class="t">(i) a project participant is required to provide under a land use regulation, a</span></div>
-<div class="r i2" id="L840"><span class="n">840</span><span class="t">land use approval, a development agreement, or another agreement with a public</span></div>
-<div class="r i2" id="L841"><span class="n">841</span><span class="t">entity, without regard to whether the requirement is conditioned on the payment</span></div>
-<div class="r i2" id="L842"><span class="n">842</span><span class="t">of public financing or is later waived, amended, or removed; or</span></div>
-<div class="r i2" id="L843"><span class="n">843</span><span class="t">(ii) serves only, or is sized to serve only, land that a project participant</span></div>
-<div class="r i2" id="L844"><span class="n">844</span><span class="t">owns or develops; or</span></div>
-<div class="r i1" id="L845"><span class="n">845</span><span class="t">(g) a cost for which a project participant has received or is entitled to receive</span></div>
-<div class="r i1" id="L846"><span class="n">846</span><span class="t">payment, a credit, or an offset from any public entity.</span></div>
-<div class="r i0" id="L847"><span class="n">847</span><span class="t">(3) A conveyance qualifies under Subsection 63H-1-905(2)(b)(i) only if:</span></div>
-<div class="r i1" id="L848"><span class="n">848</span><span class="t">(a) the project participant conveys, by deed or by dedication on a recorded plat:</span></div>
-<div class="r i2" id="L849"><span class="n">849</span><span class="t">(i) fee simple title;</span></div>
-<div class="r i2" id="L850"><span class="n">850</span><span class="t">(ii) for infrastructure that is customarily located in an easement or in a</span></div>
-<div class="r i2" id="L851"><span class="n">851</span><span class="t">public right-of-way, a perpetual easement or the right that the owner of the</span></div>
-<div class="r i2" id="L852"><span class="n">852</span><span class="t">right-of-way grants; or</span></div>
-<div class="r i2" id="L853"><span class="n">853</span><span class="t">(iii) for infrastructure on land that the United States owns, all of the project</span></div>
-<div class="r i2" id="L854"><span class="n">854</span><span class="t">participant's right, title, and interest in the infrastructure, to the United</span></div>
-<div class="r i2" id="L855"><span class="n">855</span><span class="t">States, the state, or another public entity;</span></div>
-<div class="r i1" id="L856"><span class="n">856</span><span class="t">(b) the interest conveyed is free of any monetary lien, other than the lien of</span></div>
-<div class="r i1" id="L857"><span class="n">857</span><span class="t">taxes and assessments not yet due, and free of any participant right;</span></div>
-<div class="r i1" id="L858"><span class="n">858</span><span class="t">(c) the governing body of the receiving public entity accepts the conveyance by a</span></div>
-<div class="r i1" id="L859"><span class="n">859</span><span class="t">recorded vote in a public meeting; and</span></div>
-<div class="r i1" id="L860"><span class="n">860</span><span class="t">(d) the receiving public entity is not controlled by a project participant.</span></div>
-<div class="r i0" id="L861"><span class="n">861</span><span class="t">(4) For purposes of Subsection (3)(d):</span></div>
-<div class="r i1" id="L862"><span class="n">862</span><span class="t">(a) a public entity is controlled by a project participant if a project participant</span></div>
-<div class="r i1" id="L863"><span class="n">863</span><span class="t">may appoint or remove a member of the public entity's governing body, or holds a</span></div>
-<div class="r i1" id="L864"><span class="n">864</span><span class="t">majority of the votes that elect a member;</span></div>
-<div class="r i1" id="L865"><span class="n">865</span><span class="t">(b) a public entity other than the state, a county, a municipality, or a school</span></div>
-<div class="r i1" id="L866"><span class="n">866</span><span class="t">district is also controlled by a project participant if a member of the public</span></div>
-<div class="r i1" id="L867"><span class="n">867</span><span class="t">entity's governing body is ineligible under Subsection 63H-1-907(3)(a); and</span></div>
-<div class="r i1" id="L868"><span class="n">868</span><span class="t">(c) a member of the governing body of a county, a municipality, or a school</span></div>
-<div class="r i1" id="L869"><span class="n">869</span><span class="t">district who is described in Subsection 63H-1-907(3)(a) may not vote on or</span></div>
-<div class="r i1" id="L870"><span class="n">870</span><span class="t">participate in the acceptance of the conveyance or the payment.</span></div>
-<div class="r i0" id="L871"><span class="n">871</span><span class="t">(5) For 30 years after a conveyance, and until each obligation issued or incurred to</span></div>
-<div class="r i0" id="L872"><span class="n">872</span><span class="t">pay for the infrastructure is retired, a public entity may not sell or lease the</span></div>
-<div class="r i0" id="L873"><span class="n">873</span><span class="t">infrastructure to a project participant or grant a participant right in the</span></div>
-<div class="r i0" id="L874"><span class="n">874</span><span class="t">infrastructure.</span></div>
-<div class="r i0" id="L875"><span class="n">875</span><span class="t">(6) (a) A cost may be reimbursed or paid with public financing only once.</span></div>
-<div class="r i1" id="L876"><span class="n">876</span><span class="t">(b) This section applies to an acquisition of infrastructure, land, or an interest</span></div>
-<div class="r i1" id="L877"><span class="n">877</span><span class="t">in land from a project participant by purchase or exchange in the same manner as</span></div>
-<div class="r i1" id="L878"><span class="n">878</span><span class="t">this section applies to a reimbursement.</span></div>
-<div class="r i0" id="L879"><span class="n">879</span><span class="t">(7) A contract complies with this Subsection (7) only if:</span></div>
-<div class="r i1" id="L880"><span class="n">880</span><span class="t">(a) the contract covers only infrastructure to be conveyed under this section, or</span></div>
-<div class="r i1" id="L881"><span class="n">881</span><span class="t">states a separate price for that infrastructure and is awarded on that price alone;</span></div>
-<div class="r i1" id="L882"><span class="n">882</span><span class="t">(b) the receiving public entity approves the bid documents before advertisement,</span></div>
-<div class="r i1" id="L883"><span class="n">883</span><span class="t">and the bid documents contain no qualification that the receiving public entity</span></div>
-<div class="r i1" id="L884"><span class="n">884</span><span class="t">does not require for the receiving public entity's own public works contracts;</span></div>
-<div class="r i1" id="L885"><span class="n">885</span><span class="t">(c) bids are publicly advertised for at least 14 days and are opened in public by</span></div>
-<div class="r i1" id="L886"><span class="n">886</span><span class="t">the receiving public entity;</span></div>
-<div class="r i1" id="L887"><span class="n">887</span><span class="t">(d) the contract is awarded to the lowest responsive responsible bidder; and</span></div>
-<div class="r i1" id="L888"><span class="n">888</span><span class="t">(e) if fewer than three responsive bids are received, the eligible cost does not</span></div>
-<div class="r i1" id="L889"><span class="n">889</span><span class="t">exceed 90% of the estimate described in Subsection (1)(b).</span></div>
-<div class="r i0" id="L890"><span class="n">890</span><span class="t">(8) The engineer described in Subsection (1)(b):</span></div>
-<div class="r i1" id="L891"><span class="n">891</span><span class="t">(a) shall be a professional engineer licensed under Title 58, Chapter 22,</span></div>
-<div class="r i1" id="L892"><span class="n">892</span><span class="t">Professional Engineers and Professional Land Surveyors Licensing Act, whom the</span></div>
-<div class="r i1" id="L893"><span class="n">893</span><span class="t">receiving public entity selects and engages as the engineer's client;</span></div>
-<div class="r i1" id="L894"><span class="n">894</span><span class="t">(b) may not have designed the infrastructure, and is subject to Subsections</span></div>
-<div class="r i1" id="L895"><span class="n">895</span><span class="t">63H-1-904(6)(a) and (b) as if the engineer were an analyst; and</span></div>
-<div class="r i1" id="L896"><span class="n">896</span><span class="t">(c) shall be paid by the project participant, in a fixed amount and in full, before</span></div>
-<div class="r i1" id="L897"><span class="n">897</span><span class="t">the engineer delivers the estimate.</span></div>
-<div class="r i0" id="L898"><span class="n">898</span><span class="t">(9) As a condition of payment under this section, a project participant shall:</span></div>
-<div class="r i1" id="L899"><span class="n">899</span><span class="t">(a) certify, in a statement signed by an officer, the amounts described in</span></div>
-<div class="r i1" id="L900"><span class="n">900</span><span class="t">Subsections (1)(a) and (2)(c);</span></div>
-<div class="r i1" id="L901"><span class="n">901</span><span class="t">(b) for five years after the payment, make the project participant's records of the</span></div>
-<div class="r i1" id="L902"><span class="n">902</span><span class="t">cost, and require the project participant's contractor to make the contractor's</span></div>
-<div class="r i1" id="L903"><span class="n">903</span><span class="t">records of the cost, available to the receiving public entity and to the auditor</span></div>
-<div class="r i1" id="L904"><span class="n">904</span><span class="t">described in Subsection 63H-1-907(1); and</span></div>
-<div class="r i1" id="L905"><span class="n">905</span><span class="t">(c) repay, with interest at the rate described in Subsection 15-1-1(2), an amount</span></div>
-<div class="r i1" id="L906"><span class="n">906</span><span class="t">paid on a certification that is materially false.</span></div>
-<div class="r i1 sec" id="L907" data-sec="63H-1-905.2"><span class="n">907</span><span class="t"><b>Section 7.</b> Section 63H-1-905.2 is enacted to read:</span></div>
-<div class="r i1 catch" id="L908"><span class="n">908</span><span class="t"><b>63H-1-905.2. Performance commitments -- Repayment.</b></span></div>
-<div class="r i0" id="L909"><span class="n">909</span><span class="t">(1) (a) An agreement under which a project participant receives public financing shall</span></div>
-<div class="r i0" id="L910"><span class="n">910</span><span class="t">comply with this section.</span></div>
-<div class="r i1" id="L911"><span class="n">911</span><span class="t">(b) This section does not apply to a payment described in Subsections</span></div>
-<div class="r i1" id="L912"><span class="n">912</span><span class="t">63H-1-905(2)(b)(ii) through (v).</span></div>
-<div class="r i0" id="L913"><span class="n">913</span><span class="t">(2) The authority or a related entity may not spend more than $5,000,000 of public</span></div>
-<div class="r i0" id="L914"><span class="n">914</span><span class="t">financing in any 36 months on infrastructure that primarily benefits land that one</span></div>
-<div class="r i0" id="L915"><span class="n">915</span><span class="t">project participant and its affiliates own or develop, unless that project participant</span></div>
-<div class="r i0" id="L916"><span class="n">916</span><span class="t">has signed an agreement with the authority or a related entity that complies with this</span></div>
-<div class="r i0" id="L917"><span class="n">917</span><span class="t">section.</span></div>
-<div class="r i0" id="L918"><span class="n">918</span><span class="t">(3) The agreement shall state, for each year of the agreement, measurable commitments</span></div>
-<div class="r i0" id="L919"><span class="n">919</span><span class="t">for:</span></div>
-<div class="r i1" id="L920"><span class="n">920</span><span class="t">(a) private capital investment in the project area, excluding the value of land,</span></div>
-<div class="r i1" id="L921"><span class="n">921</span><span class="t">public financing, and any amount paid by a person that is not a project</span></div>
-<div class="r i1" id="L922"><span class="n">922</span><span class="t">participant;</span></div>
-<div class="r i1" id="L923"><span class="n">923</span><span class="t">(b) full-time equivalent jobs located in the county, excluding construction jobs;</span></div>
-<div class="r i1" id="L924"><span class="n">924</span><span class="t">(c) completion dates; and</span></div>
-<div class="r i1" id="L925"><span class="n">925</span><span class="t">(d) the taxable value, as determined by the county assessor, of the land that the</span></div>
-<div class="r i1" id="L926"><span class="n">926</span><span class="t">project participant owns or develops in the project area on the day the agreement</span></div>
-<div class="r i1" id="L927"><span class="n">927</span><span class="t">is signed.</span></div>
-<div class="r i0" id="L928"><span class="n">928</span><span class="t">(4) A commitment may not be less than the amount, or later than the date, stated for</span></div>
-<div class="r i0" id="L929"><span class="n">929</span><span class="t">that year in:</span></div>
-<div class="r i1" id="L930"><span class="n">930</span><span class="t">(a) the independent analysis described in Subsection 63H-1-904(4), if any;</span></div>
-<div class="r i1" id="L931"><span class="n">931</span><span class="t">(b) the project area budget, and any written statement that a project participant</span></div>
-<div class="r i1" id="L932"><span class="n">932</span><span class="t">gave an affected taxing entity or the governor to obtain a consent or an approval;</span></div>
-<div class="r i1" id="L933"><span class="n">933</span><span class="t">(c) the governor's findings under Subsection 63H-1-906(3), if any; or</span></div>
-<div class="r i1" id="L934"><span class="n">934</span><span class="t">(d) the project participant's application or proposal to the authority or a related</span></div>
-<div class="r i1" id="L935"><span class="n">935</span><span class="t">entity.</span></div>
-<div class="r i0" id="L936"><span class="n">936</span><span class="t">(5) (a) For each year, a project participant that signs the agreement shall repay a</span></div>
-<div class="r i0" id="L937"><span class="n">937</span><span class="t">percentage of the public financing that has been provided to the project participant,</span></div>
-<div class="r i0" id="L938"><span class="n">938</span><span class="t">or used for the infrastructure, through the end of that year, less any amount</span></div>
-<div class="r i0" id="L939"><span class="n">939</span><span class="t">previously repaid.</span></div>
-<div class="r i1" id="L940"><span class="n">940</span><span class="t">(b) The percentage is the greater of:</span></div>
-<div class="r i2" id="L941"><span class="n">941</span><span class="t">(i) the largest percentage shortfall, in that year, in a commitment described in</span></div>
-<div class="r i2" id="L942"><span class="n">942</span><span class="t">Subsection (3)(a), (b), or (d); and</span></div>
-<div class="r i2" id="L943"><span class="n">943</span><span class="t">(ii) 10% for each six months by which a completion date is missed.</span></div>
-<div class="r i1" id="L944"><span class="n">944</span><span class="t">(c) Performance that exceeds one commitment does not offset a shortfall in another.</span></div>
-<div class="r i1" id="L945"><span class="n">945</span><span class="t">(d) The amount repaid bears interest, from the day on which the public financing</span></div>
-<div class="r i1" id="L946"><span class="n">946</span><span class="t">was provided, at the rate described in Subsection 15-1-1(2), and the agreement may</span></div>
-<div class="r i1" id="L947"><span class="n">947</span><span class="t">not state a different rate.</span></div>
-<div class="r i1" id="L948"><span class="n">948</span><span class="t">(e) The total repaid may not exceed the public financing provided plus interest.</span></div>
-<div class="r i0" id="L949"><span class="n">949</span><span class="t">(6) (a) A commitment may be extended only for an event beyond the project</span></div>
-<div class="r i0" id="L950"><span class="n">950</span><span class="t">participant's control and for no more than 24 months in total.</span></div>
-<div class="r i1" id="L951"><span class="n">951</span><span class="t">(b) A commitment may be reduced only by a resolution of each affected taxing entity</span></div>
-<div class="r i1" id="L952"><span class="n">952</span><span class="t">that consented under Section 63H-1-904, adopted by a recorded vote in a public</span></div>
-<div class="r i1" id="L953"><span class="n">953</span><span class="t">meeting after a revised analysis is posted.</span></div>
-<div class="r i0" id="L954"><span class="n">954</span><span class="t">(7) The repayment obligation described in Subsection (5):</span></div>
-<div class="r i1" id="L955"><span class="n">955</span><span class="t">(a) is an obligation under this part, enforceable under Section 63H-1-909 whether</span></div>
-<div class="r i1" id="L956"><span class="n">956</span><span class="t">or not the plaintiff is a party to the agreement;</span></div>
-<div class="r i1" id="L957"><span class="n">957</span><span class="t">(b) may not be waived, released, compromised, forgiven, subordinated, deferred, or</span></div>
-<div class="r i1" id="L958"><span class="n">958</span><span class="t">made subject to a standstill by the authority or a related entity;</span></div>
-<div class="r i1" id="L959"><span class="n">959</span><span class="t">(c) binds each project participant that signs the agreement, a person that assumes</span></div>
-<div class="r i1" id="L960"><span class="n">960</span><span class="t">the agreement, a person that acquires the project participant's right to receive</span></div>
-<div class="r i1" id="L961"><span class="n">961</span><span class="t">public financing under the agreement, and a project participant that acquires the</span></div>
-<div class="r i1" id="L962"><span class="n">962</span><span class="t">signing project participant's land in the project area;</span></div>
-<div class="r i1" id="L963"><span class="n">963</span><span class="t">(d) does not bind a person that is not a project participant and that:</span></div>
-<div class="r i2" id="L964"><span class="n">964</span><span class="t">(i) lends money or holds an obligation;</span></div>
-<div class="r i2" id="L965"><span class="n">965</span><span class="t">(ii) acquires land at or after the foreclosure of a lender's lien; or</span></div>
-<div class="r i2" id="L966"><span class="n">966</span><span class="t">(iii) buys a residential lot or unit; and</span></div>
-<div class="r i1" id="L967"><span class="n">967</span><span class="t">(e) is not barred by a statute of limitations until four years after the day on</span></div>
-<div class="r i1" id="L968"><span class="n">968</span><span class="t">which the statement described in Subsection (9) that discloses the shortfall is</span></div>
-<div class="r i1" id="L969"><span class="n">969</span><span class="t">posted.</span></div>
-<div class="r i0" id="L970"><span class="n">970</span><span class="t">(8) (a) The authority or related entity shall retain 20% of each payment of public</span></div>
-<div class="r i0" id="L971"><span class="n">971</span><span class="t">financing to a project participant until each commitment that falls due within three</span></div>
-<div class="r i0" id="L972"><span class="n">972</span><span class="t">years after the payment has been met.</span></div>
-<div class="r i1" id="L973"><span class="n">973</span><span class="t">(b) A person described in Subsection (7)(d)(i) or (ii) may not receive public</span></div>
-<div class="r i1" id="L974"><span class="n">974</span><span class="t">financing under the agreement until the person adopts the commitments in writing.</span></div>
-<div class="r i0" id="L975"><span class="n">975</span><span class="t">(9) Each year, a project participant that signed the agreement shall give the</span></div>
-<div class="r i0" id="L976"><span class="n">976</span><span class="t">authority a statement, signed by an officer, of the project participant's performance</span></div>
-<div class="r i0" id="L977"><span class="n">977</span><span class="t">against each commitment, and the authority shall post the statement and each</span></div>
-<div class="r i0" id="L978"><span class="n">978</span><span class="t">commitment on the authority's website.</span></div>
-<div class="r i0" id="L979"><span class="n">979</span><span class="t">(10) An amount repaid under this section shall be distributed to the affected taxing</span></div>
-<div class="r i0" id="L980"><span class="n">980</span><span class="t">entities in proportion to the property tax allocation each has forgone.</span></div>
-<div class="r i1 sec" id="L981" data-sec="63H-1-905.5"><span class="n">981</span><span class="t"><b>Section 8.</b> Section 63H-1-905.5 is enacted to read:</span></div>
-<div class="r i1 catch" id="L982"><span class="n">982</span><span class="t"><b>63H-1-905.5. Uniform tax rates -- Tax rebates and agreements prohibited.</b></span></div>
-<div class="r i0" id="L983"><span class="n">983</span><span class="t">(1) The authority may not levy or impose a municipal tax, as defined in Section</span></div>
-<div class="r i0" id="L984"><span class="n">984</span><span class="t">63H-1-102, at a rate that differs among taxpayers within a project area.</span></div>
-<div class="r i0" id="L985"><span class="n">985</span><span class="t">(2) (a) The combined rate of the MIDA energy tax described in Section 63H-1-204 and</span></div>
-<div class="r i0" id="L986"><span class="n">986</span><span class="t">any municipal energy tax that the authority levies or imposes shall be the same in</span></div>
-<div class="r i0" id="L987"><span class="n">987</span><span class="t">every nonmilitary project area and shall apply to all energy on which the tax may be</span></div>
-<div class="r i0" id="L988"><span class="n">988</span><span class="t">imposed, without a tier, an exemption, or a classification based on the customer or on</span></div>
-<div class="r i0" id="L989"><span class="n">989</span><span class="t">the volume, voltage, or use of the energy.</span></div>
-<div class="r i1" id="L990"><span class="n">990</span><span class="t">(b) The board may set or change the rate described in Subsection (2)(a) only by an</span></div>
-<div class="r i1" id="L991"><span class="n">991</span><span class="t">ordinance that the board adopts by a recorded vote in a public meeting, after a</span></div>
-<div class="r i1" id="L992"><span class="n">992</span><span class="t">public hearing.</span></div>
-<div class="r i1" id="L993"><span class="n">993</span><span class="t">(c) An ordinance that lowers the rate described in Subsection (2)(a):</span></div>
-<div class="r i2" id="L994"><span class="n">994</span><span class="t">(i) may be adopted only after a notice of the public hearing that states, for</span></div>
-<div class="r i2" id="L995"><span class="n">995</span><span class="t">each nonmilitary project area, the revenue the tax produced in the preceding</span></div>
-<div class="r i2" id="L996"><span class="n">996</span><span class="t">fiscal year and the estimated reduction; and</span></div>
-<div class="r i2" id="L997"><span class="n">997</span><span class="t">(ii) takes effect no sooner than July 1 following the next annual general</span></div>
-<div class="r i2" id="L998"><span class="n">998</span><span class="t">session of the Legislature.</span></div>
-<div class="r i1" id="L999"><span class="n">999</span><span class="t">(d) A rate that a protected obligation fixes for a taxpayer does not violate</span></div>
-<div class="r i1" id="L1000"><span class="n">1000</span><span class="t">Subsection (2)(a) and does not require the board to change the rate that applies to</span></div>
-<div class="r i1" id="L1001"><span class="n">1001</span><span class="t">another taxpayer.</span></div>
-<div class="r i0" id="L1002"><span class="n">1002</span><span class="t">(3) The authority or a related entity may not reduce, refund, rebate, or credit a tax</span></div>
-<div class="r i0" id="L1003"><span class="n">1003</span><span class="t">described in this section, exempt a taxpayer from the tax, or agree to do any of those</span></div>
-<div class="r i0" id="L1004"><span class="n">1004</span><span class="t">things, and an agreement that violates this Subsection (3) is void.</span></div>
-<div class="r i1 sec" id="L1005" data-sec="63H-1-906"><span class="n">1005</span><span class="t"><b>Section 9.</b> Section 63H-1-906 is enacted to read:</span></div>
-<div class="r i1 catch" id="L1006"><span class="n">1006</span><span class="t"><b>63H-1-906. Governor approval -- Written findings.</b></span></div>
-<div class="r i0" id="L1007"><span class="n">1007</span><span class="t">(1) (a) Without the governor's written approval, the authority or a related entity may</span></div>
-<div class="r i0" id="L1008"><span class="n">1008</span><span class="t">not, and another public entity may not under an agreement with the authority or a</span></div>
-<div class="r i0" id="L1009"><span class="n">1009</span><span class="t">related entity:</span></div>
-<div class="r i2" id="L1010"><span class="n">1010</span><span class="t">(i) create a project area that includes, or expand a project area to include,</span></div>
-<div class="r i2" id="L1011"><span class="n">1011</span><span class="t">land that is not federal military land;</span></div>
-<div class="r i2" id="L1012"><span class="n">1012</span><span class="t">(ii) issue or incur an obligation that is payable from or secured by, in whole</span></div>
-<div class="r i2" id="L1013"><span class="n">1013</span><span class="t">or in part, public financing derived from a nonmilitary project area, or the</span></div>
-<div class="r i2" id="L1014"><span class="n">1014</span><span class="t">proceeds of which are used on or for the benefit of land that is not federal</span></div>
-<div class="r i2" id="L1015"><span class="n">1015</span><span class="t">military land, if the obligation, together with every other such obligation that</span></div>
-<div class="r i2" id="L1016"><span class="n">1016</span><span class="t">any issuer issued or incurred for that project area in the preceding 36 months,</span></div>
-<div class="r i2" id="L1017"><span class="n">1017</span><span class="t">exceeds $50,000,000, measured by the greater of the proceeds received and the</span></div>
-<div class="r i2" id="L1018"><span class="n">1018</span><span class="t">amount payable at maturity excluding current interest; or</span></div>
-<div class="r i2" id="L1019"><span class="n">1019</span><span class="t">(iii) enter into an agreement or make a payment, if the public financing</span></div>
-<div class="r i2" id="L1020"><span class="n">1020</span><span class="t">provided or committed for that project area in the preceding 36 months,</span></div>
-<div class="r i2" id="L1021"><span class="n">1021</span><span class="t">including under the agreement or payment, other than an amount described in</span></div>
-<div class="r i2" id="L1022"><span class="n">1022</span><span class="t">Subsection (1)(b)(iv), exceeds $50,000,000.</span></div>
-<div class="r i1" id="L1023"><span class="n">1023</span><span class="t">(b) For purposes of this Subsection (1):</span></div>
-<div class="r i2" id="L1024"><span class="n">1024</span><span class="t">(i) a project area includes each noncontiguous portion of the project area;</span></div>
-<div class="r i2" id="L1025"><span class="n">1025</span><span class="t">(ii) the amount of an agreement that does not state a maximum amount is the</span></div>
-<div class="r i2" id="L1026"><span class="n">1026</span><span class="t">largest amount that could be paid under the agreement over the agreement's term;</span></div>
-<div class="r i2" id="L1027"><span class="n">1027</span><span class="t">(iii) Subsection (1)(a)(ii) does not apply to a refunding obligation that</span></div>
-<div class="r i2" id="L1028"><span class="n">1028</span><span class="t">complies with Subsection 63H-1-908(6); and</span></div>
-<div class="r i2" id="L1029"><span class="n">1029</span><span class="t">(iv) Subsection (1)(a)(iii) does not count:</span></div>
-<div class="r i3" id="L1030"><span class="n">1030</span><span class="t">(A) a payment that the terms of a protected obligation require;</span></div>
-<div class="r i3" id="L1031"><span class="n">1031</span><span class="t">(B) debt service on an obligation that was approved under this section or</span></div>
-<div class="r i3" id="L1032"><span class="n">1032</span><span class="t">that Subsection (1)(a)(ii) did not require to be approved;</span></div>
-<div class="r i3" id="L1033"><span class="n">1033</span><span class="t">(C) a transfer between the authority and a related entity; or</span></div>
-<div class="r i3" id="L1034"><span class="n">1034</span><span class="t">(D) a payment described in Subsection 63H-1-905(1)(e).</span></div>
-<div class="r i1" id="L1035"><span class="n">1035</span><span class="t">(c) (i) The governor may approve a financing plan for one nonmilitary project area</span></div>
-<div class="r i1" id="L1036"><span class="n">1036</span><span class="t">if the plan states:</span></div>
-<div class="r i3" id="L1037"><span class="n">1037</span><span class="t">(A) the maximum total amount of obligations and agreements, measured as</span></div>
-<div class="r i3" id="L1038"><span class="n">1038</span><span class="t">described in Subsections (1)(a)(ii) and (1)(b)(ii);</span></div>
-<div class="r i3" id="L1039"><span class="n">1039</span><span class="t">(B) a period of no more than five years;</span></div>
-<div class="r i3" id="L1040"><span class="n">1040</span><span class="t">(C) each issuer;</span></div>
-<div class="r i3" id="L1041"><span class="n">1041</span><span class="t">(D) each use, by the category in Subsection 63H-1-905(1), and the maximum</span></div>
-<div class="r i3" id="L1042"><span class="n">1042</span><span class="t">amount for each use;</span></div>
-<div class="r i3" id="L1043"><span class="n">1043</span><span class="t">(E) each project participant that will receive public financing and the</span></div>
-<div class="r i3" id="L1044"><span class="n">1044</span><span class="t">maximum amount for each; and</span></div>
-<div class="r i3" id="L1045"><span class="n">1045</span><span class="t">(F) the latest final maturity of any obligation.</span></div>
-<div class="r i2" id="L1046"><span class="n">1046</span><span class="t">(ii) Subsections (2) and (3) apply to a request to approve a financing plan.</span></div>
-<div class="r i2" id="L1047"><span class="n">1047</span><span class="t">(iii) An obligation or agreement that is within an approved financing plan does</span></div>
-<div class="r i2" id="L1048"><span class="n">1048</span><span class="t">not require a separate approval under Subsection (1)(a)(ii) or (iii) if, at</span></div>
-<div class="r i2" id="L1049"><span class="n">1049</span><span class="t">least 15 days before the obligation is issued or incurred or the agreement is</span></div>
-<div class="r i2" id="L1050"><span class="n">1050</span><span class="t">signed, the authority posts on the Utah Public Notice Website, created in</span></div>
-<div class="r i2" id="L1051"><span class="n">1051</span><span class="t">Section 63A-16-601, a certificate, signed by the authority's chief financial</span></div>
-<div class="r i2" id="L1052"><span class="n">1052</span><span class="t">officer and legal counsel, that states the amount, issuer, use, and recipient,</span></div>
-<div class="r i2" id="L1053"><span class="n">1053</span><span class="t">the amount remaining under each maximum in the plan, and that the obligation or</span></div>
-<div class="r i2" id="L1054"><span class="n">1054</span><span class="t">agreement complies with the plan and with this part.</span></div>
-<div class="r i2" id="L1055"><span class="n">1055</span><span class="t">(iv) A financing plan may not be extended or renewed, and only one financing</span></div>
-<div class="r i2" id="L1056"><span class="n">1056</span><span class="t">plan may be in effect for a project area at a time.</span></div>
-<div class="r i2" id="L1057"><span class="n">1057</span><span class="t">(v) An approved financing plan does not excuse compliance with any other</span></div>
-<div class="r i2" id="L1058"><span class="n">1058</span><span class="t">requirement of this part.</span></div>
-<div class="r i0" id="L1059"><span class="n">1059</span><span class="t">(2) With a request for approval, the authority shall submit to the governor and post</span></div>
-<div class="r i0" id="L1060"><span class="n">1060</span><span class="t">on the Utah Public Notice Website:</span></div>
-<div class="r i1" id="L1061"><span class="n">1061</span><span class="t">(a) the independent analysis described in Subsection 63H-1-904(4), if one is</span></div>
-<div class="r i1" id="L1062"><span class="n">1062</span><span class="t">required;</span></div>
-<div class="r i1" id="L1063"><span class="n">1063</span><span class="t">(b) each consent resolution adopted under Section 63H-1-904; and</span></div>
-<div class="r i1" id="L1064"><span class="n">1064</span><span class="t">(c) a certification, signed by the authority's chief financial officer and legal</span></div>
-<div class="r i1" id="L1065"><span class="n">1065</span><span class="t">counsel, that each classification under Section 63H-1-902 on which the request</span></div>
-<div class="r i1" id="L1066"><span class="n">1066</span><span class="t">relies is correct and that the proposal complies with Sections 63H-1-903 through</span></div>
-<div class="r i1" id="L1067"><span class="n">1067</span><span class="t">63H-1-905.2.</span></div>
-<div class="r i0" id="L1068"><span class="n">1068</span><span class="t">(3) The governor may approve a request only by written findings, published at least 10</span></div>
-<div class="r i0" id="L1069"><span class="n">1069</span><span class="t">days before the approval takes effect, that:</span></div>
-<div class="r i1" id="L1070"><span class="n">1070</span><span class="t">(a) the proposal complies with this part;</span></div>
-<div class="r i1" id="L1071"><span class="n">1071</span><span class="t">(b) each affected taxing entity from whose levy the authority or a related entity</span></div>
-<div class="r i1" id="L1072"><span class="n">1072</span><span class="t">will receive property tax allocation has consented under Section 63H-1-904;</span></div>
-<div class="r i1" id="L1073"><span class="n">1073</span><span class="t">(c) the infrastructure or development would not reasonably be expected to occur</span></div>
-<div class="r i1" id="L1074"><span class="n">1074</span><span class="t">without the public financing, which the governor shall find after considering any</span></div>
-<div class="r i1" id="L1075"><span class="n">1075</span><span class="t">independent analysis described in Subsection 63H-1-904(4), stating the reasons if</span></div>
-<div class="r i1" id="L1076"><span class="n">1076</span><span class="t">the finding differs from the conclusion of the independent analysis; and</span></div>
-<div class="r i1" id="L1077"><span class="n">1077</span><span class="t">(d) the public benefit of the proposal exceeds the revenue the affected taxing</span></div>
-<div class="r i1" id="L1078"><span class="n">1078</span><span class="t">entities forgo.</span></div>
-<div class="r i0" id="L1079"><span class="n">1079</span><span class="t">(4) The governor's approval does not substitute for the consent of an affected taxing</span></div>
-<div class="r i0" id="L1080"><span class="n">1080</span><span class="t">entity under Section 63H-1-904.</span></div>
-<div class="r i0" id="L1081"><span class="n">1081</span><span class="t">(5) (a) The governor may approve a request within 60 days after the day on which the</span></div>
-<div class="r i0" id="L1082"><span class="n">1082</span><span class="t">authority posts a complete request under Subsection (2).</span></div>
-<div class="r i1" id="L1083"><span class="n">1083</span><span class="t">(b) A request that the governor does not approve in writing within the period</span></div>
-<div class="r i1" id="L1084"><span class="n">1084</span><span class="t">described in Subsection (5)(a) is denied.</span></div>
-<div class="r i1" id="L1085"><span class="n">1085</span><span class="t">(c) The independent analysis is advisory and does not bind the governor.</span></div>
-<div class="r i1" id="L1086"><span class="n">1086</span><span class="t">(d) The governor's approval is a condition on the authority's power to act and does</span></div>
-<div class="r i1" id="L1087"><span class="n">1087</span><span class="t">not create a right to public financing in any person.</span></div>
-<div class="r i0" id="L1088"><span class="n">1088</span><span class="t">(6) The authority or a related entity may not provide more than $5,000,000 of public</span></div>
-<div class="r i0" id="L1089"><span class="n">1089</span><span class="t">financing in 36 months that benefits land owned or developed by a project participant</span></div>
-<div class="r i0" id="L1090"><span class="n">1090</span><span class="t">in a nonmilitary project area unless an independent analysis described in Subsection</span></div>
-<div class="r i0" id="L1091"><span class="n">1091</span><span class="t">63H-1-904(4) has been posted on the Utah Public Notice Website for at least 30 days.</span></div>
-<div class="r i1 sec" id="L1092" data-sec="63H-1-907"><span class="n">1092</span><span class="t"><b>Section 10.</b> Section 63H-1-907 is enacted to read:</span></div>
-<div class="r i1 catch" id="L1093"><span class="n">1093</span><span class="t"><b>63H-1-907. Audits -- Eligibility of covered officials -- Recusal -- Communications</b></span></div>
-<div class="r i1 catch" id="L1094"><span class="n">1094</span><span class="t"><b>with project participants -- Delegation.</b></span></div>
-<div class="r i0" id="L1095"><span class="n">1095</span><span class="t">(1) In addition to the requirements of Section 63H-1-704:</span></div>
-<div class="r i1" id="L1096"><span class="n">1096</span><span class="t">(a) the state auditor shall select the independent certified public accountant that</span></div>
-<div class="r i1" id="L1097"><span class="n">1097</span><span class="t">conducts each audit or financial report that the authority or a related entity is</span></div>
-<div class="r i1" id="L1098"><span class="n">1098</span><span class="t">required to obtain under Title 51, Chapter 2a, Accounting Reports from Political</span></div>
-<div class="r i1" id="L1099"><span class="n">1099</span><span class="t">Subdivisions, Interlocal Organizations, and Other Local Entities Act, or may</span></div>
-<div class="r i1" id="L1100"><span class="n">1100</span><span class="t">conduct the audit;</span></div>
-<div class="r i1" id="L1101"><span class="n">1101</span><span class="t">(b) the authority or related entity may not select the auditor;</span></div>
-<div class="r i1" id="L1102"><span class="n">1102</span><span class="t">(c) a related entity that has outstanding obligations, or that received public</span></div>
-<div class="r i1" id="L1103"><span class="n">1103</span><span class="t">financing in the fiscal year, shall obtain an annual audit without regard to the</span></div>
-<div class="r i1" id="L1104"><span class="n">1104</span><span class="t">dollar amounts described in Section 51-2a-201;</span></div>
-<div class="r i1" id="L1105"><span class="n">1105</span><span class="t">(d) the authority shall pay the cost of each audit, including the state auditor's</span></div>
-<div class="r i1" id="L1106"><span class="n">1106</span><span class="t">cost to select and oversee the auditor, and the state auditor shall bill that cost</span></div>
-<div class="r i1" id="L1107"><span class="n">1107</span><span class="t">to the authority; and</span></div>
-<div class="r i1" id="L1108"><span class="n">1108</span><span class="t">(e) each audit shall:</span></div>
-<div class="r i2" id="L1109"><span class="n">1109</span><span class="t">(i) test each amount treated as eligible service cost;</span></div>
-<div class="r i2" id="L1110"><span class="n">1110</span><span class="t">(ii) test each payment made under Section 63H-1-905.1;</span></div>
-<div class="r i2" id="L1111"><span class="n">1111</span><span class="t">(iii) test each statement described in Subsection 63H-1-905.2(9) and compliance</span></div>
-<div class="r i2" id="L1112"><span class="n">1112</span><span class="t">with Subsection 63H-1-907.5(6); and</span></div>
-<div class="r i2" id="L1113"><span class="n">1113</span><span class="t">(iv) include a schedule of public financing provided to or for the benefit of a</span></div>
-<div class="r i2" id="L1114"><span class="n">1114</span><span class="t">private person on land in an installation project area.</span></div>
-<div class="r i0" id="L1115"><span class="n">1115</span><span class="t">(2) An individual may not serve as a covered official if the individual:</span></div>
-<div class="r i1" id="L1116"><span class="n">1116</span><span class="t">(a) within the preceding two years, held a license as a lobbyist under Section</span></div>
-<div class="r i1" id="L1117"><span class="n">1117</span><span class="t">36-11-103;</span></div>
-<div class="r i1" id="L1118"><span class="n">1118</span><span class="t">(b) within the preceding two years, accepted compensation to communicate with the</span></div>
-<div class="r i1" id="L1119"><span class="n">1119</span><span class="t">authority, a related entity, or a covered official for the purpose of influencing</span></div>
-<div class="r i1" id="L1120"><span class="n">1120</span><span class="t">an action of the authority or a related entity on behalf of another person, other</span></div>
-<div class="r i1" id="L1121"><span class="n">1121</span><span class="t">than:</span></div>
-<div class="r i2" id="L1122"><span class="n">1122</span><span class="t">(i) as an officer, employee, or retained counsel or representative of a</span></div>
-<div class="r i2" id="L1123"><span class="n">1123</span><span class="t">governmental entity acting within the scope of official duties or the</span></div>
-<div class="r i2" id="L1124"><span class="n">1124</span><span class="t">engagement;</span></div>
-<div class="r i2" id="L1125"><span class="n">1125</span><span class="t">(ii) by testimony or written comment that is part of the record of a public</span></div>
-<div class="r i2" id="L1126"><span class="n">1126</span><span class="t">meeting or public hearing;</span></div>
-<div class="r i2" id="L1127"><span class="n">1127</span><span class="t">(iii) as a party or counsel in a judicial or administrative proceeding; or</span></div>
-<div class="r i2" id="L1128"><span class="n">1128</span><span class="t">(iv) in submitting a bid or proposal in a public procurement;</span></div>
-<div class="r i1" id="L1129"><span class="n">1129</span><span class="t">(c) within the preceding two years, was an owner, partner, or employee of a</span></div>
-<div class="r i1" id="L1130"><span class="n">1130</span><span class="t">lobbying firm; or</span></div>
-<div class="r i1" id="L1131"><span class="n">1131</span><span class="t">(d) is the spouse of an individual described in Subsection (2)(a), (b), or (c).</span></div>
-<div class="r i0" id="L1132"><span class="n">1132</span><span class="t">(3) (a) An individual may not serve as a covered official if the individual:</span></div>
-<div class="r i2" id="L1133"><span class="n">1133</span><span class="t">(i) is a project participant, holds a financial interest in a project</span></div>
-<div class="r i2" id="L1134"><span class="n">1134</span><span class="t">participant, or is an agent of a project participant; or</span></div>
-<div class="r i2" id="L1135"><span class="n">1135</span><span class="t">(ii) within the preceding two years, was an officer, director, manager, or agent</span></div>
-<div class="r i2" id="L1136"><span class="n">1136</span><span class="t">of a project participant, held an ownership interest in a project participant of</span></div>
-<div class="r i2" id="L1137"><span class="n">1137</span><span class="t">10% or more or with a value of $10,000 or more, or received from a project</span></div>
-<div class="r i2" id="L1138"><span class="n">1138</span><span class="t">participant compensation of $10,000 or more in a calendar year as an employee,</span></div>
-<div class="r i2" id="L1139"><span class="n">1139</span><span class="t">consultant, attorney, broker, or otherwise.</span></div>
-<div class="r i1" id="L1140"><span class="n">1140</span><span class="t">(b) A project participant may take part in a matter before a deciding body only as</span></div>
-<div class="r i1" id="L1141"><span class="n">1141</span><span class="t">an applicant or counterparty.</span></div>
-<div class="r i1" id="L1142"><span class="n">1142</span><span class="t">(c) Notwithstanding Sections 17D-4-202 and 17D-4-202.2 and the governing document</span></div>
-<div class="r i1" id="L1143"><span class="n">1143</span><span class="t">of a public infrastructure district that the authority creates:</span></div>
-<div class="r i2" id="L1144"><span class="n">1144</span><span class="t">(i) this section applies to each member of the district's governing body;</span></div>
-<div class="r i2" id="L1145"><span class="n">1145</span><span class="t">(ii) a project participant may not appoint, nominate, designate, or remove a</span></div>
-<div class="r i2" id="L1146"><span class="n">1146</span><span class="t">member or an alternate member of the district's governing body; and</span></div>
-<div class="r i2" id="L1147"><span class="n">1147</span><span class="t">(iii) the board shall appoint an eligible individual to each seat that a project</span></div>
-<div class="r i2" id="L1148"><span class="n">1148</span><span class="t">participant would otherwise fill and to each seat that this section vacates or</span></div>
-<div class="r i2" id="L1149"><span class="n">1149</span><span class="t">leaves unfilled.</span></div>
-<div class="r i1" id="L1150"><span class="n">1150</span><span class="t">(d) A project participant may not select, direct, or pay the compensation of a</span></div>
-<div class="r i1" id="L1151"><span class="n">1151</span><span class="t">covered official, except by paying to the authority or a related entity a fee or</span></div>
-<div class="r i1" id="L1152"><span class="n">1152</span><span class="t">reimbursement that the authority or related entity controls.</span></div>
-<div class="r i1" id="L1153"><span class="n">1153</span><span class="t">(e) An individual may not serve as a covered official described in Subsection</span></div>
-<div class="r i1" id="L1154"><span class="n">1154</span><span class="t">63H-1-901(5)(b) as a contractor, and the individual's firm may not provide the</span></div>
-<div class="r i1" id="L1155"><span class="n">1155</span><span class="t">service, if within the preceding two years the individual or the firm performed</span></div>
-<div class="r i1" id="L1156"><span class="n">1156</span><span class="t">services for a project participant in connection with the authority, a related</span></div>
-<div class="r i1" id="L1157"><span class="n">1157</span><span class="t">entity, or a project area.</span></div>
-<div class="r i1" id="L1158"><span class="n">1158</span><span class="t">(f) The authority or a related entity may not pay, pledge, or transfer public</span></div>
-<div class="r i1" id="L1159"><span class="n">1159</span><span class="t">financing to a public infrastructure district or other entity that is not a related</span></div>
-<div class="r i1" id="L1160"><span class="n">1160</span><span class="t">entity, other than a county, a municipality, or a school district, if a member of</span></div>
-<div class="r i1" id="L1161"><span class="n">1161</span><span class="t">the recipient's governing body is ineligible under Subsection (3)(a) or was</span></div>
-<div class="r i1" id="L1162"><span class="n">1162</span><span class="t">appointed by a project participant.</span></div>
-<div class="r i0" id="L1163"><span class="n">1163</span><span class="t">(4) (a) An individual who is serving as a covered official on the effective date and</span></div>
-<div class="r i0" id="L1164"><span class="n">1164</span><span class="t">who is ineligible under Subsection (2) or (3)(a) vacates the position 90 days after</span></div>
-<div class="r i0" id="L1165"><span class="n">1165</span><span class="t">the effective date, unless the individual has become eligible under Subsection (4)(b).</span></div>
-<div class="r i1" id="L1166"><span class="n">1166</span><span class="t">(b) For purposes of this Subsection (4), an individual becomes eligible only if,</span></div>
-<div class="r i1" id="L1167"><span class="n">1167</span><span class="t">within the 90 days:</span></div>
-<div class="r i2" id="L1168"><span class="n">1168</span><span class="t">(i) the individual, or for ineligibility under Subsection (2)(d) the</span></div>
-<div class="r i2" id="L1169"><span class="n">1169</span><span class="t">individual's spouse, surrenders each license and ends each relationship and</span></div>
-<div class="r i2" id="L1170"><span class="n">1170</span><span class="t">activity that causes the ineligibility, and keeps no ownership interest in,</span></div>
-<div class="r i2" id="L1171"><span class="n">1171</span><span class="t">right to return to, or right to compensation from the person with which the</span></div>
-<div class="r i2" id="L1172"><span class="n">1172</span><span class="t">relationship existed, other than a fixed payment for work performed before the</span></div>
-<div class="r i2" id="L1173"><span class="n">1173</span><span class="t">effective date or a vested retirement benefit; and</span></div>
-<div class="r i2" id="L1174"><span class="n">1174</span><span class="t">(ii) the individual files with the authority, and the authority posts on the</span></div>
-<div class="r i2" id="L1175"><span class="n">1175</span><span class="t">authority's website, a signed statement of the date on which and the manner in</span></div>
-<div class="r i2" id="L1176"><span class="n">1176</span><span class="t">which Subsection (4)(b)(i) was satisfied.</span></div>
-<div class="r i1" id="L1177"><span class="n">1177</span><span class="t">(c) The two-year periods described in Subsections (2) and (3)(a)(ii) do not apply</span></div>
-<div class="r i1" id="L1178"><span class="n">1178</span><span class="t">to a license, relationship, or activity that is ended in compliance with Subsection</span></div>
-<div class="r i1" id="L1179"><span class="n">1179</span><span class="t">(4)(b).</span></div>
-<div class="r i1" id="L1180"><span class="n">1180</span><span class="t">(d) An individual who becomes eligible under Subsection (4)(b):</span></div>
-<div class="r i2" id="L1181"><span class="n">1181</span><span class="t">(i) vacates the position on the day on which the individual, or the spouse</span></div>
-<div class="r i2" id="L1182"><span class="n">1182</span><span class="t">described in Subsection (4)(b)(i), again holds a license or enters a</span></div>
-<div class="r i2" id="L1183"><span class="n">1183</span><span class="t">relationship or activity described in Subsection (2) or (3)(a); and</span></div>
-<div class="r i2" id="L1184"><span class="n">1184</span><span class="t">(ii) for two years after the day stated under Subsection (4)(b)(ii), may not</span></div>
-<div class="r i2" id="L1185"><span class="n">1185</span><span class="t">vote on, participate in, or negotiate a matter that involves a person for which</span></div>
-<div class="r i2" id="L1186"><span class="n">1186</span><span class="t">the individual performed an activity described in Subsection (2)(a) or (b), or a</span></div>
-<div class="r i2" id="L1187"><span class="n">1187</span><span class="t">project participant with which the individual had a relationship described in</span></div>
-<div class="r i2" id="L1188"><span class="n">1188</span><span class="t">Subsection (3)(a).</span></div>
-<div class="r i1" id="L1189"><span class="n">1189</span><span class="t">(e) Until an individual described in Subsection (4)(a) becomes eligible or vacates</span></div>
-<div class="r i1" id="L1190"><span class="n">1190</span><span class="t">the position, the individual may not vote on, participate in, or negotiate a matter</span></div>
-<div class="r i1" id="L1191"><span class="n">1191</span><span class="t">that involves public financing.</span></div>
-<div class="r i0" id="L1192"><span class="n">1192</span><span class="t">(5) (a) (i) Except as provided in Subsection (5)(a)(ii), an individual who becomes</span></div>
-<div class="r i0" id="L1193"><span class="n">1193</span><span class="t">ineligible under Subsection (2) or (3)(a) while serving vacates the position on the</span></div>
-<div class="r i0" id="L1194"><span class="n">1194</span><span class="t">day on which the individual becomes ineligible.</span></div>
-<div class="r i2" id="L1195"><span class="n">1195</span><span class="t">(ii) If the ineligibility results from the act of a person other than the</span></div>
-<div class="r i2" id="L1196"><span class="n">1196</span><span class="t">individual, the individual vacates the position 30 days after the day on which</span></div>
-<div class="r i2" id="L1197"><span class="n">1197</span><span class="t">the individual knows or reasonably should know of the ineligibility, unless</span></div>
-<div class="r i2" id="L1198"><span class="n">1198</span><span class="t">within that period the relationship that causes the ineligibility ends.</span></div>
-<div class="r i2" id="L1199"><span class="n">1199</span><span class="t">(iii) During the period described in Subsection (5)(a)(ii), the individual may</span></div>
-<div class="r i2" id="L1200"><span class="n">1200</span><span class="t">not vote on, participate in, or negotiate a matter that involves the person</span></div>
-<div class="r i2" id="L1201"><span class="n">1201</span><span class="t">whose relationship to the individual causes the ineligibility.</span></div>
-<div class="r i2" id="L1202"><span class="n">1202</span><span class="t">(iv) Notwithstanding Subsection 63H-1-303(2), an individual who vacates a</span></div>
-<div class="r i2" id="L1203"><span class="n">1203</span><span class="t">position under this section may not continue to serve until a successor is</span></div>
-<div class="r i2" id="L1204"><span class="n">1204</span><span class="t">appointed.</span></div>
-<div class="r i1" id="L1205"><span class="n">1205</span><span class="t">(b) Before taking office and annually thereafter, a covered official shall file</span></div>
-<div class="r i1" id="L1206"><span class="n">1206</span><span class="t">with the authority, and the authority shall post on the authority's website, a</span></div>
-<div class="r i1" id="L1207"><span class="n">1207</span><span class="t">signed statement that the individual is eligible under this section.</span></div>
-<div class="r i1" id="L1208"><span class="n">1208</span><span class="t">(c) This section determines only whether an individual may serve as a covered</span></div>
-<div class="r i1" id="L1209"><span class="n">1209</span><span class="t">official, and does not affect an elective office that the individual holds or a</span></div>
-<div class="r i1" id="L1210"><span class="n">1210</span><span class="t">right to payment for services already performed.</span></div>
-<div class="r i1" id="L1211"><span class="n">1211</span><span class="t">(d) A person that may bring an action under Section 63H-1-909 may bring an action</span></div>
-<div class="r i1" id="L1212"><span class="n">1212</span><span class="t">to determine whether an individual is ineligible under this section, and a covered</span></div>
-<div class="r i1" id="L1213"><span class="n">1213</span><span class="t">official who is entitled by law or contract to notice and a hearing before removal</span></div>
-<div class="r i1" id="L1214"><span class="n">1214</span><span class="t">retains that entitlement as to the facts of ineligibility.</span></div>
-<div class="r i0" id="L1215"><span class="n">1215</span><span class="t">(6) (a) In addition to the disclosure required by Section 63H-1-304, a covered</span></div>
-<div class="r i0" id="L1216"><span class="n">1216</span><span class="t">official shall disclose in a public meeting an interest described in this Subsection</span></div>
-<div class="r i0" id="L1217"><span class="n">1217</span><span class="t">(6)(a), and may not vote on, participate in, or negotiate a matter that affects a</span></div>
-<div class="r i0" id="L1218"><span class="n">1218</span><span class="t">project area, including an authority-wide matter that authorizes or funds public</span></div>
-<div class="r i0" id="L1219"><span class="n">1219</span><span class="t">financing in the project area, if the covered official knows or reasonably should know</span></div>
-<div class="r i0" id="L1220"><span class="n">1220</span><span class="t">that the covered official, a member of the covered official's immediate family, or a</span></div>
-<div class="r i0" id="L1221"><span class="n">1221</span><span class="t">person in which either holds a financial interest:</span></div>
-<div class="r i2" id="L1222"><span class="n">1222</span><span class="t">(i) holds an interest in real property within the project area;</span></div>
-<div class="r i2" id="L1223"><span class="n">1223</span><span class="t">(ii) holds an interest in real property, other than the primary residence of the</span></div>
-<div class="r i2" id="L1224"><span class="n">1224</span><span class="t">covered official, within one mile of the project area boundary; or</span></div>
-<div class="r i2" id="L1225"><span class="n">1225</span><span class="t">(iii) holds a financial interest in a project participant.</span></div>
-<div class="r i1" id="L1226"><span class="n">1226</span><span class="t">(b) For a member of the covered official's immediate family other than a spouse,</span></div>
-<div class="r i1" id="L1227"><span class="n">1227</span><span class="t">employment in a position that is not an officer, director, or manager position is</span></div>
-<div class="r i1" id="L1228"><span class="n">1228</span><span class="t">not a financial interest for purposes of Subsection (6)(a).</span></div>
-<div class="r i1" id="L1229"><span class="n">1229</span><span class="t">(c) An interest in a primary residence within the project area does not disqualify</span></div>
-<div class="r i1" id="L1230"><span class="n">1230</span><span class="t">a covered official under Subsection (6)(a)(i) from a matter whose effect on the</span></div>
-<div class="r i1" id="L1231"><span class="n">1231</span><span class="t">residence is not distinguishable from the matter's effect on primary residences in</span></div>
-<div class="r i1" id="L1232"><span class="n">1232</span><span class="t">the project area generally.</span></div>
-<div class="r i1" id="L1233"><span class="n">1233</span><span class="t">(d) A covered official who is disqualified from a part of an authority-wide matter</span></div>
-<div class="r i1" id="L1234"><span class="n">1234</span><span class="t">may vote on the remainder if the deciding body votes separately on the part that</span></div>
-<div class="r i1" id="L1235"><span class="n">1235</span><span class="t">authorizes or funds public financing in the project area.</span></div>
-<div class="r i1" id="L1236"><span class="n">1236</span><span class="t">(e) A covered official who is disqualified under this Subsection (6) is not counted</span></div>
-<div class="r i1" id="L1237"><span class="n">1237</span><span class="t">in determining a quorum for the matter.</span></div>
-<div class="r i0" id="L1238"><span class="n">1238</span><span class="t">(7) (a) Within 30 days after the effective date, and each January thereafter, the</span></div>
-<div class="r i0" id="L1239"><span class="n">1239</span><span class="t">official or body that appoints a member of a deciding body may designate a standing</span></div>
-<div class="r i0" id="L1240"><span class="n">1240</span><span class="t">alternate for the member.</span></div>
-<div class="r i1" id="L1241"><span class="n">1241</span><span class="t">(b) The board shall designate a standing alternate for a member:</span></div>
-<div class="r i2" id="L1242"><span class="n">1242</span><span class="t">(i) for whom no standing alternate is designated under Subsection (7)(a);</span></div>
-<div class="r i2" id="L1243"><span class="n">1243</span><span class="t">(ii) who is elected; or</span></div>
-<div class="r i2" id="L1244"><span class="n">1244</span><span class="t">(iii) whose seat is not filled by a public official or public body.</span></div>
-<div class="r i1" id="L1245"><span class="n">1245</span><span class="t">(c) The authority shall post each designation on the authority's website.</span></div>
-<div class="r i1" id="L1246"><span class="n">1246</span><span class="t">(d) A standing alternate shall meet the qualifications for the member's seat and be</span></div>
-<div class="r i1" id="L1247"><span class="n">1247</span><span class="t">eligible under this section.</span></div>
-<div class="r i1" id="L1248"><span class="n">1248</span><span class="t">(e) A standing alternate acts in place of a member only on a matter from which the</span></div>
-<div class="r i1" id="L1249"><span class="n">1249</span><span class="t">member is disqualified under Subsection (6) or (8)(e), and only if the standing</span></div>
-<div class="r i1" id="L1250"><span class="n">1250</span><span class="t">alternate is not disqualified.</span></div>
-<div class="r i1" id="L1251"><span class="n">1251</span><span class="t">(f) If, after Subsection (7)(e) is applied, fewer than a majority of the authorized</span></div>
-<div class="r i1" id="L1252"><span class="n">1252</span><span class="t">membership of a deciding body, other than the board, can act on a matter, the board</span></div>
-<div class="r i1" id="L1253"><span class="n">1253</span><span class="t">decides the matter.</span></div>
-<div class="r i0" id="L1254"><span class="n">1254</span><span class="t">(8) (a) As used in this Subsection (8), "pending matter" means a request, proposal, or</span></div>
-<div class="r i0" id="L1255"><span class="n">1255</span><span class="t">negotiation for public financing, from the day on which a project participant first</span></div>
-<div class="r i0" id="L1256"><span class="n">1256</span><span class="t">communicates the request, proposal, or negotiation to the authority or a related</span></div>
-<div class="r i0" id="L1257"><span class="n">1257</span><span class="t">entity until the day of final action on it.</span></div>
-<div class="r i1" id="L1258"><span class="n">1258</span><span class="t">(b) A member of a deciding body may communicate about a pending matter with a</span></div>
-<div class="r i1" id="L1259"><span class="n">1259</span><span class="t">project participant, or with a person acting on behalf of a project participant,</span></div>
-<div class="r i1" id="L1260"><span class="n">1260</span><span class="t">only:</span></div>
-<div class="r i2" id="L1261"><span class="n">1261</span><span class="t">(i) in a public meeting; or</span></div>
-<div class="r i2" id="L1262"><span class="n">1262</span><span class="t">(ii) in a writing, a copy of which the member delivers to the authority within</span></div>
-<div class="r i2" id="L1263"><span class="n">1263</span><span class="t">five business days.</span></div>
-<div class="r i1" id="L1264"><span class="n">1264</span><span class="t">(c) A covered official who is not a member of a deciding body may meet and</span></div>
-<div class="r i1" id="L1265"><span class="n">1265</span><span class="t">negotiate with a project participant about a pending matter, and the authority or</span></div>
-<div class="r i1" id="L1266"><span class="n">1266</span><span class="t">related entity shall keep a log that states, for each meeting or call, the date,</span></div>
-<div class="r i1" id="L1267"><span class="n">1267</span><span class="t">each individual who took part, the person that each individual represented, and the</span></div>
-<div class="r i1" id="L1268"><span class="n">1268</span><span class="t">subject.</span></div>
-<div class="r i1" id="L1269"><span class="n">1269</span><span class="t">(d) The log and each writing described in this Subsection (8) are records described</span></div>
-<div class="r i1" id="L1270"><span class="n">1270</span><span class="t">in Subsection 63H-1-907.5(3)(a), and the authority shall post them with the other</span></div>
-<div class="r i1" id="L1271"><span class="n">1271</span><span class="t">records described in that subsection.</span></div>
-<div class="r i1" id="L1272"><span class="n">1272</span><span class="t">(e) A member of a deciding body who receives a communication that does not comply</span></div>
-<div class="r i1" id="L1273"><span class="n">1273</span><span class="t">with Subsection (8)(b) shall describe the communication on the record at the next</span></div>
-<div class="r i1" id="L1274"><span class="n">1274</span><span class="t">public meeting at which the matter is considered, and a member who does not do so</span></div>
-<div class="r i1" id="L1275"><span class="n">1275</span><span class="t">is disqualified from the matter.</span></div>
-<div class="r i1" id="L1276"><span class="n">1276</span><span class="t">(f) This Subsection (8) does not apply to a communication that concerns only</span></div>
-<div class="r i1" id="L1277"><span class="n">1277</span><span class="t">scheduling or procedure.</span></div>
-<div class="r i0" id="L1278"><span class="n">1278</span><span class="t">(9) (a) A deciding body may not delegate the power to approve an obligation or an</span></div>
-<div class="r i0" id="L1279"><span class="n">1279</span><span class="t">agreement that provides public financing.</span></div>
-<div class="r i1" id="L1280"><span class="n">1280</span><span class="t">(b) A deciding body may delegate the power to negotiate, or to sign an obligation</span></div>
-<div class="r i1" id="L1281"><span class="n">1281</span><span class="t">or agreement that the deciding body has approved, including within limits that the</span></div>
-<div class="r i1" id="L1282"><span class="n">1282</span><span class="t">approval states, only to a covered official who is eligible under this section and</span></div>
-<div class="r i1" id="L1283"><span class="n">1283</span><span class="t">is not disqualified under Subsection (6) or (8)(e).</span></div>
-<div class="r i1 sec" id="L1284" data-sec="63H-1-907.5"><span class="n">1284</span><span class="t"><b>Section 11.</b> Section 63H-1-907.5 is enacted to read:</span></div>
-<div class="r i1 catch" id="L1285"><span class="n">1285</span><span class="t"><b>63H-1-907.5. Nondisclosure agreements prohibited -- Public disclosure of project</b></span></div>
-<div class="r i1 catch" id="L1286"><span class="n">1286</span><span class="t"><b>participants and financing terms -- Open meetings and records -- Beneficial owner</b></span></div>
-<div class="r i1 catch" id="L1287"><span class="n">1287</span><span class="t"><b>statements.</b></span></div>
-<div class="r i0" id="L1288"><span class="n">1288</span><span class="t">(1) The authority, a related entity, an affected taxing entity, a covered official, an</span></div>
-<div class="r i0" id="L1289"><span class="n">1289</span><span class="t">employee or contractor of the authority or a related entity, or an officer or employee</span></div>
-<div class="r i0" id="L1290"><span class="n">1290</span><span class="t">of an affected taxing entity may not enter into an agreement, or accept a condition,</span></div>
-<div class="r i0" id="L1291"><span class="n">1291</span><span class="t">that restricts disclosure of:</span></div>
-<div class="r i1" id="L1292"><span class="n">1292</span><span class="t">(a) the identity of a project participant; or</span></div>
-<div class="r i1" id="L1293"><span class="n">1293</span><span class="t">(b) the amount or terms of public financing that is proposed, offered, or provided.</span></div>
-<div class="r i0" id="L1294"><span class="n">1294</span><span class="t">(2) An agreement or condition that violates Subsection (1) is void.</span></div>
-<div class="r i0" id="L1295"><span class="n">1295</span><span class="t">(3) (a) Notwithstanding Subsections 63G-2-305(1), (2), (22), and (35), Section</span></div>
-<div class="r i0" id="L1296"><span class="n">1296</span><span class="t">63G-2-309, and Subsection 63H-1-202(8)(b), the following are public records beginning</span></div>
-<div class="r i0" id="L1297"><span class="n">1297</span><span class="t">on the day on which Subsection (3)(b) requires them to be posted:</span></div>
-<div class="r i2" id="L1298"><span class="n">1298</span><span class="t">(i) the identity of each project participant that would receive or benefit from</span></div>
-<div class="r i2" id="L1299"><span class="n">1299</span><span class="t">the public financing, each person that controls that project participant, and</span></div>
-<div class="r i2" id="L1300"><span class="n">1300</span><span class="t">each beneficial owner of either;</span></div>
-<div class="r i2" id="L1301"><span class="n">1301</span><span class="t">(ii) the amount and terms of the public financing proposed, offered, or</span></div>
-<div class="r i2" id="L1302"><span class="n">1302</span><span class="t">provided;</span></div>
-<div class="r i2" id="L1303"><span class="n">1303</span><span class="t">(iii) each draft and final agreement under which a person would receive public</span></div>
-<div class="r i2" id="L1304"><span class="n">1304</span><span class="t">financing; and</span></div>
-<div class="r i2" id="L1305"><span class="n">1305</span><span class="t">(iv) the log and each writing described in Subsection 63H-1-907(8).</span></div>
-<div class="r i1" id="L1306"><span class="n">1306</span><span class="t">(b) The authority or related entity shall post the records described in Subsection</span></div>
-<div class="r i1" id="L1307"><span class="n">1307</span><span class="t">(3)(a) on the Utah Public Notice Website, created in Section 63A-16-601, and on the</span></div>
-<div class="r i1" id="L1308"><span class="n">1308</span><span class="t">authority's website:</span></div>
-<div class="r i2" id="L1309"><span class="n">1309</span><span class="t">(i) on the day on which the authority makes a posting under Subsection</span></div>
-<div class="r i2" id="L1310"><span class="n">1310</span><span class="t">63H-1-904(3)(b); and</span></div>
-<div class="r i2" id="L1311"><span class="n">1311</span><span class="t">(ii) in every case, at least 30 days before the earlier of the day on which a</span></div>
-<div class="r i2" id="L1312"><span class="n">1312</span><span class="t">deciding body first votes on, and the day on which any person signs on behalf of</span></div>
-<div class="r i2" id="L1313"><span class="n">1313</span><span class="t">the authority or a related entity, a resolution, obligation, or agreement that</span></div>
-<div class="r i2" id="L1314"><span class="n">1314</span><span class="t">approves, authorizes, or commits public financing for the project participant,</span></div>
-<div class="r i2" id="L1315"><span class="n">1315</span><span class="t">including a preliminary resolution, a resolution that sets limits within which</span></div>
-<div class="r i2" id="L1316"><span class="n">1316</span><span class="t">an obligation may be issued, and an authorization to negotiate.</span></div>
-<div class="r i1" id="L1317"><span class="n">1317</span><span class="t">(c) A deciding body may not vote, and a person may not sign, as described in</span></div>
-<div class="r i1" id="L1318"><span class="n">1318</span><span class="t">Subsection (3)(b)(ii) until the 30 days have run.</span></div>
-<div class="r i1" id="L1319"><span class="n">1319</span><span class="t">(d) If, after the posting, the amount of public financing increases by more than</span></div>
-<div class="r i1" id="L1320"><span class="n">1320</span><span class="t">10%, a project participant or beneficial owner changes, or a term of an agreement</span></div>
-<div class="r i1" id="L1321"><span class="n">1321</span><span class="t">materially changes, the authority or related entity shall post the change at least</span></div>
-<div class="r i1" id="L1322"><span class="n">1322</span><span class="t">10 days before the vote or signing to which the change relates.</span></div>
-<div class="r i1" id="L1323"><span class="n">1323</span><span class="t">(e) For an obligation sold within limits that a deciding body approved in</span></div>
-<div class="r i1" id="L1324"><span class="n">1324</span><span class="t">compliance with this Subsection (3), the authority or related entity shall post the</span></div>
-<div class="r i1" id="L1325"><span class="n">1325</span><span class="t">final terms within five business days after the sale.</span></div>
-<div class="r i1" id="L1326"><span class="n">1326</span><span class="t">(f) A deciding body may not close a meeting under Section 52-4-205 to discuss the</span></div>
-<div class="r i1" id="L1327"><span class="n">1327</span><span class="t">amount or terms of public financing.</span></div>
-<div class="r i1" id="L1328"><span class="n">1328</span><span class="t">(g) For a matter on which the vote or signing described in Subsection (3)(b)(ii)</span></div>
-<div class="r i1" id="L1329"><span class="n">1329</span><span class="t">occurred before the effective date, the records described in Subsection (3)(a) are</span></div>
-<div class="r i1" id="L1330"><span class="n">1330</span><span class="t">public records beginning on the effective date.</span></div>
-<div class="r i0" id="L1331"><span class="n">1331</span><span class="t">(4) (a) Subsections (1) and (3) do not require the disclosure of:</span></div>
-<div class="r i2" id="L1332"><span class="n">1332</span><span class="t">(i) information that federal law prohibits the authority or related entity from</span></div>
-<div class="r i2" id="L1333"><span class="n">1333</span><span class="t">disclosing; or</span></div>
-<div class="r i2" id="L1334"><span class="n">1334</span><span class="t">(ii) a trade secret, as defined in Section 13-24-2, that does not disclose</span></div>
-<div class="r i2" id="L1335"><span class="n">1335</span><span class="t">information described in Subsection (3)(a)(i) or (ii).</span></div>
-<div class="r i1" id="L1336"><span class="n">1336</span><span class="t">(b) Before disclosing under Subsection (3)(a)(iii) a record that a person submitted</span></div>
-<div class="r i1" id="L1337"><span class="n">1337</span><span class="t">before the effective date with a claim under Section 63G-2-309, the authority or</span></div>
-<div class="r i1" id="L1338"><span class="n">1338</span><span class="t">related entity shall give the person 10 days' written notice, and the person may</span></div>
-<div class="r i1" id="L1339"><span class="n">1339</span><span class="t">designate for redaction a trade secret, as defined in Section 13-24-2, other than</span></div>
-<div class="r i1" id="L1340"><span class="n">1340</span><span class="t">information described in Subsection (3)(a)(i) or (ii).</span></div>
-<div class="r i0" id="L1341"><span class="n">1341</span><span class="t">(5) A related entity is subject to Title 52, Chapter 4, Open and Public Meetings Act,</span></div>
-<div class="r i0" id="L1342"><span class="n">1342</span><span class="t">and Title 63G, Chapter 2, Government Records Access and Management Act, to the same</span></div>
-<div class="r i0" id="L1343"><span class="n">1343</span><span class="t">extent as the authority under Subsections 63H-1-202(7) and (8).</span></div>
-<div class="r i0" id="L1344"><span class="n">1344</span><span class="t">(6) (a) A project participant shall file with the authority a statement, signed by an</span></div>
-<div class="r i0" id="L1345"><span class="n">1345</span><span class="t">officer who certifies that the statement is true and complete, that identifies each</span></div>
-<div class="r i0" id="L1346"><span class="n">1346</span><span class="t">beneficial owner of the project participant:</span></div>
-<div class="r i2" id="L1347"><span class="n">1347</span><span class="t">(i) before the project participant receives public financing or signs an</span></div>
-<div class="r i2" id="L1348"><span class="n">1348</span><span class="t">agreement with the authority or a related entity;</span></div>
-<div class="r i2" id="L1349"><span class="n">1349</span><span class="t">(ii) before more than $5,000,000 of public financing is used for infrastructure</span></div>
-<div class="r i2" id="L1350"><span class="n">1350</span><span class="t">that primarily benefits land that the project participant owns or develops; and</span></div>
-<div class="r i2" id="L1351"><span class="n">1351</span><span class="t">(iii) within 30 days after any change that occurs before the later of the day on</span></div>
-<div class="r i2" id="L1352"><span class="n">1352</span><span class="t">which the project participant last receives public financing and the day on</span></div>
-<div class="r i2" id="L1353"><span class="n">1353</span><span class="t">which each commitment under Section 63H-1-905.2 has been met.</span></div>
-<div class="r i1" id="L1354"><span class="n">1354</span><span class="t">(b) The authority shall post the statement on the authority's website and on the</span></div>
-<div class="r i1" id="L1355"><span class="n">1355</span><span class="t">Utah Public Notice Website.</span></div>
-<div class="r i1" id="L1356"><span class="n">1356</span><span class="t">(c) A project participant that fails to file, or that files a statement that is</span></div>
-<div class="r i1" id="L1357"><span class="n">1357</span><span class="t">materially false, is ineligible for public financing and shall repay, with interest</span></div>
-<div class="r i1" id="L1358"><span class="n">1358</span><span class="t">at the rate described in Subsection 15-1-1(2), public financing received while the</span></div>
-<div class="r i1" id="L1359"><span class="n">1359</span><span class="t">statement was missing or false, unless the failure or falsity was inadvertent and</span></div>
-<div class="r i1" id="L1360"><span class="n">1360</span><span class="t">the project participant corrects it within 30 days after written notice from the</span></div>
-<div class="r i1" id="L1361"><span class="n">1361</span><span class="t">authority, the auditor described in Subsection 63H-1-907(1), or an affected taxing</span></div>
-<div class="r i1" id="L1362"><span class="n">1362</span><span class="t">entity.</span></div>
-<div class="r i1" id="L1363"><span class="n">1363</span><span class="t">(d) Except for an individual described in Subsection 63H-1-901(4)(f), this</span></div>
-<div class="r i1" id="L1364"><span class="n">1364</span><span class="t">Subsection (6) does not require a project participant to identify a holder of less</span></div>
-<div class="r i1" id="L1365"><span class="n">1365</span><span class="t">than 10% of a class of securities listed on a national securities exchange</span></div>
-<div class="r i1" id="L1366"><span class="n">1366</span><span class="t">registered with the United States Securities and Exchange Commission.</span></div>
-<div class="r i1" id="L1367"><span class="n">1367</span><span class="t">(e) A project participant shall give the auditor described in Subsection</span></div>
-<div class="r i1" id="L1368"><span class="n">1368</span><span class="t">63H-1-907(1), on request, the records needed to confirm a statement filed under</span></div>
-<div class="r i1" id="L1369"><span class="n">1369</span><span class="t">this Subsection (6).</span></div>
-<div class="r i1 sec" id="L1370" data-sec="63H-1-908"><span class="n">1370</span><span class="t"><b>Section 12.</b> Section 63H-1-908 is enacted to read:</span></div>
-<div class="r i1 catch" id="L1371"><span class="n">1371</span><span class="t"><b>63H-1-908. Application -- Obligations incurred on or after the cutoff date --</b></span></div>
-<div class="r i1 catch" id="L1372"><span class="n">1372</span><span class="t"><b>Existing obligations -- Refunding -- Evasion prohibited.</b></span></div>
-<div class="r i0" id="L1373"><span class="n">1373</span><span class="t">(1) Beginning on the effective date, and without regard to when a project area was</span></div>
-<div class="r i0" id="L1374"><span class="n">1374</span><span class="t">created or when the board or a related entity authorized an action:</span></div>
-<div class="r i1" id="L1375"><span class="n">1375</span><span class="t">(a) Sections 63H-1-902 through 63H-1-906 apply to:</span></div>
-<div class="r i2" id="L1376"><span class="n">1376</span><span class="t">(i) the creation or expansion of a project area;</span></div>
-<div class="r i2" id="L1377"><span class="n">1377</span><span class="t">(ii) the issuance of an obligation, which occurs when the obligation is</span></div>
-<div class="r i2" id="L1378"><span class="n">1378</span><span class="t">delivered to and paid for by the initial purchaser;</span></div>
-<div class="r i2" id="L1379"><span class="n">1379</span><span class="t">(iii) the execution of an agreement that provides or commits public financing;</span></div>
-<div class="r i2" id="L1380"><span class="n">1380</span><span class="t">(iv) an amendment, assignment, or extension of an obligation or agreement that</span></div>
-<div class="r i2" id="L1381"><span class="n">1381</span><span class="t">increases public financing, extends its term, or changes the purposes for which</span></div>
-<div class="r i2" id="L1382"><span class="n">1382</span><span class="t">public financing may be used;</span></div>
-<div class="r i2" id="L1383"><span class="n">1383</span><span class="t">(v) the use of public financing, other than a payment, deposit, transfer, or</span></div>
-<div class="r i2" id="L1384"><span class="n">1384</span><span class="t">application of money that the terms of a protected obligation require; and</span></div>
-<div class="r i2" id="L1385"><span class="n">1385</span><span class="t">(vi) the receipt of public financing, other than revenue that the terms of a</span></div>
-<div class="r i2" id="L1386"><span class="n">1386</span><span class="t">protected obligation require to be paid, deposited, or held for the protected</span></div>
-<div class="r i2" id="L1387"><span class="n">1387</span><span class="t">obligation;</span></div>
-<div class="r i1" id="L1388"><span class="n">1388</span><span class="t">(b) Sections 63H-1-905.5, 63H-1-907, 63H-1-907.5, and 63H-1-909, and Subsections</span></div>
-<div class="r i1" id="L1389"><span class="n">1389</span><span class="t">(4) through (9), apply to the authority and each related entity in every project</span></div>
-<div class="r i1" id="L1390"><span class="n">1390</span><span class="t">area; and</span></div>
-<div class="r i1" id="L1391"><span class="n">1391</span><span class="t">(c) Sections 63H-1-903 and 63H-1-904 do not reduce property tax allocation,</span></div>
-<div class="r i1" id="L1392"><span class="n">1392</span><span class="t">dedicated tax collections, or a payment under Subsection 63H-1-501(4) to the extent</span></div>
-<div class="r i1" id="L1393"><span class="n">1393</span><span class="t">that the terms of a protected obligation, including a covenant that secures the</span></div>
-<div class="r i1" id="L1394"><span class="n">1394</span><span class="t">protected obligation, require the revenue to be paid, deposited, held, or</span></div>
-<div class="r i1" id="L1395"><span class="n">1395</span><span class="t">maintained for the protected obligation while the protected obligation is</span></div>
-<div class="r i1" id="L1396"><span class="n">1396</span><span class="t">outstanding.</span></div>
-<div class="r i0" id="L1397"><span class="n">1397</span><span class="t">(2) The application of this part under Subsection (1) to a project area created before</span></div>
-<div class="r i0" id="L1398"><span class="n">1398</span><span class="t">the effective date, including a nonmilitary project area in which obligations are</span></div>
-<div class="r i0" id="L1399"><span class="n">1399</span><span class="t">outstanding, is prospective.</span></div>
-<div class="r i0" id="L1400"><span class="n">1400</span><span class="t">(3) (a) The Legislature finds that:</span></div>
-<div class="r i2" id="L1401"><span class="n">1401</span><span class="t">(i) on or before the cutoff date, members of the leadership of the House of</span></div>
-<div class="r i2" id="L1402"><span class="n">1402</span><span class="t">Representatives publicly asked the authority to defer action on a proposed bond</span></div>
-<div class="r i2" id="L1403"><span class="n">1403</span><span class="t">issue until the Legislature could act in the 2027 General Session;</span></div>
-<div class="r i2" id="L1404"><span class="n">1404</span><span class="t">(ii) since the cutoff date, the authority, each related entity, and prospective</span></div>
-<div class="r i2" id="L1405"><span class="n">1405</span><span class="t">purchasers of obligations have had public notice that legislation addressing the</span></div>
-<div class="r i2" id="L1406"><span class="n">1406</span><span class="t">authority's use of public financing was under consideration for the 2027 General</span></div>
-<div class="r i2" id="L1407"><span class="n">1407</span><span class="t">Session;</span></div>
-<div class="r i2" id="L1408"><span class="n">1408</span><span class="t">(iii) applying this part from the cutoff date is necessary to give effect to</span></div>
-<div class="r i2" id="L1409"><span class="n">1409</span><span class="t">this part, and a later date would not do so;</span></div>
-<div class="r i2" id="L1410"><span class="n">1410</span><span class="t">(iv) the Legislature has considered the reliance interests of bondholders and</span></div>
-<div class="r i2" id="L1411"><span class="n">1411</span><span class="t">contracting parties and has preserved each protected obligation; and</span></div>
-<div class="r i2" id="L1412"><span class="n">1412</span><span class="t">(v) this part limits the purposes for which public revenue may be committed and</span></div>
-<div class="r i2" id="L1413"><span class="n">1413</span><span class="t">is not intended to penalize any person.</span></div>
-<div class="r i1" id="L1414"><span class="n">1414</span><span class="t">(b) Notwithstanding Subsection 63H-1-901(23)(a), the following are a protected</span></div>
-<div class="r i1" id="L1415"><span class="n">1415</span><span class="t">obligation only to the extent provided in this Subsection (3):</span></div>
-<div class="r i2" id="L1416"><span class="n">1416</span><span class="t">(i) a bond or agreement that was fully executed on or after the cutoff date and</span></div>
-<div class="r i2" id="L1417"><span class="n">1417</span><span class="t">before the effective date; and</span></div>
-<div class="r i2" id="L1418"><span class="n">1418</span><span class="t">(ii) a right under an agreement of a person that first became a party to the</span></div>
-<div class="r i2" id="L1419"><span class="n">1419</span><span class="t">agreement, or was first named in the agreement as a person entitled to enforce</span></div>
-<div class="r i2" id="L1420"><span class="n">1420</span><span class="t">it, on or after the cutoff date and before the effective date.</span></div>
-<div class="r i1" id="L1421"><span class="n">1421</span><span class="t">(c) Sections 63H-1-903 through 63H-1-906 apply to a bond, agreement, or right</span></div>
-<div class="r i1" id="L1422"><span class="n">1422</span><span class="t">described in Subsection (3)(b) that pledges, provides, or commits public financing</span></div>
-<div class="r i1" id="L1423"><span class="n">1423</span><span class="t">that is derived from, or is for use on or for the benefit of, land that is not</span></div>
-<div class="r i1" id="L1424"><span class="n">1424</span><span class="t">federal military land, and an obligation that those sections would prohibit is</span></div>
-<div class="r i1" id="L1425"><span class="n">1425</span><span class="t">unenforceable to the extent of public financing that has not been paid or disbursed</span></div>
-<div class="r i1" id="L1426"><span class="n">1426</span><span class="t">before the effective date.</span></div>
-<div class="r i1" id="L1427"><span class="n">1427</span><span class="t">(d) Subsection (3)(c) does not reduce the revenue pledged to the payment of a bond</span></div>
-<div class="r i1" id="L1428"><span class="n">1428</span><span class="t">to the extent that, before the effective date, the bond was fully executed and, on</span></div>
-<div class="r i1" id="L1429"><span class="n">1429</span><span class="t">the effective date, the bond is owned, directly or indirectly, by a person that:</span></div>
-<div class="r i2" id="L1430"><span class="n">1430</span><span class="t">(i) purchased the bond for value;</span></div>
-<div class="r i2" id="L1431"><span class="n">1431</span><span class="t">(ii) is not the authority, a related entity, or a project participant; and</span></div>
-<div class="r i2" id="L1432"><span class="n">1432</span><span class="t">(iii) does not have the benefit of a guaranty, repurchase or put agreement,</span></div>
-<div class="r i2" id="L1433"><span class="n">1433</span><span class="t">letter of credit, derivative, or other arrangement under which the authority, a</span></div>
-<div class="r i2" id="L1434"><span class="n">1434</span><span class="t">related entity, or a project participant bears the risk that the bond will not</span></div>
-<div class="r i2" id="L1435"><span class="n">1435</span><span class="t">be paid.</span></div>
-<div class="r i1" id="L1436"><span class="n">1436</span><span class="t">(e) Subsection (3)(d) does not apply to a bond during any period in which the bond</span></div>
-<div class="r i1" id="L1437"><span class="n">1437</span><span class="t">is owned by, or held for the account of, the authority, a related entity, or a</span></div>
-<div class="r i1" id="L1438"><span class="n">1438</span><span class="t">project participant.</span></div>
-<div class="r i1" id="L1439"><span class="n">1439</span><span class="t">(f) If a bond described in Subsection (3)(d) refunds, refinances, or replaces</span></div>
-<div class="r i1" id="L1440"><span class="n">1440</span><span class="t">another obligation, Subsection (3)(d) applies only to the extent the bond meets the</span></div>
-<div class="r i1" id="L1441"><span class="n">1441</span><span class="t">requirements of Subsections (6)(a)(ii) and (iii).</span></div>
-<div class="r i1" id="L1442"><span class="n">1442</span><span class="t">(g) (i) Proceeds of a bond described in Subsection (3)(d) that were not paid out</span></div>
-<div class="r i1" id="L1443"><span class="n">1443</span><span class="t">before the effective date may be used only:</span></div>
-<div class="r i3" id="L1444"><span class="n">1444</span><span class="t">(A) for a purpose described in Subsection 63H-1-905(1);</span></div>
-<div class="r i3" id="L1445"><span class="n">1445</span><span class="t">(B) to pay principal of or interest on the bond, or to fund or maintain a</span></div>
-<div class="r i3" id="L1446"><span class="n">1446</span><span class="t">reserve that the terms of the bond require; or</span></div>
-<div class="r i3" id="L1447"><span class="n">1447</span><span class="t">(C) to redeem or defease the bond.</span></div>
-<div class="r i2" id="L1448"><span class="n">1448</span><span class="t">(ii) For purposes of Subsection (3)(g)(i), proceeds were paid out only if the</span></div>
-<div class="r i2" id="L1449"><span class="n">1449</span><span class="t">proceeds were paid to a person that is not the authority or a related entity in</span></div>
-<div class="r i2" id="L1450"><span class="n">1450</span><span class="t">exchange for work performed, materials delivered, or property conveyed before</span></div>
-<div class="r i2" id="L1451"><span class="n">1451</span><span class="t">the day of payment, and an amount held in escrow, on deposit, or as a prepayment</span></div>
-<div class="r i2" id="L1452"><span class="n">1452</span><span class="t">has not been paid out.</span></div>
-<div class="r i1" id="L1453"><span class="n">1453</span><span class="t">(h) For purposes of Subsection (5), whether the authority or a related entity has</span></div>
-<div class="r i1" id="L1454"><span class="n">1454</span><span class="t">discretion is determined under the terms of the protected obligation, and the</span></div>
-<div class="r i1" id="L1455"><span class="n">1455</span><span class="t">facts, as they existed on the cutoff date, and an approval, certification,</span></div>
-<div class="r i1" id="L1456"><span class="n">1456</span><span class="t">acceptance, election, consent, waiver, or other exercise of that discretion on or</span></div>
-<div class="r i1" id="L1457"><span class="n">1457</span><span class="t">after the cutoff date and before the effective date does not make public financing</span></div>
-<div class="r i1" id="L1458"><span class="n">1458</span><span class="t">a payment that the terms of a protected obligation require.</span></div>
-<div class="r i1" id="L1459"><span class="n">1459</span><span class="t">(i) This Subsection (3) is expressly declared to be retroactive to the cutoff date.</span></div>
-<div class="r i1" id="L1460"><span class="n">1460</span><span class="t">(j) If this Subsection (3), or the application of this Subsection (3) to any person</span></div>
-<div class="r i1" id="L1461"><span class="n">1461</span><span class="t">or circumstance, is held invalid, the remainder of this part shall be given effect</span></div>
-<div class="r i1" id="L1462"><span class="n">1462</span><span class="t">without this Subsection (3) or the invalid application.</span></div>
-<div class="r i0" id="L1463"><span class="n">1463</span><span class="t">(4) (a) This part does not impair an obligation, under a protected obligation, to pay</span></div>
-<div class="r i0" id="L1464"><span class="n">1464</span><span class="t">money or to provide public financing, or a pledge, lien, or covenant that secures that</span></div>
-<div class="r i0" id="L1465"><span class="n">1465</span><span class="t">obligation.</span></div>
-<div class="r i1" id="L1466"><span class="n">1466</span><span class="t">(b) The following are not a protected obligation, and an obligation issued or an</span></div>
-<div class="r i1" id="L1467"><span class="n">1467</span><span class="t">agreement executed under one of them is a protected obligation only if the</span></div>
-<div class="r i1" id="L1468"><span class="n">1468</span><span class="t">obligation or agreement itself was fully executed before the effective date:</span></div>
-<div class="r i2" id="L1469"><span class="n">1469</span><span class="t">(i) a resolution, authorization, memorandum of understanding, term sheet, or</span></div>
-<div class="r i2" id="L1470"><span class="n">1470</span><span class="t">form of agreement that has been approved but not signed and delivered by every</span></div>
-<div class="r i2" id="L1471"><span class="n">1471</span><span class="t">party;</span></div>
-<div class="r i2" id="L1472"><span class="n">1472</span><span class="t">(ii) a project area plan or a project area budget; and</span></div>
-<div class="r i2" id="L1473"><span class="n">1473</span><span class="t">(iii) a resolution that authorizes or sets parameters for an obligation.</span></div>
-<div class="r i1" id="L1474"><span class="n">1474</span><span class="t">(c) (i) An agreement between the authority and a related entity, or between related</span></div>
-<div class="r i1" id="L1475"><span class="n">1475</span><span class="t">entities, including an interlocal agreement under Title 11, Chapter 13, Interlocal</span></div>
-<div class="r i1" id="L1476"><span class="n">1476</span><span class="t">Cooperation Act, is a protected obligation only to the extent that:</span></div>
-<div class="r i3" id="L1477"><span class="n">1477</span><span class="t">(A) the terms of a bond that is a protected obligation require revenue</span></div>
-<div class="r i3" id="L1478"><span class="n">1478</span><span class="t">pledged under the agreement to be paid, deposited, or held for debt service</span></div>
-<div class="r i3" id="L1479"><span class="n">1479</span><span class="t">on, a reserve for, or the redemption of the bond; or</span></div>
-<div class="r i3" id="L1480"><span class="n">1480</span><span class="t">(B) a covenant in the agreement is made for the security of a bond that is a</span></div>
-<div class="r i3" id="L1481"><span class="n">1481</span><span class="t">protected obligation.</span></div>
-<div class="r i2" id="L1482"><span class="n">1482</span><span class="t">(ii) Naming a trustee or another person as a party to or a beneficiary of an</span></div>
-<div class="r i2" id="L1483"><span class="n">1483</span><span class="t">agreement described in Subsection (4)(c)(i) does not enlarge the protection</span></div>
-<div class="r i2" id="L1484"><span class="n">1484</span><span class="t">described in Subsection (4)(c)(i), except for a right that the person may</span></div>
-<div class="r i2" id="L1485"><span class="n">1485</span><span class="t">enforce in the person's own name under an agreement that was fully executed</span></div>
-<div class="r i2" id="L1486"><span class="n">1486</span><span class="t">before the effective date.</span></div>
-<div class="r i2" id="L1487"><span class="n">1487</span><span class="t">(iii) Revenue that is released to the authority or a related entity after the</span></div>
-<div class="r i2" id="L1488"><span class="n">1488</span><span class="t">requirements described in Subsection (4)(c)(i) are met is public financing that</span></div>
-<div class="r i2" id="L1489"><span class="n">1489</span><span class="t">is subject to this part.</span></div>
-<div class="r i1" id="L1490"><span class="n">1490</span><span class="t">(d) An agreement between the authority or a related entity and another public</span></div>
-<div class="r i1" id="L1491"><span class="n">1491</span><span class="t">entity is a protected obligation only to the extent described in Subsection (4)(c).</span></div>
-<div class="r i1" id="L1492"><span class="n">1492</span><span class="t">(e) An assignment of a right under a protected obligation does not enlarge the</span></div>
-<div class="r i1" id="L1493"><span class="n">1493</span><span class="t">amount or the purposes that are protected.</span></div>
-<div class="r i1" id="L1494"><span class="n">1494</span><span class="t">(f) A bond is a protected obligation only to the extent described in Subsection</span></div>
-<div class="r i1" id="L1495"><span class="n">1495</span><span class="t">63H-1-901(13), notwithstanding an agreement to purchase, fund, or accept an advance</span></div>
-<div class="r i1" id="L1496"><span class="n">1496</span><span class="t">on the bond.</span></div>
-<div class="r i1" id="L1497"><span class="n">1497</span><span class="t">(g) A term of an agreement that governs the membership of a deciding body, the</span></div>
-<div class="r i1" id="L1498"><span class="n">1498</span><span class="t">selection or retention of a covered official, or the confidentiality of information</span></div>
-<div class="r i1" id="L1499"><span class="n">1499</span><span class="t">described in Subsection 63H-1-907.5(3)(a) is not protected under this Subsection</span></div>
-<div class="r i1" id="L1500"><span class="n">1500</span><span class="t">(4).</span></div>
-<div class="r i0" id="L1501"><span class="n">1501</span><span class="t">(5) (a) This part applies to public financing that, under the terms of a protected</span></div>
-<div class="r i0" id="L1502"><span class="n">1502</span><span class="t">obligation, the authority or a related entity has discretion to withhold, reduce, or</span></div>
-<div class="r i0" id="L1503"><span class="n">1503</span><span class="t">decline to provide, including by declining to issue a bond or to approve a cost, to</span></div>
-<div class="r i0" id="L1504"><span class="n">1504</span><span class="t">the extent that the authority or related entity may do so without breaching the</span></div>
-<div class="r i0" id="L1505"><span class="n">1505</span><span class="t">protected obligation.</span></div>
-<div class="r i1" id="L1506"><span class="n">1506</span><span class="t">(b) The authority and each related entity shall exercise the discretion described</span></div>
-<div class="r i1" id="L1507"><span class="n">1507</span><span class="t">in Subsection (5)(a) in compliance with this part.</span></div>
-<div class="r i0" id="L1508"><span class="n">1508</span><span class="t">(6) (a) The authority, a related entity, or another public entity may not refund,</span></div>
-<div class="r i0" id="L1509"><span class="n">1509</span><span class="t">refinance, exchange, remarket, or modify a protected obligation unless:</span></div>
-<div class="r i2" id="L1510"><span class="n">1510</span><span class="t">(i) the proceeds, including any premium, are used only to retire the refunded</span></div>
-<div class="r i2" id="L1511"><span class="n">1511</span><span class="t">obligation and to pay costs of issuance that do not exceed 2% of the refunded</span></div>
-<div class="r i2" id="L1512"><span class="n">1512</span><span class="t">principal;</span></div>
-<div class="r i2" id="L1513"><span class="n">1513</span><span class="t">(ii) the total debt service on the refunding obligation, computed for a variable</span></div>
-<div class="r i2" id="L1514"><span class="n">1514</span><span class="t">rate obligation at the maximum rate the obligation permits, does not exceed the</span></div>
-<div class="r i2" id="L1515"><span class="n">1515</span><span class="t">total remaining scheduled debt service on the refunded obligation, and at the</span></div>
-<div class="r i2" id="L1516"><span class="n">1516</span><span class="t">end of each fiscal year the unpaid principal of the refunding obligation does</span></div>
-<div class="r i2" id="L1517"><span class="n">1517</span><span class="t">not exceed the principal of the refunded obligation that would have remained</span></div>
-<div class="r i2" id="L1518"><span class="n">1518</span><span class="t">unpaid on that day under the refunded obligation's scheduled maturities and</span></div>
-<div class="r i2" id="L1519"><span class="n">1519</span><span class="t">sinking fund payments;</span></div>
-<div class="r i2" id="L1520"><span class="n">1520</span><span class="t">(iii) the final maturity of the refunding obligation is not later than the final</span></div>
-<div class="r i2" id="L1521"><span class="n">1521</span><span class="t">maturity of the refunded obligation;</span></div>
-<div class="r i2" id="L1522"><span class="n">1522</span><span class="t">(iv) the refunding obligation does not accrete or defer interest;</span></div>
-<div class="r i2" id="L1523"><span class="n">1523</span><span class="t">(v) the refunding obligation is payable only from the revenue pledged to the</span></div>
-<div class="r i2" id="L1524"><span class="n">1524</span><span class="t">refunded obligation; and</span></div>
-<div class="r i2" id="L1525"><span class="n">1525</span><span class="t">(vi) the refunding obligation does not remove or relax a term of the refunded</span></div>
-<div class="r i2" id="L1526"><span class="n">1526</span><span class="t">obligation that requires pledged revenue to be applied to early redemption.</span></div>
-<div class="r i1" id="L1527"><span class="n">1527</span><span class="t">(b) A refunding obligation may depart from Subsection (6)(a)(ii) or (iv) only to</span></div>
-<div class="r i1" id="L1528"><span class="n">1528</span><span class="t">the extent necessary to avoid a payment default, and only if:</span></div>
-<div class="r i2" id="L1529"><span class="n">1529</span><span class="t">(i) an independent financial advisor that meets the requirements of Subsection</span></div>
-<div class="r i2" id="L1530"><span class="n">1530</span><span class="t">63H-1-904(6), as if the advisor were an analyst, certifies, in a report posted</span></div>
-<div class="r i2" id="L1531"><span class="n">1531</span><span class="t">on the Utah Public Notice Website, created in Section 63A-16-601, for at least</span></div>
-<div class="r i2" id="L1532"><span class="n">1532</span><span class="t">30 days, that pledged revenue will be insufficient to pay scheduled debt service</span></div>
-<div class="r i2" id="L1533"><span class="n">1533</span><span class="t">within 24 months and that the insufficiency does not result from an act or</span></div>
-<div class="r i2" id="L1534"><span class="n">1534</span><span class="t">omission of the authority, a related entity, or a project participant;</span></div>
-<div class="r i2" id="L1535"><span class="n">1535</span><span class="t">(ii) no refunded or refunding obligation is owned by the authority, a related</span></div>
-<div class="r i2" id="L1536"><span class="n">1536</span><span class="t">entity, or a project participant; and</span></div>
-<div class="r i2" id="L1537"><span class="n">1537</span><span class="t">(iii) the governor approves the refunding in writing and states the reasons.</span></div>
-<div class="r i1" id="L1538"><span class="n">1538</span><span class="t">(c) Subsections 63H-1-906(2) and (3) do not apply to an approval under Subsection</span></div>
-<div class="r i1" id="L1539"><span class="n">1539</span><span class="t">(6)(b)(iii).</span></div>
-<div class="r i1" id="L1540"><span class="n">1540</span><span class="t">(d) Subsections (6)(a)(ii) and (iii) apply separately to each series and maturity</span></div>
-<div class="r i1" id="L1541"><span class="n">1541</span><span class="t">that is refunded.</span></div>
-<div class="r i1" id="L1542"><span class="n">1542</span><span class="t">(e) Subsection (6)(a) does not apply to a conversion, tender, remarketing,</span></div>
-<div class="r i1" id="L1543"><span class="n">1543</span><span class="t">interest-rate reset, or redemption that the terms of a protected obligation, as</span></div>
-<div class="r i1" id="L1544"><span class="n">1544</span><span class="t">those terms existed when the obligation became a protected obligation, require</span></div>
-<div class="r i1" id="L1545"><span class="n">1545</span><span class="t">without further approval by the issuer, and does not limit a remedy that those</span></div>
-<div class="r i1" id="L1546"><span class="n">1546</span><span class="t">terms or Section 63H-1-605 give a holder or trustee.</span></div>
-<div class="r i0" id="L1547"><span class="n">1547</span><span class="t">(7) (a) When a protected obligation is retired, the authority and a related entity may</span></div>
-<div class="r i0" id="L1548"><span class="n">1548</span><span class="t">receive property tax allocation, dedicated tax collections, or a payment under</span></div>
-<div class="r i0" id="L1549"><span class="n">1549</span><span class="t">Subsection 63H-1-501(4) that was pledged to the protected obligation only to the</span></div>
-<div class="r i0" id="L1550"><span class="n">1550</span><span class="t">extent Sections 63H-1-903 and 63H-1-904 permit.</span></div>
-<div class="r i1" id="L1551"><span class="n">1551</span><span class="t">(b) For purposes of this Subsection (7), an agreement described in Subsection</span></div>
-<div class="r i1" id="L1552"><span class="n">1552</span><span class="t">(4)(c) or (d) is retired when each bond to which the agreement pledges revenue is</span></div>
-<div class="r i1" id="L1553"><span class="n">1553</span><span class="t">retired.</span></div>
-<div class="r i1" id="L1554"><span class="n">1554</span><span class="t">(c) A protected obligation that is owned by the authority, a related entity, or a</span></div>
-<div class="r i1" id="L1555"><span class="n">1555</span><span class="t">project participant is retired, for purposes of this Subsection (7), no later than</span></div>
-<div class="r i1" id="L1556"><span class="n">1556</span><span class="t">the final maturity stated in the obligation on the day on which the obligation</span></div>
-<div class="r i1" id="L1557"><span class="n">1557</span><span class="t">became a protected obligation, whether or not the obligation has been paid.</span></div>
-<div class="r i0" id="L1558"><span class="n">1558</span><span class="t">(8) (a) The authority, a related entity, or a project participant may not take an</span></div>
-<div class="r i0" id="L1559"><span class="n">1559</span><span class="t">action that has the effect of avoiding a requirement of this part, including by:</span></div>
-<div class="r i2" id="L1560"><span class="n">1560</span><span class="t">(i) dividing an obligation or an agreement into smaller parts or among</span></div>
-<div class="r i2" id="L1561"><span class="n">1561</span><span class="t">affiliates;</span></div>
-<div class="r i2" id="L1562"><span class="n">1562</span><span class="t">(ii) using a related entity, another public entity, or a different type of</span></div>
-<div class="r i2" id="L1563"><span class="n">1563</span><span class="t">obligation; or</span></div>
-<div class="r i2" id="L1564"><span class="n">1564</span><span class="t">(iii) transferring a project area, or responsibility for public financing in a</span></div>
-<div class="r i2" id="L1565"><span class="n">1565</span><span class="t">project area, to another public entity.</span></div>
-<div class="r i1" id="L1566"><span class="n">1566</span><span class="t">(b) This Subsection (8) and Subsection (9) do not apply to a public entity that is</span></div>
-<div class="r i1" id="L1567"><span class="n">1567</span><span class="t">not a related entity, to the extent the public entity spends only revenue that the</span></div>
-<div class="r i1" id="L1568"><span class="n">1568</span><span class="t">public entity levies, imposes, or receives under law other than this chapter and</span></div>
-<div class="r i1" id="L1569"><span class="n">1569</span><span class="t">does not receive from, or under an agreement with, the authority or a related</span></div>
-<div class="r i1" id="L1570"><span class="n">1570</span><span class="t">entity.</span></div>
-<div class="r i0" id="L1571"><span class="n">1571</span><span class="t">(9) A public entity that succeeds to or assumes the authority's role in a nonmilitary</span></div>
-<div class="r i0" id="L1572"><span class="n">1572</span><span class="t">project area is subject to this part.</span></div>
-<div class="r i1 sec" id="L1573" data-sec="63H-1-909"><span class="n">1573</span><span class="t"><b>Section 13.</b> Section 63H-1-909 is enacted to read:</span></div>
-<div class="r i1 catch" id="L1574"><span class="n">1574</span><span class="t"><b>63H-1-909. Enforcement -- Remedies -- Severability.</b></span></div>
-<div class="r i0" id="L1575"><span class="n">1575</span><span class="t">(1) The following may bring an action in district court to enforce this part against</span></div>
-<div class="r i0" id="L1576"><span class="n">1576</span><span class="t">the authority, a related entity, a covered official, or a person that received public</span></div>
-<div class="r i0" id="L1577"><span class="n">1577</span><span class="t">financing in violation of this part:</span></div>
-<div class="r i1" id="L1578"><span class="n">1578</span><span class="t">(a) an affected taxing entity;</span></div>
-<div class="r i1" id="L1579"><span class="n">1579</span><span class="t">(b) a taxing entity that levies a property tax on property within a project area or</span></div>
-<div class="r i1" id="L1580"><span class="n">1580</span><span class="t">on land for the benefit of which public financing is used; and</span></div>
-<div class="r i1" id="L1581"><span class="n">1581</span><span class="t">(c) the county attorney or district attorney of a county in which the project area</span></div>
-<div class="r i1" id="L1582"><span class="n">1582</span><span class="t">or the land is located.</span></div>
-<div class="r i0" id="L1583"><span class="n">1583</span><span class="t">(2) In an action under this section, the court may:</span></div>
-<div class="r i1" id="L1584"><span class="n">1584</span><span class="t">(a) declare an obligation or action void or voidable as provided in Subsection (5);</span></div>
-<div class="r i1" id="L1585"><span class="n">1585</span><span class="t">(b) enjoin a violation of this part;</span></div>
-<div class="r i1" id="L1586"><span class="n">1586</span><span class="t">(c) order property tax revenue that was received in violation of Section 63H-1-903</span></div>
-<div class="r i1" id="L1587"><span class="n">1587</span><span class="t">or 63H-1-904 to be paid to the taxing entities that would otherwise have received</span></div>
-<div class="r i1" id="L1588"><span class="n">1588</span><span class="t">the revenue;</span></div>
-<div class="r i1" id="L1589"><span class="n">1589</span><span class="t">(d) order a project participant to repay, with interest at the rate described in</span></div>
-<div class="r i1" id="L1590"><span class="n">1590</span><span class="t">Subsection 15-1-1(2), public financing that was used in violation of Sections</span></div>
-<div class="r i1" id="L1591"><span class="n">1591</span><span class="t">63H-1-905 through 63H-1-905.2 and that was paid to the project participant, or was</span></div>
-<div class="r i1" id="L1592"><span class="n">1592</span><span class="t">used to acquire, construct, or operate a facility that the project participant owns</span></div>
-<div class="r i1" id="L1593"><span class="n">1593</span><span class="t">or operates or in which the project participant holds a participant right; and</span></div>
-<div class="r i1" id="L1594"><span class="n">1594</span><span class="t">(e) order a person that is not a project participant to repay public financing that</span></div>
-<div class="r i1" id="L1595"><span class="n">1595</span><span class="t">the person received in violation of Sections 63H-1-905 through 63H-1-905.2, but</span></div>
-<div class="r i1" id="L1596"><span class="n">1596</span><span class="t">only if the person knew of the violation or did not give value.</span></div>
-<div class="r i0" id="L1597"><span class="n">1597</span><span class="t">(3) An amount recovered under Subsection (2)(d) or (e) shall be paid to the fund or</span></div>
-<div class="r i0" id="L1598"><span class="n">1598</span><span class="t">trustee from which the public financing was paid or, if each obligation that funded</span></div>
-<div class="r i0" id="L1599"><span class="n">1599</span><span class="t">the payment has been retired, distributed to the affected taxing entities in</span></div>
-<div class="r i0" id="L1600"><span class="n">1600</span><span class="t">proportion to the revenue each has forgone.</span></div>
-<div class="r i0" id="L1601"><span class="n">1601</span><span class="t">(4) An action for an order described in Subsection (2)(d) or (e) shall be filed within</span></div>
-<div class="r i0" id="L1602"><span class="n">1602</span><span class="t">four years after the day on which the public financing is paid.</span></div>
-<div class="r i0" id="L1603"><span class="n">1603</span><span class="t">(5) (a) An obligation incurred on or after the effective date in violation of this</span></div>
-<div class="r i0" id="L1604"><span class="n">1604</span><span class="t">part is void and unenforceable to the extent of the violation.</span></div>
-<div class="r i1" id="L1605"><span class="n">1605</span><span class="t">(b) An action of a deciding body is not void solely because of a violation of</span></div>
-<div class="r i1" id="L1606"><span class="n">1606</span><span class="t">Section 63H-1-907 or Subsection 63H-1-907.5(3), but is voidable in an action filed</span></div>
-<div class="r i1" id="L1607"><span class="n">1607</span><span class="t">within 90 days after the day on which the action is taken.</span></div>
-<div class="r i1" id="L1608"><span class="n">1608</span><span class="t">(c) Subsection 17D-4-301(12), Section 17D-4-305, and Section 63H-1-601 do not bar</span></div>
-<div class="r i1" id="L1609"><span class="n">1609</span><span class="t">an action under this section to invalidate an obligation, if the action is filed</span></div>
-<div class="r i1" id="L1610"><span class="n">1610</span><span class="t">within 30 days after the day on which the issuer posts on the Utah Public Notice</span></div>
-<div class="r i1" id="L1611"><span class="n">1611</span><span class="t">Website, created in Section 63A-16-601, a notice that states the amount, security,</span></div>
-<div class="r i1" id="L1612"><span class="n">1612</span><span class="t">and purposes of the obligation, and the issuer may post the notice before the</span></div>
-<div class="r i1" id="L1613"><span class="n">1613</span><span class="t">obligation is incurred.</span></div>
-<div class="r i1" id="L1614"><span class="n">1614</span><span class="t">(d) An obligation that is delivered for value, after the period described in</span></div>
-<div class="r i1" id="L1615"><span class="n">1615</span><span class="t">Subsection (5)(c), to a person that is not the authority, a related entity, or a</span></div>
-<div class="r i1" id="L1616"><span class="n">1616</span><span class="t">project participant is not void because public financing is later used in violation</span></div>
-<div class="r i1" id="L1617"><span class="n">1617</span><span class="t">of this part.</span></div>
-<div class="r i1" id="L1618"><span class="n">1618</span><span class="t">(e) Subsection (5)(c) applies only to an action to invalidate an obligation.</span></div>
-<div class="r i0" id="L1619"><span class="n">1619</span><span class="t">(6) A person that is not a project participant and that in good faith provided labor,</span></div>
-<div class="r i0" id="L1620"><span class="n">1620</span><span class="t">materials, or services under an obligation that Subsection (5)(a) makes unenforceable</span></div>
-<div class="r i0" id="L1621"><span class="n">1621</span><span class="t">may recover the reasonable value of what the person provided from a project</span></div>
-<div class="r i0" id="L1622"><span class="n">1622</span><span class="t">participant that owns, operates, or is primarily benefited by the facility for which</span></div>
-<div class="r i0" id="L1623"><span class="n">1623</span><span class="t">the labor, materials, or services were provided.</span></div>
-<div class="r i0" id="L1624"><span class="n">1624</span><span class="t">(7) An action under this section may not reduce the revenue pledged to a protected</span></div>
-<div class="r i0" id="L1625"><span class="n">1625</span><span class="t">obligation.</span></div>
-<div class="r i0" id="L1626"><span class="n">1626</span><span class="t">(8) Title 63G, Chapter 7, Governmental Immunity Act of Utah, does not bar an action</span></div>
-<div class="r i0" id="L1627"><span class="n">1627</span><span class="t">under this section.</span></div>
-<div class="r i0" id="L1628"><span class="n">1628</span><span class="t">(9) If any provision of this part, or the application of any provision of this part to</span></div>
-<div class="r i0" id="L1629"><span class="n">1629</span><span class="t">any person or circumstance, is held invalid, the remainder of this part shall be given</span></div>
-<div class="r i0" id="L1630"><span class="n">1630</span><span class="t">effect without the invalid provision or application.</span></div>
-<div class="r i1 sec" id="L1631"><span class="n">1631</span><span class="t"><b>Section 14.</b> Effective date.</span></div>
-<div class="r i0" id="L1632"><span class="n">1632</span><span class="t">This bill takes effect:</span></div>
-<div class="r i0" id="L1633"><span class="n">1633</span><span class="t">(1) except as provided in Subsection (2), May 5, 2027; or</span></div>
-<div class="r i0" id="L1634"><span class="n">1634</span><span class="t">(2) if approved by two-thirds of all members elected to each house:</span></div>
-<div class="r i1" id="L1635"><span class="n">1635</span><span class="t">(a) upon approval by the governor;</span></div>
-<div class="r i1" id="L1636"><span class="n">1636</span><span class="t">(b) without the governor's signature, the day following the constitutional time</span></div>
-<div class="r i1" id="L1637"><span class="n">1637</span><span class="t">limit of Utah Constitution, Article VII, Section 8; or</span></div>
-<div class="r i1" id="L1638"><span class="n">1638</span><span class="t">(c) in the case of a veto, the date of veto override.</span></div>
-<div class="r i1 sec" id="L1639"><span class="n">1639</span><span class="t"><b>Section 15.</b> Retrospective operation.</span></div>
-<div class="r i0" id="L1640"><span class="n">1640</span><span class="t">Subsection 63H-1-908(3), enacted by this bill, has retrospective operation to the</span></div>
-<div class="r i0" id="L1641"><span class="n">1641</span><span class="t">cutoff date, as defined in Section 63H-1-901.</span></div>
+<div class="r i0" id="L787"><span class="n">787</span><span class="t">the governing body of a related entity, including a determination under Subsection</span></div>
+<div class="r i0" id="L788"><span class="n">788</span><span class="t">(7)(f)(v), is not conclusive as to whether a use of public financing complies with</span></div>
+<div class="r i0" id="L789"><span class="n">789</span><span class="t">this section, and a court shall determine compliance without deference to the finding</span></div>
+<div class="r i0" id="L790"><span class="n">790</span><span class="t">or determination.</span></div>
+<div class="r i0" id="L791"><span class="n">791</span><span class="t">(7) For purposes of this section:</span></div>
+<div class="r i1" id="L792"><span class="n">792</span><span class="t">(a) public financing is used when the authority, a related entity, or another</span></div>
+<div class="r i1" id="L793"><span class="n">793</span><span class="t">public entity pays, transfers, or applies the public financing;</span></div>
+<div class="r i1" id="L794"><span class="n">794</span><span class="t">(b) a person, other than the authority, a related entity, or a project participant,</span></div>
+<div class="r i1" id="L795"><span class="n">795</span><span class="t">that receives public financing in payment for goods, services, or property actually</span></div>
+<div class="r i1" id="L796"><span class="n">796</span><span class="t">provided, or in payment of an obligation, for a use that Subsection (1) permits</span></div>
+<div class="r i1" id="L797"><span class="n">797</span><span class="t">holds the amount free of this section;</span></div>
+<div class="r i1" id="L798"><span class="n">798</span><span class="t">(c) public financing that is granted, lent, or advanced to a person remains subject</span></div>
+<div class="r i1" id="L799"><span class="n">799</span><span class="t">to this section until the person spends the public financing for a purpose</span></div>
+<div class="r i1" id="L800"><span class="n">800</span><span class="t">described in Subsection (1);</span></div>
+<div class="r i1" id="L801"><span class="n">801</span><span class="t">(d) Subsection (1) does not apply to an administrative expense of the authority</span></div>
+<div class="r i1" id="L802"><span class="n">802</span><span class="t">that is paid from public financing derived from an installation project area;</span></div>
+<div class="r i1" id="L803"><span class="n">803</span><span class="t">(e) subject to Subsection (7)(f), public financing is used for the benefit of land</span></div>
+<div class="r i1" id="L804"><span class="n">804</span><span class="t">if the facility, service, or payment that the public financing funds primarily</span></div>
+<div class="r i1" id="L805"><span class="n">805</span><span class="t">serves the land or is primarily used by the owners, occupants, or customers of the</span></div>
+<div class="r i1" id="L806"><span class="n">806</span><span class="t">land; and</span></div>
+<div class="r i1" id="L807"><span class="n">807</span><span class="t">(f) if a facility serves both federal military land and other land:</span></div>
+<div class="r i2" id="L808"><span class="n">808</span><span class="t">(i) this Subsection (7)(f) applies only to public financing that is not derived</span></div>
+<div class="r i2" id="L809"><span class="n">809</span><span class="t">from, pledged from, or secured by revenue of a nonmilitary project area, and</span></div>
+<div class="r i2" id="L810"><span class="n">810</span><span class="t">public financing that is derived from, pledged from, or secured by revenue of a</span></div>
+<div class="r i2" id="L811"><span class="n">811</span><span class="t">nonmilitary project area may be used for the facility only as Subsection (1)</span></div>
+<div class="r i2" id="L812"><span class="n">812</span><span class="t">permits;</span></div>
+<div class="r i2" id="L813"><span class="n">813</span><span class="t">(ii) a segment, extension, lateral, phase, or other portion of the facility that</span></div>
+<div class="r i2" id="L814"><span class="n">814</span><span class="t">serves only land that is not federal military land is a separate facility that</span></div>
+<div class="r i2" id="L815"><span class="n">815</span><span class="t">serves only that land;</span></div>
+<div class="r i2" id="L816"><span class="n">816</span><span class="t">(iii) the nonmilitary share of the facility is the greater of:</span></div>
+<div class="r i3" id="L817"><span class="n">817</span><span class="t">(A) the share of the facility's design capacity that is sized for, reserved</span></div>
+<div class="r i3" id="L818"><span class="n">818</span><span class="t">for, or available to land that is not federal military land; and</span></div>
+<div class="r i3" id="L819"><span class="n">819</span><span class="t">(B) the share of the facility's actual use, during the 12 months before the</span></div>
+<div class="r i3" id="L820"><span class="n">820</span><span class="t">day of measurement, by land that is not federal military land or by the</span></div>
+<div class="r i3" id="L821"><span class="n">821</span><span class="t">owners, occupants, or customers of that land;</span></div>
+<div class="r i2" id="L822"><span class="n">822</span><span class="t">(iv) this section applies to the portion of the facility's cost that is equal to</span></div>
+<div class="r i2" id="L823"><span class="n">823</span><span class="t">the nonmilitary share, unless the nonmilitary share is less than 10% and that</span></div>
+<div class="r i2" id="L824"><span class="n">824</span><span class="t">portion of the cost is less than $1,000,000;</span></div>
+<div class="r i2" id="L825"><span class="n">825</span><span class="t">(v) the authority shall measure the nonmilitary share, and post on the</span></div>
+<div class="r i2" id="L826"><span class="n">826</span><span class="t">authority's website a written determination that states the nonmilitary share</span></div>
+<div class="r i2" id="L827"><span class="n">827</span><span class="t">and the capacity and use measurements on which the determination is based:</span></div>
+<div class="r i3" id="L828"><span class="n">828</span><span class="t">(A) before public financing is used for the facility;</span></div>
+<div class="r i3" id="L829"><span class="n">829</span><span class="t">(B) every five years after the day on which public financing is first used</span></div>
+<div class="r i3" id="L830"><span class="n">830</span><span class="t">for the facility, during the period described in Subsection (4)(c); and</span></div>
+<div class="r i3" id="L831"><span class="n">831</span><span class="t">(C) before land that is not federal military land is connected to the</span></div>
+<div class="r i3" id="L832"><span class="n">832</span><span class="t">facility and before the facility is expanded; and</span></div>
+<div class="r i2" id="L833"><span class="n">833</span><span class="t">(vi) if a measurement under Subsection (7)(f)(v)(B) or (C) shows that the</span></div>
+<div class="r i2" id="L834"><span class="n">834</span><span class="t">exception described in Subsection (7)(f)(iv) does not apply, or no longer</span></div>
+<div class="r i2" id="L835"><span class="n">835</span><span class="t">applies:</span></div>
+<div class="r i3" id="L836"><span class="n">836</span><span class="t">(A) this section applies to the portion of the facility's cost that is equal</span></div>
+<div class="r i3" id="L837"><span class="n">837</span><span class="t">to the nonmilitary share, beginning on the day of the measurement; and</span></div>
+<div class="r i3" id="L838"><span class="n">838</span><span class="t">(B) a connection or expansion described in Subsection (7)(f)(v)(C) may not be</span></div>
+<div class="r i3" id="L839"><span class="n">839</span><span class="t">approved or made until that portion of the cost complies with this section or</span></div>
+<div class="r i3" id="L840"><span class="n">840</span><span class="t">is repaid to the authority or related entity from a source that is not public</span></div>
+<div class="r i3" id="L841"><span class="n">841</span><span class="t">financing.</span></div>
+<div class="r i1 sec" id="L842" data-sec="63H-1-905.1"><span class="n">842</span><span class="t"><b>Section 6.</b> Section 63H-1-905.1 is enacted to read:</span></div>
+<div class="r i1 catch" id="L843"><span class="n">843</span><span class="t"><b>63H-1-905.1. Payment for infrastructure that a project participant conveys --</b></span></div>
+<div class="r i1 catch" id="L844"><span class="n">844</span><span class="t"><b>Eligible cost.</b></span></div>
+<div class="r i0" id="L845"><span class="n">845</span><span class="t">(1) As used in this section, "eligible cost" means the lesser of:</span></div>
+<div class="r i1" id="L846"><span class="n">846</span><span class="t">(a) the amount that a project participant actually paid to a person that is not a</span></div>
+<div class="r i1" id="L847"><span class="n">847</span><span class="t">project participant to construct the infrastructure under a contract that complies</span></div>
+<div class="r i1" id="L848"><span class="n">848</span><span class="t">with Subsection (7), plus the amount that the project participant actually paid to</span></div>
+<div class="r i1" id="L849"><span class="n">849</span><span class="t">a person that is not a project participant for design, engineering, surveying,</span></div>
+<div class="r i1" id="L850"><span class="n">850</span><span class="t">inspection, and testing of the infrastructure, not to exceed 10% of the</span></div>
+<div class="r i1" id="L851"><span class="n">851</span><span class="t">construction amount; and</span></div>
+<div class="r i1" id="L852"><span class="n">852</span><span class="t">(b) the reasonable cost of designing and constructing the infrastructure, as stated</span></div>
+<div class="r i1" id="L853"><span class="n">853</span><span class="t">in a written estimate that an engineer described in Subsection (8) delivers to the</span></div>
+<div class="r i1" id="L854"><span class="n">854</span><span class="t">receiving public entity before bids are opened, adjusted only for a change that the</span></div>
+<div class="r i1" id="L855"><span class="n">855</span><span class="t">engineer approves in writing, before the changed work is performed, as necessary</span></div>
+<div class="r i1" id="L856"><span class="n">856</span><span class="t">for the infrastructure.</span></div>
+<div class="r i0" id="L857"><span class="n">857</span><span class="t">(2) "Eligible cost" does not include:</span></div>
+<div class="r i1" id="L858"><span class="n">858</span><span class="t">(a) the value of land or an easement, unless the land or easement is conveyed at</span></div>
+<div class="r i1" id="L859"><span class="n">859</span><span class="t">the lesser of the project participant's acquisition cost from a person that is not</span></div>
+<div class="r i1" id="L860"><span class="n">860</span><span class="t">a project participant and the assessed value of the land on the day before the</span></div>
+<div class="r i1" id="L861"><span class="n">861</span><span class="t">project area was created;</span></div>
+<div class="r i1" id="L862"><span class="n">862</span><span class="t">(b) interest or another cost of financing, whether a project participant pays the</span></div>
+<div class="r i1" id="L863"><span class="n">863</span><span class="t">cost or a contractor includes the cost in a price, a developer, management, or</span></div>
+<div class="r i1" id="L864"><span class="n">864</span><span class="t">administrative fee, overhead, a legal cost, or profit of a project participant;</span></div>
+<div class="r i1" id="L865"><span class="n">865</span><span class="t">(c) an amount that a contractor, subcontractor, or supplier at any tier pays,</span></div>
+<div class="r i1" id="L866"><span class="n">866</span><span class="t">credits, rebates, or discounts to a project participant, and the value of any other</span></div>
+<div class="r i1" id="L867"><span class="n">867</span><span class="t">consideration that a project participant receives from a contractor, subcontractor,</span></div>
+<div class="r i1" id="L868"><span class="n">868</span><span class="t">or supplier in connection with the infrastructure;</span></div>
+<div class="r i1" id="L869"><span class="n">869</span><span class="t">(d) the amount by which change orders exceed, in total, 10% of the contract price</span></div>
+<div class="r i1" id="L870"><span class="n">870</span><span class="t">as bid;</span></div>
+<div class="r i1" id="L871"><span class="n">871</span><span class="t">(e) a cost incurred more than three years before the day of the conveyance;</span></div>
+<div class="r i1" id="L872"><span class="n">872</span><span class="t">(f) a cost of infrastructure, or of the portion of infrastructure, that:</span></div>
+<div class="r i2" id="L873"><span class="n">873</span><span class="t">(i) a project participant is required to provide under a land use regulation, a</span></div>
+<div class="r i2" id="L874"><span class="n">874</span><span class="t">land use approval, a development agreement, or another agreement with a public</span></div>
+<div class="r i2" id="L875"><span class="n">875</span><span class="t">entity, without regard to whether the requirement is conditioned on the payment</span></div>
+<div class="r i2" id="L876"><span class="n">876</span><span class="t">of public financing or is later waived, amended, or removed; or</span></div>
+<div class="r i2" id="L877"><span class="n">877</span><span class="t">(ii) serves only, or is sized to serve only, land that a project participant</span></div>
+<div class="r i2" id="L878"><span class="n">878</span><span class="t">owns or develops; or</span></div>
+<div class="r i1" id="L879"><span class="n">879</span><span class="t">(g) a cost for which a project participant has received or is entitled to receive</span></div>
+<div class="r i1" id="L880"><span class="n">880</span><span class="t">payment, a credit, or an offset from any public entity.</span></div>
+<div class="r i0" id="L881"><span class="n">881</span><span class="t">(3) A conveyance qualifies under Subsection 63H-1-905(2)(b)(i) only if:</span></div>
+<div class="r i1" id="L882"><span class="n">882</span><span class="t">(a) the project participant conveys, by deed or by dedication on a recorded plat:</span></div>
+<div class="r i2" id="L883"><span class="n">883</span><span class="t">(i) fee simple title;</span></div>
+<div class="r i2" id="L884"><span class="n">884</span><span class="t">(ii) for infrastructure that is customarily located in an easement or in a</span></div>
+<div class="r i2" id="L885"><span class="n">885</span><span class="t">public right-of-way, a perpetual easement or the right that the owner of the</span></div>
+<div class="r i2" id="L886"><span class="n">886</span><span class="t">right-of-way grants; or</span></div>
+<div class="r i2" id="L887"><span class="n">887</span><span class="t">(iii) for infrastructure on land that the United States owns, all of the project</span></div>
+<div class="r i2" id="L888"><span class="n">888</span><span class="t">participant's right, title, and interest in the infrastructure, to the United</span></div>
+<div class="r i2" id="L889"><span class="n">889</span><span class="t">States, the state, or another public entity;</span></div>
+<div class="r i1" id="L890"><span class="n">890</span><span class="t">(b) the interest conveyed is free of any monetary lien, other than the lien of</span></div>
+<div class="r i1" id="L891"><span class="n">891</span><span class="t">taxes and assessments not yet due, and free of any participant right;</span></div>
+<div class="r i1" id="L892"><span class="n">892</span><span class="t">(c) the governing body of the receiving public entity accepts the conveyance by a</span></div>
+<div class="r i1" id="L893"><span class="n">893</span><span class="t">recorded vote in a public meeting; and</span></div>
+<div class="r i1" id="L894"><span class="n">894</span><span class="t">(d) the receiving public entity is not controlled by a project participant.</span></div>
+<div class="r i0" id="L895"><span class="n">895</span><span class="t">(4) For purposes of Subsection (3)(d):</span></div>
+<div class="r i1" id="L896"><span class="n">896</span><span class="t">(a) a public entity is controlled by a project participant if a project participant</span></div>
+<div class="r i1" id="L897"><span class="n">897</span><span class="t">may appoint or remove a member of the public entity's governing body, or holds a</span></div>
+<div class="r i1" id="L898"><span class="n">898</span><span class="t">majority of the votes that elect a member;</span></div>
+<div class="r i1" id="L899"><span class="n">899</span><span class="t">(b) a public entity other than the state, a county, a municipality, or a school</span></div>
+<div class="r i1" id="L900"><span class="n">900</span><span class="t">district is also controlled by a project participant if a member of the public</span></div>
+<div class="r i1" id="L901"><span class="n">901</span><span class="t">entity's governing body is ineligible under Subsection 63H-1-907(3)(a); and</span></div>
+<div class="r i1" id="L902"><span class="n">902</span><span class="t">(c) a member of the governing body of a county, a municipality, or a school</span></div>
+<div class="r i1" id="L903"><span class="n">903</span><span class="t">district who is described in Subsection 63H-1-907(3)(a) may not vote on or</span></div>
+<div class="r i1" id="L904"><span class="n">904</span><span class="t">participate in the acceptance of the conveyance or the payment.</span></div>
+<div class="r i0" id="L905"><span class="n">905</span><span class="t">(5) For 30 years after a conveyance, and until each obligation issued or incurred to</span></div>
+<div class="r i0" id="L906"><span class="n">906</span><span class="t">pay for the infrastructure is retired, a public entity may not sell or lease the</span></div>
+<div class="r i0" id="L907"><span class="n">907</span><span class="t">infrastructure to a project participant or grant a participant right in the</span></div>
+<div class="r i0" id="L908"><span class="n">908</span><span class="t">infrastructure.</span></div>
+<div class="r i0" id="L909"><span class="n">909</span><span class="t">(6) (a) A cost may be reimbursed or paid with public financing only once.</span></div>
+<div class="r i1" id="L910"><span class="n">910</span><span class="t">(b) This section applies to an acquisition of infrastructure, land, or an interest</span></div>
+<div class="r i1" id="L911"><span class="n">911</span><span class="t">in land from a project participant by purchase or exchange in the same manner as</span></div>
+<div class="r i1" id="L912"><span class="n">912</span><span class="t">this section applies to a reimbursement.</span></div>
+<div class="r i0" id="L913"><span class="n">913</span><span class="t">(7) A contract complies with this Subsection (7) only if:</span></div>
+<div class="r i1" id="L914"><span class="n">914</span><span class="t">(a) the contract covers only infrastructure to be conveyed under this section, or</span></div>
+<div class="r i1" id="L915"><span class="n">915</span><span class="t">states a separate price for that infrastructure and is awarded on that price alone;</span></div>
+<div class="r i1" id="L916"><span class="n">916</span><span class="t">(b) the receiving public entity approves the bid documents before advertisement,</span></div>
+<div class="r i1" id="L917"><span class="n">917</span><span class="t">and the bid documents contain no qualification that the receiving public entity</span></div>
+<div class="r i1" id="L918"><span class="n">918</span><span class="t">does not require for the receiving public entity's own public works contracts;</span></div>
+<div class="r i1" id="L919"><span class="n">919</span><span class="t">(c) bids are publicly advertised for at least 14 days and are opened in public by</span></div>
+<div class="r i1" id="L920"><span class="n">920</span><span class="t">the receiving public entity;</span></div>
+<div class="r i1" id="L921"><span class="n">921</span><span class="t">(d) the contract is awarded to the lowest responsive responsible bidder; and</span></div>
+<div class="r i1" id="L922"><span class="n">922</span><span class="t">(e) if fewer than three responsive bids are received, the eligible cost does not</span></div>
+<div class="r i1" id="L923"><span class="n">923</span><span class="t">exceed 90% of the estimate described in Subsection (1)(b).</span></div>
+<div class="r i0" id="L924"><span class="n">924</span><span class="t">(8) The engineer described in Subsection (1)(b):</span></div>
+<div class="r i1" id="L925"><span class="n">925</span><span class="t">(a) shall be a professional engineer licensed under Title 58, Chapter 22,</span></div>
+<div class="r i1" id="L926"><span class="n">926</span><span class="t">Professional Engineers and Professional Land Surveyors Licensing Act, whom the</span></div>
+<div class="r i1" id="L927"><span class="n">927</span><span class="t">receiving public entity selects and engages as the engineer's client;</span></div>
+<div class="r i1" id="L928"><span class="n">928</span><span class="t">(b) may not have designed the infrastructure, and is subject to Subsections</span></div>
+<div class="r i1" id="L929"><span class="n">929</span><span class="t">63H-1-904(6)(a) and (b) as if the engineer were an analyst; and</span></div>
+<div class="r i1" id="L930"><span class="n">930</span><span class="t">(c) shall be paid by the project participant, in a fixed amount and in full, before</span></div>
+<div class="r i1" id="L931"><span class="n">931</span><span class="t">the engineer delivers the estimate.</span></div>
+<div class="r i0" id="L932"><span class="n">932</span><span class="t">(9) As a condition of payment under this section, a project participant shall:</span></div>
+<div class="r i1" id="L933"><span class="n">933</span><span class="t">(a) certify, in a statement signed by an officer, the amounts described in</span></div>
+<div class="r i1" id="L934"><span class="n">934</span><span class="t">Subsections (1)(a) and (2)(c);</span></div>
+<div class="r i1" id="L935"><span class="n">935</span><span class="t">(b) for five years after the payment, make the project participant's records of the</span></div>
+<div class="r i1" id="L936"><span class="n">936</span><span class="t">cost, and require the project participant's contractor to make the contractor's</span></div>
+<div class="r i1" id="L937"><span class="n">937</span><span class="t">records of the cost, available to the receiving public entity and to the auditor</span></div>
+<div class="r i1" id="L938"><span class="n">938</span><span class="t">described in Subsection 63H-1-907(1); and</span></div>
+<div class="r i1" id="L939"><span class="n">939</span><span class="t">(c) repay, with interest at the rate described in Subsection 15-1-1(2), an amount</span></div>
+<div class="r i1" id="L940"><span class="n">940</span><span class="t">paid on a certification that is materially false.</span></div>
+<div class="r i1 sec" id="L941" data-sec="63H-1-905.2"><span class="n">941</span><span class="t"><b>Section 7.</b> Section 63H-1-905.2 is enacted to read:</span></div>
+<div class="r i1 catch" id="L942"><span class="n">942</span><span class="t"><b>63H-1-905.2. Performance commitments -- Repayment.</b></span></div>
+<div class="r i0" id="L943"><span class="n">943</span><span class="t">(1) (a) An agreement under which a project participant receives public financing shall</span></div>
+<div class="r i0" id="L944"><span class="n">944</span><span class="t">comply with this section.</span></div>
+<div class="r i1" id="L945"><span class="n">945</span><span class="t">(b) This section does not apply to a payment described in Subsections</span></div>
+<div class="r i1" id="L946"><span class="n">946</span><span class="t">63H-1-905(2)(b)(ii) through (v).</span></div>
+<div class="r i0" id="L947"><span class="n">947</span><span class="t">(2) The authority or a related entity may not spend more than $5,000,000 of public</span></div>
+<div class="r i0" id="L948"><span class="n">948</span><span class="t">financing in any 36 months on infrastructure that primarily benefits land that one</span></div>
+<div class="r i0" id="L949"><span class="n">949</span><span class="t">project participant and its affiliates own or develop, unless that project participant</span></div>
+<div class="r i0" id="L950"><span class="n">950</span><span class="t">has signed an agreement with the authority or a related entity that complies with this</span></div>
+<div class="r i0" id="L951"><span class="n">951</span><span class="t">section.</span></div>
+<div class="r i0" id="L952"><span class="n">952</span><span class="t">(3) The agreement shall state, for each year of the agreement, measurable commitments</span></div>
+<div class="r i0" id="L953"><span class="n">953</span><span class="t">for:</span></div>
+<div class="r i1" id="L954"><span class="n">954</span><span class="t">(a) private capital investment in the project area, excluding the value of land,</span></div>
+<div class="r i1" id="L955"><span class="n">955</span><span class="t">public financing, and any amount paid by a person that is not a project</span></div>
+<div class="r i1" id="L956"><span class="n">956</span><span class="t">participant;</span></div>
+<div class="r i1" id="L957"><span class="n">957</span><span class="t">(b) full-time equivalent jobs located in the county, excluding construction jobs;</span></div>
+<div class="r i1" id="L958"><span class="n">958</span><span class="t">(c) completion dates; and</span></div>
+<div class="r i1" id="L959"><span class="n">959</span><span class="t">(d) the taxable value, as determined by the county assessor, of the land that the</span></div>
+<div class="r i1" id="L960"><span class="n">960</span><span class="t">project participant owns or develops in the project area on the day the agreement</span></div>
+<div class="r i1" id="L961"><span class="n">961</span><span class="t">is signed.</span></div>
+<div class="r i0" id="L962"><span class="n">962</span><span class="t">(4) A commitment may not be less than the amount, or later than the date, stated for</span></div>
+<div class="r i0" id="L963"><span class="n">963</span><span class="t">that year in:</span></div>
+<div class="r i1" id="L964"><span class="n">964</span><span class="t">(a) the independent analysis described in Subsection 63H-1-904(4), if any;</span></div>
+<div class="r i1" id="L965"><span class="n">965</span><span class="t">(b) the project area budget, and any written statement that a project participant</span></div>
+<div class="r i1" id="L966"><span class="n">966</span><span class="t">gave an affected taxing entity or the governor to obtain a consent or an approval;</span></div>
+<div class="r i1" id="L967"><span class="n">967</span><span class="t">(c) the governor's findings under Subsection 63H-1-906(3), if any; or</span></div>
+<div class="r i1" id="L968"><span class="n">968</span><span class="t">(d) the project participant's application or proposal to the authority or a related</span></div>
+<div class="r i1" id="L969"><span class="n">969</span><span class="t">entity.</span></div>
+<div class="r i0" id="L970"><span class="n">970</span><span class="t">(5) (a) For each year, a project participant that signs the agreement shall repay a</span></div>
+<div class="r i0" id="L971"><span class="n">971</span><span class="t">percentage of the public financing that has been provided to the project participant,</span></div>
+<div class="r i0" id="L972"><span class="n">972</span><span class="t">or used for the infrastructure, through the end of that year, less any amount</span></div>
+<div class="r i0" id="L973"><span class="n">973</span><span class="t">previously repaid.</span></div>
+<div class="r i1" id="L974"><span class="n">974</span><span class="t">(b) The percentage is the greater of:</span></div>
+<div class="r i2" id="L975"><span class="n">975</span><span class="t">(i) the largest percentage shortfall, in that year, in a commitment described in</span></div>
+<div class="r i2" id="L976"><span class="n">976</span><span class="t">Subsection (3)(a), (b), or (d); and</span></div>
+<div class="r i2" id="L977"><span class="n">977</span><span class="t">(ii) 10% for each six months by which a completion date is missed.</span></div>
+<div class="r i1" id="L978"><span class="n">978</span><span class="t">(c) Performance that exceeds one commitment does not offset a shortfall in another.</span></div>
+<div class="r i1" id="L979"><span class="n">979</span><span class="t">(d) The amount repaid bears interest, from the day on which the public financing</span></div>
+<div class="r i1" id="L980"><span class="n">980</span><span class="t">was provided, at the rate described in Subsection 15-1-1(2), and the agreement may</span></div>
+<div class="r i1" id="L981"><span class="n">981</span><span class="t">not state a different rate.</span></div>
+<div class="r i1" id="L982"><span class="n">982</span><span class="t">(e) The total repaid may not exceed the public financing provided plus interest.</span></div>
+<div class="r i0" id="L983"><span class="n">983</span><span class="t">(6) (a) A commitment may be extended only for an event beyond the project</span></div>
+<div class="r i0" id="L984"><span class="n">984</span><span class="t">participant's control and for no more than 24 months in total.</span></div>
+<div class="r i1" id="L985"><span class="n">985</span><span class="t">(b) A commitment may be reduced only by a resolution of each affected taxing entity</span></div>
+<div class="r i1" id="L986"><span class="n">986</span><span class="t">that consented under Section 63H-1-904, adopted by a recorded vote in a public</span></div>
+<div class="r i1" id="L987"><span class="n">987</span><span class="t">meeting after a revised analysis is posted.</span></div>
+<div class="r i0" id="L988"><span class="n">988</span><span class="t">(7) The repayment obligation described in Subsection (5):</span></div>
+<div class="r i1" id="L989"><span class="n">989</span><span class="t">(a) is an obligation under this part, enforceable under Section 63H-1-909 whether</span></div>
+<div class="r i1" id="L990"><span class="n">990</span><span class="t">or not the plaintiff is a party to the agreement;</span></div>
+<div class="r i1" id="L991"><span class="n">991</span><span class="t">(b) may not be waived, released, compromised, forgiven, subordinated, deferred, or</span></div>
+<div class="r i1" id="L992"><span class="n">992</span><span class="t">made subject to a standstill by the authority or a related entity;</span></div>
+<div class="r i1" id="L993"><span class="n">993</span><span class="t">(c) binds each project participant that signs the agreement, a person that assumes</span></div>
+<div class="r i1" id="L994"><span class="n">994</span><span class="t">the agreement, a person that acquires the project participant's right to receive</span></div>
+<div class="r i1" id="L995"><span class="n">995</span><span class="t">public financing under the agreement, and a project participant that acquires the</span></div>
+<div class="r i1" id="L996"><span class="n">996</span><span class="t">signing project participant's land in the project area;</span></div>
+<div class="r i1" id="L997"><span class="n">997</span><span class="t">(d) does not bind a person that is not a project participant and that:</span></div>
+<div class="r i2" id="L998"><span class="n">998</span><span class="t">(i) lends money or holds an obligation;</span></div>
+<div class="r i2" id="L999"><span class="n">999</span><span class="t">(ii) acquires land at or after the foreclosure of a lender's lien; or</span></div>
+<div class="r i2" id="L1000"><span class="n">1000</span><span class="t">(iii) buys a residential lot or unit; and</span></div>
+<div class="r i1" id="L1001"><span class="n">1001</span><span class="t">(e) is not barred by a statute of limitations until four years after the day on</span></div>
+<div class="r i1" id="L1002"><span class="n">1002</span><span class="t">which the statement described in Subsection (9) that discloses the shortfall is</span></div>
+<div class="r i1" id="L1003"><span class="n">1003</span><span class="t">posted.</span></div>
+<div class="r i0" id="L1004"><span class="n">1004</span><span class="t">(8) (a) The authority or related entity shall retain 20% of each payment of public</span></div>
+<div class="r i0" id="L1005"><span class="n">1005</span><span class="t">financing to a project participant until each commitment that falls due within three</span></div>
+<div class="r i0" id="L1006"><span class="n">1006</span><span class="t">years after the payment has been met.</span></div>
+<div class="r i1" id="L1007"><span class="n">1007</span><span class="t">(b) A person described in Subsection (7)(d)(i) or (ii) may not receive public</span></div>
+<div class="r i1" id="L1008"><span class="n">1008</span><span class="t">financing under the agreement until the person adopts the commitments in writing.</span></div>
+<div class="r i0" id="L1009"><span class="n">1009</span><span class="t">(9) Each year, a project participant that signed the agreement shall give the</span></div>
+<div class="r i0" id="L1010"><span class="n">1010</span><span class="t">authority a statement, signed by an officer, of the project participant's performance</span></div>
+<div class="r i0" id="L1011"><span class="n">1011</span><span class="t">against each commitment, and the authority shall post the statement and each</span></div>
+<div class="r i0" id="L1012"><span class="n">1012</span><span class="t">commitment on the authority's website.</span></div>
+<div class="r i0" id="L1013"><span class="n">1013</span><span class="t">(10) An amount repaid under this section shall be distributed to the affected taxing</span></div>
+<div class="r i0" id="L1014"><span class="n">1014</span><span class="t">entities in proportion to the property tax allocation each has forgone.</span></div>
+<div class="r i1 sec" id="L1015" data-sec="63H-1-905.5"><span class="n">1015</span><span class="t"><b>Section 8.</b> Section 63H-1-905.5 is enacted to read:</span></div>
+<div class="r i1 catch" id="L1016"><span class="n">1016</span><span class="t"><b>63H-1-905.5. Uniform tax rates -- Tax rebates and agreements prohibited.</b></span></div>
+<div class="r i0" id="L1017"><span class="n">1017</span><span class="t">(1) The authority may not levy or impose a municipal tax, as defined in Section</span></div>
+<div class="r i0" id="L1018"><span class="n">1018</span><span class="t">63H-1-102, at a rate that differs among taxpayers within a project area.</span></div>
+<div class="r i0" id="L1019"><span class="n">1019</span><span class="t">(2) (a) The combined rate of the MIDA energy tax described in Section 63H-1-204 and</span></div>
+<div class="r i0" id="L1020"><span class="n">1020</span><span class="t">any municipal energy tax that the authority levies or imposes shall be the same in</span></div>
+<div class="r i0" id="L1021"><span class="n">1021</span><span class="t">every nonmilitary project area and shall apply to all energy on which the tax may be</span></div>
+<div class="r i0" id="L1022"><span class="n">1022</span><span class="t">imposed, without a tier, an exemption, or a classification based on the customer or on</span></div>
+<div class="r i0" id="L1023"><span class="n">1023</span><span class="t">the volume, voltage, or use of the energy.</span></div>
+<div class="r i1" id="L1024"><span class="n">1024</span><span class="t">(b) The board may set or change the rate described in Subsection (2)(a) only by an</span></div>
+<div class="r i1" id="L1025"><span class="n">1025</span><span class="t">ordinance that the board adopts by a recorded vote in a public meeting, after a</span></div>
+<div class="r i1" id="L1026"><span class="n">1026</span><span class="t">public hearing.</span></div>
+<div class="r i1" id="L1027"><span class="n">1027</span><span class="t">(c) An ordinance that lowers the rate described in Subsection (2)(a):</span></div>
+<div class="r i2" id="L1028"><span class="n">1028</span><span class="t">(i) may be adopted only after a notice of the public hearing that states, for</span></div>
+<div class="r i2" id="L1029"><span class="n">1029</span><span class="t">each nonmilitary project area, the revenue the tax produced in the preceding</span></div>
+<div class="r i2" id="L1030"><span class="n">1030</span><span class="t">fiscal year and the estimated reduction; and</span></div>
+<div class="r i2" id="L1031"><span class="n">1031</span><span class="t">(ii) takes effect no sooner than July 1 following the next annual general</span></div>
+<div class="r i2" id="L1032"><span class="n">1032</span><span class="t">session of the Legislature.</span></div>
+<div class="r i1" id="L1033"><span class="n">1033</span><span class="t">(d) A rate that a protected obligation fixes for a taxpayer does not violate</span></div>
+<div class="r i1" id="L1034"><span class="n">1034</span><span class="t">Subsection (2)(a) and does not require the board to change the rate that applies to</span></div>
+<div class="r i1" id="L1035"><span class="n">1035</span><span class="t">another taxpayer.</span></div>
+<div class="r i0" id="L1036"><span class="n">1036</span><span class="t">(3) The authority or a related entity may not reduce, refund, rebate, or credit a tax</span></div>
+<div class="r i0" id="L1037"><span class="n">1037</span><span class="t">described in this section, exempt a taxpayer from the tax, or agree to do any of those</span></div>
+<div class="r i0" id="L1038"><span class="n">1038</span><span class="t">things, and an agreement that violates this Subsection (3) is void.</span></div>
+<div class="r i1 sec" id="L1039" data-sec="63H-1-906"><span class="n">1039</span><span class="t"><b>Section 9.</b> Section 63H-1-906 is enacted to read:</span></div>
+<div class="r i1 catch" id="L1040"><span class="n">1040</span><span class="t"><b>63H-1-906. Governor approval -- Written findings.</b></span></div>
+<div class="r i0" id="L1041"><span class="n">1041</span><span class="t">(1) (a) Without the governor's written approval, the authority or a related entity may</span></div>
+<div class="r i0" id="L1042"><span class="n">1042</span><span class="t">not, and another public entity may not under an agreement with the authority or a</span></div>
+<div class="r i0" id="L1043"><span class="n">1043</span><span class="t">related entity:</span></div>
+<div class="r i2" id="L1044"><span class="n">1044</span><span class="t">(i) create a project area that includes, or expand a project area to include,</span></div>
+<div class="r i2" id="L1045"><span class="n">1045</span><span class="t">land that is not federal military land;</span></div>
+<div class="r i2" id="L1046"><span class="n">1046</span><span class="t">(ii) issue or incur an obligation that is payable from or secured by, in whole</span></div>
+<div class="r i2" id="L1047"><span class="n">1047</span><span class="t">or in part, public financing derived from a nonmilitary project area, or the</span></div>
+<div class="r i2" id="L1048"><span class="n">1048</span><span class="t">proceeds of which are used on or for the benefit of land that is not federal</span></div>
+<div class="r i2" id="L1049"><span class="n">1049</span><span class="t">military land, if the obligation, together with every other such obligation that</span></div>
+<div class="r i2" id="L1050"><span class="n">1050</span><span class="t">any issuer issued or incurred for that project area in the preceding 36 months,</span></div>
+<div class="r i2" id="L1051"><span class="n">1051</span><span class="t">exceeds $50,000,000, measured by the greater of the proceeds received and the</span></div>
+<div class="r i2" id="L1052"><span class="n">1052</span><span class="t">amount payable at maturity excluding current interest; or</span></div>
+<div class="r i2" id="L1053"><span class="n">1053</span><span class="t">(iii) enter into an agreement or make a payment, if the public financing</span></div>
+<div class="r i2" id="L1054"><span class="n">1054</span><span class="t">provided or committed for that project area in the preceding 36 months,</span></div>
+<div class="r i2" id="L1055"><span class="n">1055</span><span class="t">including under the agreement or payment, other than an amount described in</span></div>
+<div class="r i2" id="L1056"><span class="n">1056</span><span class="t">Subsection (1)(b)(iv), exceeds $50,000,000.</span></div>
+<div class="r i1" id="L1057"><span class="n">1057</span><span class="t">(b) For purposes of this Subsection (1):</span></div>
+<div class="r i2" id="L1058"><span class="n">1058</span><span class="t">(i) a project area includes each noncontiguous portion of the project area;</span></div>
+<div class="r i2" id="L1059"><span class="n">1059</span><span class="t">(ii) the amount of an agreement that does not state a maximum amount is the</span></div>
+<div class="r i2" id="L1060"><span class="n">1060</span><span class="t">largest amount that could be paid under the agreement over the agreement's term;</span></div>
+<div class="r i2" id="L1061"><span class="n">1061</span><span class="t">(iii) Subsection (1)(a)(ii) does not apply to a refunding obligation that</span></div>
+<div class="r i2" id="L1062"><span class="n">1062</span><span class="t">complies with Subsection 63H-1-908(6); and</span></div>
+<div class="r i2" id="L1063"><span class="n">1063</span><span class="t">(iv) Subsection (1)(a)(iii) does not count:</span></div>
+<div class="r i3" id="L1064"><span class="n">1064</span><span class="t">(A) a payment that the terms of a protected obligation require;</span></div>
+<div class="r i3" id="L1065"><span class="n">1065</span><span class="t">(B) debt service on an obligation that was approved under this section or</span></div>
+<div class="r i3" id="L1066"><span class="n">1066</span><span class="t">that Subsection (1)(a)(ii) did not require to be approved;</span></div>
+<div class="r i3" id="L1067"><span class="n">1067</span><span class="t">(C) a transfer between the authority and a related entity; or</span></div>
+<div class="r i3" id="L1068"><span class="n">1068</span><span class="t">(D) a payment described in Subsection 63H-1-905(1)(e).</span></div>
+<div class="r i1" id="L1069"><span class="n">1069</span><span class="t">(c) (i) The governor may approve a financing plan for one nonmilitary project area</span></div>
+<div class="r i1" id="L1070"><span class="n">1070</span><span class="t">if the plan states:</span></div>
+<div class="r i3" id="L1071"><span class="n">1071</span><span class="t">(A) the maximum total amount of obligations and agreements, measured as</span></div>
+<div class="r i3" id="L1072"><span class="n">1072</span><span class="t">described in Subsections (1)(a)(ii) and (1)(b)(ii);</span></div>
+<div class="r i3" id="L1073"><span class="n">1073</span><span class="t">(B) a period of no more than five years;</span></div>
+<div class="r i3" id="L1074"><span class="n">1074</span><span class="t">(C) each issuer;</span></div>
+<div class="r i3" id="L1075"><span class="n">1075</span><span class="t">(D) each use, by the category in Subsection 63H-1-905(1), and the maximum</span></div>
+<div class="r i3" id="L1076"><span class="n">1076</span><span class="t">amount for each use;</span></div>
+<div class="r i3" id="L1077"><span class="n">1077</span><span class="t">(E) each project participant that will receive public financing and the</span></div>
+<div class="r i3" id="L1078"><span class="n">1078</span><span class="t">maximum amount for each; and</span></div>
+<div class="r i3" id="L1079"><span class="n">1079</span><span class="t">(F) the latest final maturity of any obligation.</span></div>
+<div class="r i2" id="L1080"><span class="n">1080</span><span class="t">(ii) Subsections (2) and (3) apply to a request to approve a financing plan.</span></div>
+<div class="r i2" id="L1081"><span class="n">1081</span><span class="t">(iii) An obligation or agreement that is within an approved financing plan does</span></div>
+<div class="r i2" id="L1082"><span class="n">1082</span><span class="t">not require a separate approval under Subsection (1)(a)(ii) or (iii) if, at</span></div>
+<div class="r i2" id="L1083"><span class="n">1083</span><span class="t">least 15 days before the obligation is issued or incurred or the agreement is</span></div>
+<div class="r i2" id="L1084"><span class="n">1084</span><span class="t">signed, the authority posts on the Utah Public Notice Website, created in</span></div>
+<div class="r i2" id="L1085"><span class="n">1085</span><span class="t">Section 63A-16-601, a certificate, signed by the authority's chief financial</span></div>
+<div class="r i2" id="L1086"><span class="n">1086</span><span class="t">officer and legal counsel, that states the amount, issuer, use, and recipient,</span></div>
+<div class="r i2" id="L1087"><span class="n">1087</span><span class="t">the amount remaining under each maximum in the plan, and that the obligation or</span></div>
+<div class="r i2" id="L1088"><span class="n">1088</span><span class="t">agreement complies with the plan and with this part.</span></div>
+<div class="r i2" id="L1089"><span class="n">1089</span><span class="t">(iv) A financing plan may not be extended or renewed, and only one financing</span></div>
+<div class="r i2" id="L1090"><span class="n">1090</span><span class="t">plan may be in effect for a project area at a time.</span></div>
+<div class="r i2" id="L1091"><span class="n">1091</span><span class="t">(v) An approved financing plan does not excuse compliance with any other</span></div>
+<div class="r i2" id="L1092"><span class="n">1092</span><span class="t">requirement of this part.</span></div>
+<div class="r i0" id="L1093"><span class="n">1093</span><span class="t">(2) With a request for approval, the authority shall submit to the governor and post</span></div>
+<div class="r i0" id="L1094"><span class="n">1094</span><span class="t">on the Utah Public Notice Website:</span></div>
+<div class="r i1" id="L1095"><span class="n">1095</span><span class="t">(a) the independent analysis described in Subsection 63H-1-904(4), if one is</span></div>
+<div class="r i1" id="L1096"><span class="n">1096</span><span class="t">required;</span></div>
+<div class="r i1" id="L1097"><span class="n">1097</span><span class="t">(b) each consent resolution adopted under Section 63H-1-904; and</span></div>
+<div class="r i1" id="L1098"><span class="n">1098</span><span class="t">(c) a certification, signed by the authority's chief financial officer and legal</span></div>
+<div class="r i1" id="L1099"><span class="n">1099</span><span class="t">counsel, that each classification under Section 63H-1-902 on which the request</span></div>
+<div class="r i1" id="L1100"><span class="n">1100</span><span class="t">relies is correct and that the proposal complies with Sections 63H-1-903 through</span></div>
+<div class="r i1" id="L1101"><span class="n">1101</span><span class="t">63H-1-905.2.</span></div>
+<div class="r i0" id="L1102"><span class="n">1102</span><span class="t">(3) The governor may approve a request only by written findings, published at least 10</span></div>
+<div class="r i0" id="L1103"><span class="n">1103</span><span class="t">days before the approval takes effect, that:</span></div>
+<div class="r i1" id="L1104"><span class="n">1104</span><span class="t">(a) the proposal complies with this part;</span></div>
+<div class="r i1" id="L1105"><span class="n">1105</span><span class="t">(b) each affected taxing entity from whose levy the authority or a related entity</span></div>
+<div class="r i1" id="L1106"><span class="n">1106</span><span class="t">will receive property tax allocation has consented under Section 63H-1-904;</span></div>
+<div class="r i1" id="L1107"><span class="n">1107</span><span class="t">(c) the infrastructure or development would not reasonably be expected to occur</span></div>
+<div class="r i1" id="L1108"><span class="n">1108</span><span class="t">without the public financing, which the governor shall find after considering any</span></div>
+<div class="r i1" id="L1109"><span class="n">1109</span><span class="t">independent analysis described in Subsection 63H-1-904(4), stating the reasons if</span></div>
+<div class="r i1" id="L1110"><span class="n">1110</span><span class="t">the finding differs from the conclusion of the independent analysis; and</span></div>
+<div class="r i1" id="L1111"><span class="n">1111</span><span class="t">(d) the public benefit of the proposal exceeds the revenue the affected taxing</span></div>
+<div class="r i1" id="L1112"><span class="n">1112</span><span class="t">entities forgo.</span></div>
+<div class="r i0" id="L1113"><span class="n">1113</span><span class="t">(4) The governor's approval does not substitute for the consent of an affected taxing</span></div>
+<div class="r i0" id="L1114"><span class="n">1114</span><span class="t">entity under Section 63H-1-904.</span></div>
+<div class="r i0" id="L1115"><span class="n">1115</span><span class="t">(5) (a) The governor may approve a request within 60 days after the day on which the</span></div>
+<div class="r i0" id="L1116"><span class="n">1116</span><span class="t">authority posts a complete request under Subsection (2).</span></div>
+<div class="r i1" id="L1117"><span class="n">1117</span><span class="t">(b) A request that the governor does not approve in writing within the period</span></div>
+<div class="r i1" id="L1118"><span class="n">1118</span><span class="t">described in Subsection (5)(a) is denied.</span></div>
+<div class="r i1" id="L1119"><span class="n">1119</span><span class="t">(c) The independent analysis is advisory and does not bind the governor.</span></div>
+<div class="r i1" id="L1120"><span class="n">1120</span><span class="t">(d) The governor's approval is a condition on the authority's power to act and does</span></div>
+<div class="r i1" id="L1121"><span class="n">1121</span><span class="t">not create a right to public financing in any person.</span></div>
+<div class="r i0" id="L1122"><span class="n">1122</span><span class="t">(6) The authority or a related entity may not provide more than $5,000,000 of public</span></div>
+<div class="r i0" id="L1123"><span class="n">1123</span><span class="t">financing in 36 months that benefits land owned or developed by a project participant</span></div>
+<div class="r i0" id="L1124"><span class="n">1124</span><span class="t">in a nonmilitary project area unless an independent analysis described in Subsection</span></div>
+<div class="r i0" id="L1125"><span class="n">1125</span><span class="t">63H-1-904(4) has been posted on the Utah Public Notice Website for at least 30 days.</span></div>
+<div class="r i1 sec" id="L1126" data-sec="63H-1-907"><span class="n">1126</span><span class="t"><b>Section 10.</b> Section 63H-1-907 is enacted to read:</span></div>
+<div class="r i1 catch" id="L1127"><span class="n">1127</span><span class="t"><b>63H-1-907. Audits -- Eligibility of covered officials -- Recusal -- Communications</b></span></div>
+<div class="r i1 catch" id="L1128"><span class="n">1128</span><span class="t"><b>with project participants -- Delegation.</b></span></div>
+<div class="r i0" id="L1129"><span class="n">1129</span><span class="t">(1) In addition to the requirements of Section 63H-1-704:</span></div>
+<div class="r i1" id="L1130"><span class="n">1130</span><span class="t">(a) the state auditor shall select the independent certified public accountant that</span></div>
+<div class="r i1" id="L1131"><span class="n">1131</span><span class="t">conducts each audit or financial report that the authority or a related entity is</span></div>
+<div class="r i1" id="L1132"><span class="n">1132</span><span class="t">required to obtain under Title 51, Chapter 2a, Accounting Reports from Political</span></div>
+<div class="r i1" id="L1133"><span class="n">1133</span><span class="t">Subdivisions, Interlocal Organizations, and Other Local Entities Act, or may</span></div>
+<div class="r i1" id="L1134"><span class="n">1134</span><span class="t">conduct the audit;</span></div>
+<div class="r i1" id="L1135"><span class="n">1135</span><span class="t">(b) the authority or related entity may not select the auditor;</span></div>
+<div class="r i1" id="L1136"><span class="n">1136</span><span class="t">(c) a related entity that has outstanding obligations, or that received public</span></div>
+<div class="r i1" id="L1137"><span class="n">1137</span><span class="t">financing in the fiscal year, shall obtain an annual audit without regard to the</span></div>
+<div class="r i1" id="L1138"><span class="n">1138</span><span class="t">dollar amounts described in Section 51-2a-201;</span></div>
+<div class="r i1" id="L1139"><span class="n">1139</span><span class="t">(d) the authority shall pay the cost of each audit, including the state auditor's</span></div>
+<div class="r i1" id="L1140"><span class="n">1140</span><span class="t">cost to select and oversee the auditor, and the state auditor shall bill that cost</span></div>
+<div class="r i1" id="L1141"><span class="n">1141</span><span class="t">to the authority; and</span></div>
+<div class="r i1" id="L1142"><span class="n">1142</span><span class="t">(e) each audit shall:</span></div>
+<div class="r i2" id="L1143"><span class="n">1143</span><span class="t">(i) test each amount treated as eligible service cost;</span></div>
+<div class="r i2" id="L1144"><span class="n">1144</span><span class="t">(ii) test each payment made under Section 63H-1-905.1;</span></div>
+<div class="r i2" id="L1145"><span class="n">1145</span><span class="t">(iii) test each statement described in Subsection 63H-1-905.2(9) and compliance</span></div>
+<div class="r i2" id="L1146"><span class="n">1146</span><span class="t">with Subsection 63H-1-907.5(6); and</span></div>
+<div class="r i2" id="L1147"><span class="n">1147</span><span class="t">(iv) include a schedule of public financing provided to or for the benefit of a</span></div>
+<div class="r i2" id="L1148"><span class="n">1148</span><span class="t">private person on land in an installation project area.</span></div>
+<div class="r i0" id="L1149"><span class="n">1149</span><span class="t">(2) An individual may not serve as a covered official if the individual:</span></div>
+<div class="r i1" id="L1150"><span class="n">1150</span><span class="t">(a) within the preceding two years, held a license as a lobbyist under Section</span></div>
+<div class="r i1" id="L1151"><span class="n">1151</span><span class="t">36-11-103;</span></div>
+<div class="r i1" id="L1152"><span class="n">1152</span><span class="t">(b) within the preceding two years, accepted compensation to communicate with the</span></div>
+<div class="r i1" id="L1153"><span class="n">1153</span><span class="t">authority, a related entity, or a covered official for the purpose of influencing</span></div>
+<div class="r i1" id="L1154"><span class="n">1154</span><span class="t">an action of the authority or a related entity on behalf of another person, other</span></div>
+<div class="r i1" id="L1155"><span class="n">1155</span><span class="t">than:</span></div>
+<div class="r i2" id="L1156"><span class="n">1156</span><span class="t">(i) as an officer, employee, or retained counsel or representative of a</span></div>
+<div class="r i2" id="L1157"><span class="n">1157</span><span class="t">governmental entity acting within the scope of official duties or the</span></div>
+<div class="r i2" id="L1158"><span class="n">1158</span><span class="t">engagement;</span></div>
+<div class="r i2" id="L1159"><span class="n">1159</span><span class="t">(ii) by testimony or written comment that is part of the record of a public</span></div>
+<div class="r i2" id="L1160"><span class="n">1160</span><span class="t">meeting or public hearing;</span></div>
+<div class="r i2" id="L1161"><span class="n">1161</span><span class="t">(iii) as a party or counsel in a judicial or administrative proceeding; or</span></div>
+<div class="r i2" id="L1162"><span class="n">1162</span><span class="t">(iv) in submitting a bid or proposal in a public procurement;</span></div>
+<div class="r i1" id="L1163"><span class="n">1163</span><span class="t">(c) within the preceding two years, was an owner, partner, or employee of a</span></div>
+<div class="r i1" id="L1164"><span class="n">1164</span><span class="t">lobbying firm; or</span></div>
+<div class="r i1" id="L1165"><span class="n">1165</span><span class="t">(d) is the spouse of an individual described in Subsection (2)(a), (b), or (c).</span></div>
+<div class="r i0" id="L1166"><span class="n">1166</span><span class="t">(3) (a) An individual may not serve as a covered official if the individual:</span></div>
+<div class="r i2" id="L1167"><span class="n">1167</span><span class="t">(i) is a project participant, holds a financial interest in a project</span></div>
+<div class="r i2" id="L1168"><span class="n">1168</span><span class="t">participant, or is an agent of a project participant; or</span></div>
+<div class="r i2" id="L1169"><span class="n">1169</span><span class="t">(ii) within the preceding two years, was an officer, director, manager, or agent</span></div>
+<div class="r i2" id="L1170"><span class="n">1170</span><span class="t">of a project participant, held an ownership interest in a project participant of</span></div>
+<div class="r i2" id="L1171"><span class="n">1171</span><span class="t">10% or more or with a value of $10,000 or more, or received from a project</span></div>
+<div class="r i2" id="L1172"><span class="n">1172</span><span class="t">participant compensation of $10,000 or more in a calendar year as an employee,</span></div>
+<div class="r i2" id="L1173"><span class="n">1173</span><span class="t">consultant, attorney, broker, or otherwise.</span></div>
+<div class="r i1" id="L1174"><span class="n">1174</span><span class="t">(b) A project participant may take part in a matter before a deciding body only as</span></div>
+<div class="r i1" id="L1175"><span class="n">1175</span><span class="t">an applicant or counterparty.</span></div>
+<div class="r i1" id="L1176"><span class="n">1176</span><span class="t">(c) Notwithstanding Sections 17D-4-202 and 17D-4-202.2 and the governing document</span></div>
+<div class="r i1" id="L1177"><span class="n">1177</span><span class="t">of a public infrastructure district that the authority creates:</span></div>
+<div class="r i2" id="L1178"><span class="n">1178</span><span class="t">(i) this section applies to each member of the district's governing body;</span></div>
+<div class="r i2" id="L1179"><span class="n">1179</span><span class="t">(ii) a project participant may not appoint, nominate, designate, or remove a</span></div>
+<div class="r i2" id="L1180"><span class="n">1180</span><span class="t">member or an alternate member of the district's governing body; and</span></div>
+<div class="r i2" id="L1181"><span class="n">1181</span><span class="t">(iii) the board shall appoint an eligible individual to each seat that a project</span></div>
+<div class="r i2" id="L1182"><span class="n">1182</span><span class="t">participant would otherwise fill and to each seat that this section vacates or</span></div>
+<div class="r i2" id="L1183"><span class="n">1183</span><span class="t">leaves unfilled.</span></div>
+<div class="r i1" id="L1184"><span class="n">1184</span><span class="t">(d) A project participant may not select, direct, or pay the compensation of a</span></div>
+<div class="r i1" id="L1185"><span class="n">1185</span><span class="t">covered official, except by paying to the authority or a related entity a fee or</span></div>
+<div class="r i1" id="L1186"><span class="n">1186</span><span class="t">reimbursement that the authority or related entity controls.</span></div>
+<div class="r i1" id="L1187"><span class="n">1187</span><span class="t">(e) An individual may not serve as a covered official described in Subsection</span></div>
+<div class="r i1" id="L1188"><span class="n">1188</span><span class="t">63H-1-901(5)(b) as a contractor, and the individual's firm may not provide the</span></div>
+<div class="r i1" id="L1189"><span class="n">1189</span><span class="t">service, if within the preceding two years the individual or the firm performed</span></div>
+<div class="r i1" id="L1190"><span class="n">1190</span><span class="t">services for a project participant in connection with the authority, a related</span></div>
+<div class="r i1" id="L1191"><span class="n">1191</span><span class="t">entity, or a project area.</span></div>
+<div class="r i1" id="L1192"><span class="n">1192</span><span class="t">(f) The authority or a related entity may not pay, pledge, or transfer public</span></div>
+<div class="r i1" id="L1193"><span class="n">1193</span><span class="t">financing to a public infrastructure district or other entity that is not a related</span></div>
+<div class="r i1" id="L1194"><span class="n">1194</span><span class="t">entity, other than a county, a municipality, or a school district, if a member of</span></div>
+<div class="r i1" id="L1195"><span class="n">1195</span><span class="t">the recipient's governing body is ineligible under Subsection (3)(a) or was</span></div>
+<div class="r i1" id="L1196"><span class="n">1196</span><span class="t">appointed by a project participant.</span></div>
+<div class="r i0" id="L1197"><span class="n">1197</span><span class="t">(4) (a) An individual who is serving as a covered official on the effective date and</span></div>
+<div class="r i0" id="L1198"><span class="n">1198</span><span class="t">who is ineligible under Subsection (2) or (3)(a) vacates the position 90 days after</span></div>
+<div class="r i0" id="L1199"><span class="n">1199</span><span class="t">the effective date, unless the individual has become eligible under Subsection (4)(b).</span></div>
+<div class="r i1" id="L1200"><span class="n">1200</span><span class="t">(b) For purposes of this Subsection (4), an individual becomes eligible only if,</span></div>
+<div class="r i1" id="L1201"><span class="n">1201</span><span class="t">within the 90 days:</span></div>
+<div class="r i2" id="L1202"><span class="n">1202</span><span class="t">(i) the individual, or for ineligibility under Subsection (2)(d) the</span></div>
+<div class="r i2" id="L1203"><span class="n">1203</span><span class="t">individual's spouse, surrenders each license and ends each relationship and</span></div>
+<div class="r i2" id="L1204"><span class="n">1204</span><span class="t">activity that causes the ineligibility, and keeps no ownership interest in,</span></div>
+<div class="r i2" id="L1205"><span class="n">1205</span><span class="t">right to return to, or right to compensation from the person with which the</span></div>
+<div class="r i2" id="L1206"><span class="n">1206</span><span class="t">relationship existed, other than a fixed payment for work performed before the</span></div>
+<div class="r i2" id="L1207"><span class="n">1207</span><span class="t">effective date or a vested retirement benefit; and</span></div>
+<div class="r i2" id="L1208"><span class="n">1208</span><span class="t">(ii) the individual files with the authority, and the authority posts on the</span></div>
+<div class="r i2" id="L1209"><span class="n">1209</span><span class="t">authority's website, a signed statement of the date on which and the manner in</span></div>
+<div class="r i2" id="L1210"><span class="n">1210</span><span class="t">which Subsection (4)(b)(i) was satisfied.</span></div>
+<div class="r i1" id="L1211"><span class="n">1211</span><span class="t">(c) The two-year periods described in Subsections (2) and (3)(a)(ii) do not apply</span></div>
+<div class="r i1" id="L1212"><span class="n">1212</span><span class="t">to a license, relationship, or activity that is ended in compliance with Subsection</span></div>
+<div class="r i1" id="L1213"><span class="n">1213</span><span class="t">(4)(b).</span></div>
+<div class="r i1" id="L1214"><span class="n">1214</span><span class="t">(d) An individual who becomes eligible under Subsection (4)(b):</span></div>
+<div class="r i2" id="L1215"><span class="n">1215</span><span class="t">(i) vacates the position on the day on which the individual, or the spouse</span></div>
+<div class="r i2" id="L1216"><span class="n">1216</span><span class="t">described in Subsection (4)(b)(i), again holds a license or enters a</span></div>
+<div class="r i2" id="L1217"><span class="n">1217</span><span class="t">relationship or activity described in Subsection (2) or (3)(a); and</span></div>
+<div class="r i2" id="L1218"><span class="n">1218</span><span class="t">(ii) for two years after the day stated under Subsection (4)(b)(ii), may not</span></div>
+<div class="r i2" id="L1219"><span class="n">1219</span><span class="t">vote on, participate in, or negotiate a matter that involves a person for which</span></div>
+<div class="r i2" id="L1220"><span class="n">1220</span><span class="t">the individual performed an activity described in Subsection (2)(a) or (b), or a</span></div>
+<div class="r i2" id="L1221"><span class="n">1221</span><span class="t">project participant with which the individual had a relationship described in</span></div>
+<div class="r i2" id="L1222"><span class="n">1222</span><span class="t">Subsection (3)(a).</span></div>
+<div class="r i1" id="L1223"><span class="n">1223</span><span class="t">(e) Until an individual described in Subsection (4)(a) becomes eligible or vacates</span></div>
+<div class="r i1" id="L1224"><span class="n">1224</span><span class="t">the position, the individual may not vote on, participate in, or negotiate a matter</span></div>
+<div class="r i1" id="L1225"><span class="n">1225</span><span class="t">that involves public financing.</span></div>
+<div class="r i0" id="L1226"><span class="n">1226</span><span class="t">(5) (a) (i) Except as provided in Subsection (5)(a)(ii), an individual who becomes</span></div>
+<div class="r i0" id="L1227"><span class="n">1227</span><span class="t">ineligible under Subsection (2) or (3)(a) while serving vacates the position on the</span></div>
+<div class="r i0" id="L1228"><span class="n">1228</span><span class="t">day on which the individual becomes ineligible.</span></div>
+<div class="r i2" id="L1229"><span class="n">1229</span><span class="t">(ii) If the ineligibility results from the act of a person other than the</span></div>
+<div class="r i2" id="L1230"><span class="n">1230</span><span class="t">individual, the individual vacates the position 30 days after the day on which</span></div>
+<div class="r i2" id="L1231"><span class="n">1231</span><span class="t">the individual knows or reasonably should know of the ineligibility, unless</span></div>
+<div class="r i2" id="L1232"><span class="n">1232</span><span class="t">within that period the relationship that causes the ineligibility ends.</span></div>
+<div class="r i2" id="L1233"><span class="n">1233</span><span class="t">(iii) During the period described in Subsection (5)(a)(ii), the individual may</span></div>
+<div class="r i2" id="L1234"><span class="n">1234</span><span class="t">not vote on, participate in, or negotiate a matter that involves the person</span></div>
+<div class="r i2" id="L1235"><span class="n">1235</span><span class="t">whose relationship to the individual causes the ineligibility.</span></div>
+<div class="r i2" id="L1236"><span class="n">1236</span><span class="t">(iv) Notwithstanding Subsection 63H-1-303(2), an individual who vacates a</span></div>
+<div class="r i2" id="L1237"><span class="n">1237</span><span class="t">position under this section may not continue to serve until a successor is</span></div>
+<div class="r i2" id="L1238"><span class="n">1238</span><span class="t">appointed.</span></div>
+<div class="r i1" id="L1239"><span class="n">1239</span><span class="t">(b) Before taking office and annually thereafter, a covered official shall file</span></div>
+<div class="r i1" id="L1240"><span class="n">1240</span><span class="t">with the authority, and the authority shall post on the authority's website, a</span></div>
+<div class="r i1" id="L1241"><span class="n">1241</span><span class="t">signed statement that the individual is eligible under this section.</span></div>
+<div class="r i1" id="L1242"><span class="n">1242</span><span class="t">(c) This section determines only whether an individual may serve as a covered</span></div>
+<div class="r i1" id="L1243"><span class="n">1243</span><span class="t">official, and does not affect an elective office that the individual holds or a</span></div>
+<div class="r i1" id="L1244"><span class="n">1244</span><span class="t">right to payment for services already performed.</span></div>
+<div class="r i1" id="L1245"><span class="n">1245</span><span class="t">(d) A person that may bring an action under Section 63H-1-909 may bring an action</span></div>
+<div class="r i1" id="L1246"><span class="n">1246</span><span class="t">to determine whether an individual is ineligible under this section, and a covered</span></div>
+<div class="r i1" id="L1247"><span class="n">1247</span><span class="t">official who is entitled by law or contract to notice and a hearing before removal</span></div>
+<div class="r i1" id="L1248"><span class="n">1248</span><span class="t">retains that entitlement as to the facts of ineligibility.</span></div>
+<div class="r i0" id="L1249"><span class="n">1249</span><span class="t">(6) (a) In addition to the disclosure required by Section 63H-1-304, a covered</span></div>
+<div class="r i0" id="L1250"><span class="n">1250</span><span class="t">official shall disclose in a public meeting an interest described in this Subsection</span></div>
+<div class="r i0" id="L1251"><span class="n">1251</span><span class="t">(6)(a), and may not vote on, participate in, or negotiate a matter that affects a</span></div>
+<div class="r i0" id="L1252"><span class="n">1252</span><span class="t">project area, including an authority-wide matter that authorizes or funds public</span></div>
+<div class="r i0" id="L1253"><span class="n">1253</span><span class="t">financing in the project area, if the covered official knows or reasonably should know</span></div>
+<div class="r i0" id="L1254"><span class="n">1254</span><span class="t">that the covered official, a member of the covered official's immediate family, or a</span></div>
+<div class="r i0" id="L1255"><span class="n">1255</span><span class="t">person in which either holds a financial interest:</span></div>
+<div class="r i2" id="L1256"><span class="n">1256</span><span class="t">(i) holds an interest in real property within the project area;</span></div>
+<div class="r i2" id="L1257"><span class="n">1257</span><span class="t">(ii) holds an interest in real property, other than the primary residence of the</span></div>
+<div class="r i2" id="L1258"><span class="n">1258</span><span class="t">covered official, within one mile of the project area boundary; or</span></div>
+<div class="r i2" id="L1259"><span class="n">1259</span><span class="t">(iii) holds a financial interest in a project participant.</span></div>
+<div class="r i1" id="L1260"><span class="n">1260</span><span class="t">(b) For a member of the covered official's immediate family other than a spouse,</span></div>
+<div class="r i1" id="L1261"><span class="n">1261</span><span class="t">employment in a position that is not an officer, director, or manager position is</span></div>
+<div class="r i1" id="L1262"><span class="n">1262</span><span class="t">not a financial interest for purposes of Subsection (6)(a).</span></div>
+<div class="r i1" id="L1263"><span class="n">1263</span><span class="t">(c) An interest in a primary residence within the project area does not disqualify</span></div>
+<div class="r i1" id="L1264"><span class="n">1264</span><span class="t">a covered official under Subsection (6)(a)(i) from a matter whose effect on the</span></div>
+<div class="r i1" id="L1265"><span class="n">1265</span><span class="t">residence is not distinguishable from the matter's effect on primary residences in</span></div>
+<div class="r i1" id="L1266"><span class="n">1266</span><span class="t">the project area generally.</span></div>
+<div class="r i1" id="L1267"><span class="n">1267</span><span class="t">(d) A covered official who is disqualified from a part of an authority-wide matter</span></div>
+<div class="r i1" id="L1268"><span class="n">1268</span><span class="t">may vote on the remainder if the deciding body votes separately on the part that</span></div>
+<div class="r i1" id="L1269"><span class="n">1269</span><span class="t">authorizes or funds public financing in the project area.</span></div>
+<div class="r i1" id="L1270"><span class="n">1270</span><span class="t">(e) A covered official who is disqualified under this Subsection (6) is not counted</span></div>
+<div class="r i1" id="L1271"><span class="n">1271</span><span class="t">in determining a quorum for the matter.</span></div>
+<div class="r i0" id="L1272"><span class="n">1272</span><span class="t">(7) (a) Within 30 days after the effective date, and each January thereafter, the</span></div>
+<div class="r i0" id="L1273"><span class="n">1273</span><span class="t">official or body that appoints a member of a deciding body may designate a standing</span></div>
+<div class="r i0" id="L1274"><span class="n">1274</span><span class="t">alternate for the member.</span></div>
+<div class="r i1" id="L1275"><span class="n">1275</span><span class="t">(b) The board shall designate a standing alternate for a member:</span></div>
+<div class="r i2" id="L1276"><span class="n">1276</span><span class="t">(i) for whom no standing alternate is designated under Subsection (7)(a);</span></div>
+<div class="r i2" id="L1277"><span class="n">1277</span><span class="t">(ii) who is elected; or</span></div>
+<div class="r i2" id="L1278"><span class="n">1278</span><span class="t">(iii) whose seat is not filled by a public official or public body.</span></div>
+<div class="r i1" id="L1279"><span class="n">1279</span><span class="t">(c) The authority shall post each designation on the authority's website.</span></div>
+<div class="r i1" id="L1280"><span class="n">1280</span><span class="t">(d) A standing alternate shall meet the qualifications for the member's seat and be</span></div>
+<div class="r i1" id="L1281"><span class="n">1281</span><span class="t">eligible under this section.</span></div>
+<div class="r i1" id="L1282"><span class="n">1282</span><span class="t">(e) A standing alternate acts in place of a member only on a matter from which the</span></div>
+<div class="r i1" id="L1283"><span class="n">1283</span><span class="t">member is disqualified under Subsection (6) or (8)(e), and only if the standing</span></div>
+<div class="r i1" id="L1284"><span class="n">1284</span><span class="t">alternate is not disqualified.</span></div>
+<div class="r i1" id="L1285"><span class="n">1285</span><span class="t">(f) If, after Subsection (7)(e) is applied, fewer than a majority of the authorized</span></div>
+<div class="r i1" id="L1286"><span class="n">1286</span><span class="t">membership of a deciding body, other than the board, can act on a matter, the board</span></div>
+<div class="r i1" id="L1287"><span class="n">1287</span><span class="t">decides the matter.</span></div>
+<div class="r i0" id="L1288"><span class="n">1288</span><span class="t">(8) (a) As used in this Subsection (8), "pending matter" means a request, proposal, or</span></div>
+<div class="r i0" id="L1289"><span class="n">1289</span><span class="t">negotiation for public financing, from the day on which a project participant first</span></div>
+<div class="r i0" id="L1290"><span class="n">1290</span><span class="t">communicates the request, proposal, or negotiation to the authority or a related</span></div>
+<div class="r i0" id="L1291"><span class="n">1291</span><span class="t">entity until the day of final action on it.</span></div>
+<div class="r i1" id="L1292"><span class="n">1292</span><span class="t">(b) A member of a deciding body may communicate about a pending matter with a</span></div>
+<div class="r i1" id="L1293"><span class="n">1293</span><span class="t">project participant, or with a person acting on behalf of a project participant,</span></div>
+<div class="r i1" id="L1294"><span class="n">1294</span><span class="t">only:</span></div>
+<div class="r i2" id="L1295"><span class="n">1295</span><span class="t">(i) in a public meeting; or</span></div>
+<div class="r i2" id="L1296"><span class="n">1296</span><span class="t">(ii) in a writing, a copy of which the member delivers to the authority within</span></div>
+<div class="r i2" id="L1297"><span class="n">1297</span><span class="t">five business days.</span></div>
+<div class="r i1" id="L1298"><span class="n">1298</span><span class="t">(c) A covered official who is not a member of a deciding body may meet and</span></div>
+<div class="r i1" id="L1299"><span class="n">1299</span><span class="t">negotiate with a project participant about a pending matter, and the authority or</span></div>
+<div class="r i1" id="L1300"><span class="n">1300</span><span class="t">related entity shall keep a log that states, for each meeting or call, the date,</span></div>
+<div class="r i1" id="L1301"><span class="n">1301</span><span class="t">each individual who took part, the person that each individual represented, and the</span></div>
+<div class="r i1" id="L1302"><span class="n">1302</span><span class="t">subject.</span></div>
+<div class="r i1" id="L1303"><span class="n">1303</span><span class="t">(d) The log and each writing described in this Subsection (8) are records described</span></div>
+<div class="r i1" id="L1304"><span class="n">1304</span><span class="t">in Subsection 63H-1-907.5(3)(a), and the authority shall post them with the other</span></div>
+<div class="r i1" id="L1305"><span class="n">1305</span><span class="t">records described in that subsection.</span></div>
+<div class="r i1" id="L1306"><span class="n">1306</span><span class="t">(e) A member of a deciding body who receives a communication that does not comply</span></div>
+<div class="r i1" id="L1307"><span class="n">1307</span><span class="t">with Subsection (8)(b) shall describe the communication on the record at the next</span></div>
+<div class="r i1" id="L1308"><span class="n">1308</span><span class="t">public meeting at which the matter is considered, and a member who does not do so</span></div>
+<div class="r i1" id="L1309"><span class="n">1309</span><span class="t">is disqualified from the matter.</span></div>
+<div class="r i1" id="L1310"><span class="n">1310</span><span class="t">(f) This Subsection (8) does not apply to a communication that concerns only</span></div>
+<div class="r i1" id="L1311"><span class="n">1311</span><span class="t">scheduling or procedure.</span></div>
+<div class="r i0" id="L1312"><span class="n">1312</span><span class="t">(9) (a) A deciding body may not delegate the power to approve an obligation or an</span></div>
+<div class="r i0" id="L1313"><span class="n">1313</span><span class="t">agreement that provides public financing.</span></div>
+<div class="r i1" id="L1314"><span class="n">1314</span><span class="t">(b) A deciding body may delegate the power to negotiate, or to sign an obligation</span></div>
+<div class="r i1" id="L1315"><span class="n">1315</span><span class="t">or agreement that the deciding body has approved, including within limits that the</span></div>
+<div class="r i1" id="L1316"><span class="n">1316</span><span class="t">approval states, only to a covered official who is eligible under this section and</span></div>
+<div class="r i1" id="L1317"><span class="n">1317</span><span class="t">is not disqualified under Subsection (6) or (8)(e).</span></div>
+<div class="r i1 sec" id="L1318" data-sec="63H-1-907.5"><span class="n">1318</span><span class="t"><b>Section 11.</b> Section 63H-1-907.5 is enacted to read:</span></div>
+<div class="r i1 catch" id="L1319"><span class="n">1319</span><span class="t"><b>63H-1-907.5. Nondisclosure agreements prohibited -- Public disclosure of project</b></span></div>
+<div class="r i1 catch" id="L1320"><span class="n">1320</span><span class="t"><b>participants and financing terms -- Open meetings and records -- Beneficial owner</b></span></div>
+<div class="r i1 catch" id="L1321"><span class="n">1321</span><span class="t"><b>statements.</b></span></div>
+<div class="r i0" id="L1322"><span class="n">1322</span><span class="t">(1) The authority, a related entity, an affected taxing entity, a covered official, an</span></div>
+<div class="r i0" id="L1323"><span class="n">1323</span><span class="t">employee or contractor of the authority or a related entity, or an officer or employee</span></div>
+<div class="r i0" id="L1324"><span class="n">1324</span><span class="t">of an affected taxing entity may not enter into an agreement, or accept a condition,</span></div>
+<div class="r i0" id="L1325"><span class="n">1325</span><span class="t">that restricts disclosure of:</span></div>
+<div class="r i1" id="L1326"><span class="n">1326</span><span class="t">(a) the identity of a project participant; or</span></div>
+<div class="r i1" id="L1327"><span class="n">1327</span><span class="t">(b) the amount or terms of public financing that is proposed, offered, or provided.</span></div>
+<div class="r i0" id="L1328"><span class="n">1328</span><span class="t">(2) An agreement or condition that violates Subsection (1) is void.</span></div>
+<div class="r i0" id="L1329"><span class="n">1329</span><span class="t">(3) (a) Notwithstanding Subsections 63G-2-305(1), (2), (22), and (35), Section</span></div>
+<div class="r i0" id="L1330"><span class="n">1330</span><span class="t">63G-2-309, and Subsection 63H-1-202(8)(b), the following are public records beginning</span></div>
+<div class="r i0" id="L1331"><span class="n">1331</span><span class="t">on the day on which Subsection (3)(b) requires them to be posted:</span></div>
+<div class="r i2" id="L1332"><span class="n">1332</span><span class="t">(i) the identity of each project participant that would receive or benefit from</span></div>
+<div class="r i2" id="L1333"><span class="n">1333</span><span class="t">the public financing, each person that controls that project participant, and</span></div>
+<div class="r i2" id="L1334"><span class="n">1334</span><span class="t">each beneficial owner of either;</span></div>
+<div class="r i2" id="L1335"><span class="n">1335</span><span class="t">(ii) the amount and terms of the public financing proposed, offered, or</span></div>
+<div class="r i2" id="L1336"><span class="n">1336</span><span class="t">provided;</span></div>
+<div class="r i2" id="L1337"><span class="n">1337</span><span class="t">(iii) each draft and final agreement under which a person would receive public</span></div>
+<div class="r i2" id="L1338"><span class="n">1338</span><span class="t">financing; and</span></div>
+<div class="r i2" id="L1339"><span class="n">1339</span><span class="t">(iv) the log and each writing described in Subsection 63H-1-907(8).</span></div>
+<div class="r i1" id="L1340"><span class="n">1340</span><span class="t">(b) The authority or related entity shall post the records described in Subsection</span></div>
+<div class="r i1" id="L1341"><span class="n">1341</span><span class="t">(3)(a) on the Utah Public Notice Website, created in Section 63A-16-601, and on the</span></div>
+<div class="r i1" id="L1342"><span class="n">1342</span><span class="t">authority's website:</span></div>
+<div class="r i2" id="L1343"><span class="n">1343</span><span class="t">(i) on the day on which the authority makes a posting under Subsection</span></div>
+<div class="r i2" id="L1344"><span class="n">1344</span><span class="t">63H-1-904(3)(b); and</span></div>
+<div class="r i2" id="L1345"><span class="n">1345</span><span class="t">(ii) in every case, at least 30 days before the earlier of the day on which a</span></div>
+<div class="r i2" id="L1346"><span class="n">1346</span><span class="t">deciding body first votes on, and the day on which any person signs on behalf of</span></div>
+<div class="r i2" id="L1347"><span class="n">1347</span><span class="t">the authority or a related entity, a resolution, obligation, or agreement that</span></div>
+<div class="r i2" id="L1348"><span class="n">1348</span><span class="t">approves, authorizes, or commits public financing for the project participant,</span></div>
+<div class="r i2" id="L1349"><span class="n">1349</span><span class="t">including a preliminary resolution, a resolution that sets limits within which</span></div>
+<div class="r i2" id="L1350"><span class="n">1350</span><span class="t">an obligation may be issued, and an authorization to negotiate.</span></div>
+<div class="r i1" id="L1351"><span class="n">1351</span><span class="t">(c) A deciding body may not vote, and a person may not sign, as described in</span></div>
+<div class="r i1" id="L1352"><span class="n">1352</span><span class="t">Subsection (3)(b)(ii) until the 30 days have run.</span></div>
+<div class="r i1" id="L1353"><span class="n">1353</span><span class="t">(d) If, after the posting, the amount of public financing increases by more than</span></div>
+<div class="r i1" id="L1354"><span class="n">1354</span><span class="t">10%, a project participant or beneficial owner changes, or a term of an agreement</span></div>
+<div class="r i1" id="L1355"><span class="n">1355</span><span class="t">materially changes, the authority or related entity shall post the change at least</span></div>
+<div class="r i1" id="L1356"><span class="n">1356</span><span class="t">10 days before the vote or signing to which the change relates.</span></div>
+<div class="r i1" id="L1357"><span class="n">1357</span><span class="t">(e) For an obligation sold within limits that a deciding body approved in</span></div>
+<div class="r i1" id="L1358"><span class="n">1358</span><span class="t">compliance with this Subsection (3), the authority or related entity shall post the</span></div>
+<div class="r i1" id="L1359"><span class="n">1359</span><span class="t">final terms within five business days after the sale.</span></div>
+<div class="r i1" id="L1360"><span class="n">1360</span><span class="t">(f) A deciding body may not close a meeting under Section 52-4-205 to discuss the</span></div>
+<div class="r i1" id="L1361"><span class="n">1361</span><span class="t">amount or terms of public financing.</span></div>
+<div class="r i1" id="L1362"><span class="n">1362</span><span class="t">(g) For a matter on which the vote or signing described in Subsection (3)(b)(ii)</span></div>
+<div class="r i1" id="L1363"><span class="n">1363</span><span class="t">occurred before the effective date, the records described in Subsection (3)(a) are</span></div>
+<div class="r i1" id="L1364"><span class="n">1364</span><span class="t">public records beginning on the effective date.</span></div>
+<div class="r i0" id="L1365"><span class="n">1365</span><span class="t">(4) (a) Subsections (1) and (3) do not require the disclosure of:</span></div>
+<div class="r i2" id="L1366"><span class="n">1366</span><span class="t">(i) information that federal law prohibits the authority or related entity from</span></div>
+<div class="r i2" id="L1367"><span class="n">1367</span><span class="t">disclosing; or</span></div>
+<div class="r i2" id="L1368"><span class="n">1368</span><span class="t">(ii) a trade secret, as defined in Section 13-24-2, that does not disclose</span></div>
+<div class="r i2" id="L1369"><span class="n">1369</span><span class="t">information described in Subsection (3)(a)(i) or (ii).</span></div>
+<div class="r i1" id="L1370"><span class="n">1370</span><span class="t">(b) Before disclosing under Subsection (3)(a)(iii) a record that a person submitted</span></div>
+<div class="r i1" id="L1371"><span class="n">1371</span><span class="t">before the effective date with a claim under Section 63G-2-309, the authority or</span></div>
+<div class="r i1" id="L1372"><span class="n">1372</span><span class="t">related entity shall give the person 10 days' written notice, and the person may</span></div>
+<div class="r i1" id="L1373"><span class="n">1373</span><span class="t">designate for redaction a trade secret, as defined in Section 13-24-2, other than</span></div>
+<div class="r i1" id="L1374"><span class="n">1374</span><span class="t">information described in Subsection (3)(a)(i) or (ii).</span></div>
+<div class="r i0" id="L1375"><span class="n">1375</span><span class="t">(5) A related entity is subject to Title 52, Chapter 4, Open and Public Meetings Act,</span></div>
+<div class="r i0" id="L1376"><span class="n">1376</span><span class="t">and Title 63G, Chapter 2, Government Records Access and Management Act, to the same</span></div>
+<div class="r i0" id="L1377"><span class="n">1377</span><span class="t">extent as the authority under Subsections 63H-1-202(7) and (8).</span></div>
+<div class="r i0" id="L1378"><span class="n">1378</span><span class="t">(6) (a) A project participant shall file with the authority a statement, signed by an</span></div>
+<div class="r i0" id="L1379"><span class="n">1379</span><span class="t">officer who certifies that the statement is true and complete, that identifies each</span></div>
+<div class="r i0" id="L1380"><span class="n">1380</span><span class="t">beneficial owner of the project participant:</span></div>
+<div class="r i2" id="L1381"><span class="n">1381</span><span class="t">(i) before the project participant receives public financing or signs an</span></div>
+<div class="r i2" id="L1382"><span class="n">1382</span><span class="t">agreement with the authority or a related entity;</span></div>
+<div class="r i2" id="L1383"><span class="n">1383</span><span class="t">(ii) before more than $5,000,000 of public financing is used for infrastructure</span></div>
+<div class="r i2" id="L1384"><span class="n">1384</span><span class="t">that primarily benefits land that the project participant owns or develops; and</span></div>
+<div class="r i2" id="L1385"><span class="n">1385</span><span class="t">(iii) within 30 days after any change that occurs before the later of the day on</span></div>
+<div class="r i2" id="L1386"><span class="n">1386</span><span class="t">which the project participant last receives public financing and the day on</span></div>
+<div class="r i2" id="L1387"><span class="n">1387</span><span class="t">which each commitment under Section 63H-1-905.2 has been met.</span></div>
+<div class="r i1" id="L1388"><span class="n">1388</span><span class="t">(b) The authority shall post the statement on the authority's website and on the</span></div>
+<div class="r i1" id="L1389"><span class="n">1389</span><span class="t">Utah Public Notice Website.</span></div>
+<div class="r i1" id="L1390"><span class="n">1390</span><span class="t">(c) A project participant that fails to file, or that files a statement that is</span></div>
+<div class="r i1" id="L1391"><span class="n">1391</span><span class="t">materially false, is ineligible for public financing and shall repay, with interest</span></div>
+<div class="r i1" id="L1392"><span class="n">1392</span><span class="t">at the rate described in Subsection 15-1-1(2), public financing received while the</span></div>
+<div class="r i1" id="L1393"><span class="n">1393</span><span class="t">statement was missing or false, unless the failure or falsity was inadvertent and</span></div>
+<div class="r i1" id="L1394"><span class="n">1394</span><span class="t">the project participant corrects it within 30 days after written notice from the</span></div>
+<div class="r i1" id="L1395"><span class="n">1395</span><span class="t">authority, the auditor described in Subsection 63H-1-907(1), or an affected taxing</span></div>
+<div class="r i1" id="L1396"><span class="n">1396</span><span class="t">entity.</span></div>
+<div class="r i1" id="L1397"><span class="n">1397</span><span class="t">(d) Except for an individual described in Subsection 63H-1-901(4)(f), this</span></div>
+<div class="r i1" id="L1398"><span class="n">1398</span><span class="t">Subsection (6) does not require a project participant to identify a holder of less</span></div>
+<div class="r i1" id="L1399"><span class="n">1399</span><span class="t">than 10% of a class of securities listed on a national securities exchange</span></div>
+<div class="r i1" id="L1400"><span class="n">1400</span><span class="t">registered with the United States Securities and Exchange Commission.</span></div>
+<div class="r i1" id="L1401"><span class="n">1401</span><span class="t">(e) A project participant shall give the auditor described in Subsection</span></div>
+<div class="r i1" id="L1402"><span class="n">1402</span><span class="t">63H-1-907(1), on request, the records needed to confirm a statement filed under</span></div>
+<div class="r i1" id="L1403"><span class="n">1403</span><span class="t">this Subsection (6).</span></div>
+<div class="r i1 sec" id="L1404" data-sec="63H-1-908"><span class="n">1404</span><span class="t"><b>Section 12.</b> Section 63H-1-908 is enacted to read:</span></div>
+<div class="r i1 catch" id="L1405"><span class="n">1405</span><span class="t"><b>63H-1-908. Application -- Obligations incurred on or after the cutoff date --</b></span></div>
+<div class="r i1 catch" id="L1406"><span class="n">1406</span><span class="t"><b>Existing obligations -- Refunding -- Evasion prohibited.</b></span></div>
+<div class="r i0" id="L1407"><span class="n">1407</span><span class="t">(1) Beginning on the effective date, and without regard to when a project area was</span></div>
+<div class="r i0" id="L1408"><span class="n">1408</span><span class="t">created or when the board or a related entity authorized an action:</span></div>
+<div class="r i1" id="L1409"><span class="n">1409</span><span class="t">(a) Sections 63H-1-902 through 63H-1-906 apply to:</span></div>
+<div class="r i2" id="L1410"><span class="n">1410</span><span class="t">(i) the creation or expansion of a project area;</span></div>
+<div class="r i2" id="L1411"><span class="n">1411</span><span class="t">(ii) the issuance of an obligation, which occurs when the obligation is</span></div>
+<div class="r i2" id="L1412"><span class="n">1412</span><span class="t">delivered to and paid for by the initial purchaser;</span></div>
+<div class="r i2" id="L1413"><span class="n">1413</span><span class="t">(iii) the execution of an agreement that provides or commits public financing;</span></div>
+<div class="r i2" id="L1414"><span class="n">1414</span><span class="t">(iv) an amendment, assignment, or extension of an obligation or agreement that</span></div>
+<div class="r i2" id="L1415"><span class="n">1415</span><span class="t">increases public financing, extends its term, or changes the purposes for which</span></div>
+<div class="r i2" id="L1416"><span class="n">1416</span><span class="t">public financing may be used;</span></div>
+<div class="r i2" id="L1417"><span class="n">1417</span><span class="t">(v) the use of public financing, other than a payment, deposit, transfer, or</span></div>
+<div class="r i2" id="L1418"><span class="n">1418</span><span class="t">application of money that the terms of a protected obligation require; and</span></div>
+<div class="r i2" id="L1419"><span class="n">1419</span><span class="t">(vi) the receipt of public financing, other than revenue that the terms of a</span></div>
+<div class="r i2" id="L1420"><span class="n">1420</span><span class="t">protected obligation require to be paid, deposited, or held for the protected</span></div>
+<div class="r i2" id="L1421"><span class="n">1421</span><span class="t">obligation;</span></div>
+<div class="r i1" id="L1422"><span class="n">1422</span><span class="t">(b) Sections 63H-1-905.5, 63H-1-907, 63H-1-907.5, and 63H-1-909, and Subsections</span></div>
+<div class="r i1" id="L1423"><span class="n">1423</span><span class="t">(4) through (9), apply to the authority and each related entity in every project</span></div>
+<div class="r i1" id="L1424"><span class="n">1424</span><span class="t">area; and</span></div>
+<div class="r i1" id="L1425"><span class="n">1425</span><span class="t">(c) Sections 63H-1-903 and 63H-1-904 do not reduce property tax allocation,</span></div>
+<div class="r i1" id="L1426"><span class="n">1426</span><span class="t">dedicated tax collections, or a payment under Subsection 63H-1-501(4) to the extent</span></div>
+<div class="r i1" id="L1427"><span class="n">1427</span><span class="t">that the terms of a protected obligation, including a covenant that secures the</span></div>
+<div class="r i1" id="L1428"><span class="n">1428</span><span class="t">protected obligation, require the revenue to be paid, deposited, held, or</span></div>
+<div class="r i1" id="L1429"><span class="n">1429</span><span class="t">maintained for the protected obligation while the protected obligation is</span></div>
+<div class="r i1" id="L1430"><span class="n">1430</span><span class="t">outstanding.</span></div>
+<div class="r i0" id="L1431"><span class="n">1431</span><span class="t">(2) The application of this part under Subsection (1) to a project area created before</span></div>
+<div class="r i0" id="L1432"><span class="n">1432</span><span class="t">the effective date, including a nonmilitary project area in which obligations are</span></div>
+<div class="r i0" id="L1433"><span class="n">1433</span><span class="t">outstanding, is prospective.</span></div>
+<div class="r i0" id="L1434"><span class="n">1434</span><span class="t">(3) (a) The Legislature finds that:</span></div>
+<div class="r i2" id="L1435"><span class="n">1435</span><span class="t">(i) on or before the cutoff date, members of the leadership of the House of</span></div>
+<div class="r i2" id="L1436"><span class="n">1436</span><span class="t">Representatives publicly asked the authority to defer action on a proposed bond</span></div>
+<div class="r i2" id="L1437"><span class="n">1437</span><span class="t">issue until the Legislature could act in the 2027 General Session;</span></div>
+<div class="r i2" id="L1438"><span class="n">1438</span><span class="t">(ii) since the cutoff date, the authority, each related entity, and prospective</span></div>
+<div class="r i2" id="L1439"><span class="n">1439</span><span class="t">purchasers of obligations have had public notice that legislation addressing the</span></div>
+<div class="r i2" id="L1440"><span class="n">1440</span><span class="t">authority's use of public financing was under consideration for the 2027 General</span></div>
+<div class="r i2" id="L1441"><span class="n">1441</span><span class="t">Session;</span></div>
+<div class="r i2" id="L1442"><span class="n">1442</span><span class="t">(iii) applying this part from the cutoff date is necessary to give effect to</span></div>
+<div class="r i2" id="L1443"><span class="n">1443</span><span class="t">this part, and a later date would not do so;</span></div>
+<div class="r i2" id="L1444"><span class="n">1444</span><span class="t">(iv) the Legislature has considered the reliance interests of bondholders and</span></div>
+<div class="r i2" id="L1445"><span class="n">1445</span><span class="t">contracting parties and has preserved each protected obligation; and</span></div>
+<div class="r i2" id="L1446"><span class="n">1446</span><span class="t">(v) this part limits the purposes for which public revenue may be committed and</span></div>
+<div class="r i2" id="L1447"><span class="n">1447</span><span class="t">is not intended to penalize any person.</span></div>
+<div class="r i1" id="L1448"><span class="n">1448</span><span class="t">(b) Notwithstanding Subsection 63H-1-901(23)(a), the following are a protected</span></div>
+<div class="r i1" id="L1449"><span class="n">1449</span><span class="t">obligation only to the extent provided in this Subsection (3):</span></div>
+<div class="r i2" id="L1450"><span class="n">1450</span><span class="t">(i) a bond or agreement that was fully executed on or after the cutoff date and</span></div>
+<div class="r i2" id="L1451"><span class="n">1451</span><span class="t">before the effective date; and</span></div>
+<div class="r i2" id="L1452"><span class="n">1452</span><span class="t">(ii) a right under an agreement of a person that first became a party to the</span></div>
+<div class="r i2" id="L1453"><span class="n">1453</span><span class="t">agreement, or was first named in the agreement as a person entitled to enforce</span></div>
+<div class="r i2" id="L1454"><span class="n">1454</span><span class="t">it, on or after the cutoff date and before the effective date.</span></div>
+<div class="r i1" id="L1455"><span class="n">1455</span><span class="t">(c) Sections 63H-1-903 through 63H-1-906 apply to a bond, agreement, or right</span></div>
+<div class="r i1" id="L1456"><span class="n">1456</span><span class="t">described in Subsection (3)(b) that pledges, provides, or commits public financing</span></div>
+<div class="r i1" id="L1457"><span class="n">1457</span><span class="t">that is derived from, or is for use on or for the benefit of, land that is not</span></div>
+<div class="r i1" id="L1458"><span class="n">1458</span><span class="t">federal military land, and an obligation that those sections would prohibit is</span></div>
+<div class="r i1" id="L1459"><span class="n">1459</span><span class="t">unenforceable to the extent of public financing that has not been paid or disbursed</span></div>
+<div class="r i1" id="L1460"><span class="n">1460</span><span class="t">before the effective date.</span></div>
+<div class="r i1" id="L1461"><span class="n">1461</span><span class="t">(d) Subsection (3)(c) does not reduce the revenue pledged to the payment of a bond</span></div>
+<div class="r i1" id="L1462"><span class="n">1462</span><span class="t">to the extent that, before the effective date, the bond was fully executed and, on</span></div>
+<div class="r i1" id="L1463"><span class="n">1463</span><span class="t">the effective date, the bond is owned, directly or indirectly, by a person that:</span></div>
+<div class="r i2" id="L1464"><span class="n">1464</span><span class="t">(i) purchased the bond for value;</span></div>
+<div class="r i2" id="L1465"><span class="n">1465</span><span class="t">(ii) is not the authority, a related entity, or a project participant; and</span></div>
+<div class="r i2" id="L1466"><span class="n">1466</span><span class="t">(iii) does not have the benefit of a guaranty, repurchase or put agreement,</span></div>
+<div class="r i2" id="L1467"><span class="n">1467</span><span class="t">letter of credit, derivative, or other arrangement under which the authority, a</span></div>
+<div class="r i2" id="L1468"><span class="n">1468</span><span class="t">related entity, or a project participant bears the risk that the bond will not</span></div>
+<div class="r i2" id="L1469"><span class="n">1469</span><span class="t">be paid.</span></div>
+<div class="r i1" id="L1470"><span class="n">1470</span><span class="t">(e) Subsection (3)(d) does not apply to a bond during any period in which the bond</span></div>
+<div class="r i1" id="L1471"><span class="n">1471</span><span class="t">is owned by, or held for the account of, the authority, a related entity, or a</span></div>
+<div class="r i1" id="L1472"><span class="n">1472</span><span class="t">project participant.</span></div>
+<div class="r i1" id="L1473"><span class="n">1473</span><span class="t">(f) If a bond described in Subsection (3)(d) refunds, refinances, or replaces</span></div>
+<div class="r i1" id="L1474"><span class="n">1474</span><span class="t">another obligation, Subsection (3)(d) applies only to the extent the bond meets the</span></div>
+<div class="r i1" id="L1475"><span class="n">1475</span><span class="t">requirements of Subsections (6)(a)(ii) and (iii).</span></div>
+<div class="r i1" id="L1476"><span class="n">1476</span><span class="t">(g) (i) Proceeds of a bond described in Subsection (3)(d) that were not paid out</span></div>
+<div class="r i1" id="L1477"><span class="n">1477</span><span class="t">before the effective date may be used only:</span></div>
+<div class="r i3" id="L1478"><span class="n">1478</span><span class="t">(A) for a purpose described in Subsection 63H-1-905(1);</span></div>
+<div class="r i3" id="L1479"><span class="n">1479</span><span class="t">(B) to pay principal of or interest on the bond, or to fund or maintain a</span></div>
+<div class="r i3" id="L1480"><span class="n">1480</span><span class="t">reserve that the terms of the bond require; or</span></div>
+<div class="r i3" id="L1481"><span class="n">1481</span><span class="t">(C) to redeem or defease the bond.</span></div>
+<div class="r i2" id="L1482"><span class="n">1482</span><span class="t">(ii) For purposes of Subsection (3)(g)(i), proceeds were paid out only if the</span></div>
+<div class="r i2" id="L1483"><span class="n">1483</span><span class="t">proceeds were paid to a person that is not the authority or a related entity in</span></div>
+<div class="r i2" id="L1484"><span class="n">1484</span><span class="t">exchange for work performed, materials delivered, or property conveyed before</span></div>
+<div class="r i2" id="L1485"><span class="n">1485</span><span class="t">the day of payment, and an amount held in escrow, on deposit, or as a prepayment</span></div>
+<div class="r i2" id="L1486"><span class="n">1486</span><span class="t">has not been paid out.</span></div>
+<div class="r i1" id="L1487"><span class="n">1487</span><span class="t">(h) For purposes of Subsection (5), whether the authority or a related entity has</span></div>
+<div class="r i1" id="L1488"><span class="n">1488</span><span class="t">discretion is determined under the terms of the protected obligation, and the</span></div>
+<div class="r i1" id="L1489"><span class="n">1489</span><span class="t">facts, as they existed on the cutoff date, and an approval, certification,</span></div>
+<div class="r i1" id="L1490"><span class="n">1490</span><span class="t">acceptance, election, consent, waiver, or other exercise of that discretion on or</span></div>
+<div class="r i1" id="L1491"><span class="n">1491</span><span class="t">after the cutoff date and before the effective date does not make public financing</span></div>
+<div class="r i1" id="L1492"><span class="n">1492</span><span class="t">a payment that the terms of a protected obligation require.</span></div>
+<div class="r i1" id="L1493"><span class="n">1493</span><span class="t">(i) This Subsection (3) is expressly declared to be retroactive to the cutoff date.</span></div>
+<div class="r i1" id="L1494"><span class="n">1494</span><span class="t">(j) If this Subsection (3), or the application of this Subsection (3) to any person</span></div>
+<div class="r i1" id="L1495"><span class="n">1495</span><span class="t">or circumstance, is held invalid, the remainder of this part shall be given effect</span></div>
+<div class="r i1" id="L1496"><span class="n">1496</span><span class="t">without this Subsection (3) or the invalid application.</span></div>
+<div class="r i0" id="L1497"><span class="n">1497</span><span class="t">(4) (a) This part does not impair an obligation, under a protected obligation, to pay</span></div>
+<div class="r i0" id="L1498"><span class="n">1498</span><span class="t">money or to provide public financing, or a pledge, lien, or covenant that secures that</span></div>
+<div class="r i0" id="L1499"><span class="n">1499</span><span class="t">obligation.</span></div>
+<div class="r i1" id="L1500"><span class="n">1500</span><span class="t">(b) The following are not a protected obligation, and an obligation issued or an</span></div>
+<div class="r i1" id="L1501"><span class="n">1501</span><span class="t">agreement executed under one of them is a protected obligation only if the</span></div>
+<div class="r i1" id="L1502"><span class="n">1502</span><span class="t">obligation or agreement itself was fully executed before the effective date:</span></div>
+<div class="r i2" id="L1503"><span class="n">1503</span><span class="t">(i) a resolution, authorization, memorandum of understanding, term sheet, or</span></div>
+<div class="r i2" id="L1504"><span class="n">1504</span><span class="t">form of agreement that has been approved but not signed and delivered by every</span></div>
+<div class="r i2" id="L1505"><span class="n">1505</span><span class="t">party;</span></div>
+<div class="r i2" id="L1506"><span class="n">1506</span><span class="t">(ii) a project area plan or a project area budget; and</span></div>
+<div class="r i2" id="L1507"><span class="n">1507</span><span class="t">(iii) a resolution that authorizes or sets parameters for an obligation.</span></div>
+<div class="r i1" id="L1508"><span class="n">1508</span><span class="t">(c) (i) An agreement between the authority and a related entity, or between related</span></div>
+<div class="r i1" id="L1509"><span class="n">1509</span><span class="t">entities, including an interlocal agreement under Title 11, Chapter 13, Interlocal</span></div>
+<div class="r i1" id="L1510"><span class="n">1510</span><span class="t">Cooperation Act, is a protected obligation only to the extent that:</span></div>
+<div class="r i3" id="L1511"><span class="n">1511</span><span class="t">(A) the terms of a bond that is a protected obligation require revenue</span></div>
+<div class="r i3" id="L1512"><span class="n">1512</span><span class="t">pledged under the agreement to be paid, deposited, or held for debt service</span></div>
+<div class="r i3" id="L1513"><span class="n">1513</span><span class="t">on, a reserve for, or the redemption of the bond; or</span></div>
+<div class="r i3" id="L1514"><span class="n">1514</span><span class="t">(B) a covenant in the agreement is made for the security of a bond that is a</span></div>
+<div class="r i3" id="L1515"><span class="n">1515</span><span class="t">protected obligation.</span></div>
+<div class="r i2" id="L1516"><span class="n">1516</span><span class="t">(ii) Naming a trustee or another person as a party to or a beneficiary of an</span></div>
+<div class="r i2" id="L1517"><span class="n">1517</span><span class="t">agreement described in Subsection (4)(c)(i) does not enlarge the protection</span></div>
+<div class="r i2" id="L1518"><span class="n">1518</span><span class="t">described in Subsection (4)(c)(i), except for a right that the person may</span></div>
+<div class="r i2" id="L1519"><span class="n">1519</span><span class="t">enforce in the person's own name under an agreement that was fully executed</span></div>
+<div class="r i2" id="L1520"><span class="n">1520</span><span class="t">before the effective date.</span></div>
+<div class="r i2" id="L1521"><span class="n">1521</span><span class="t">(iii) Revenue that is released to the authority or a related entity after the</span></div>
+<div class="r i2" id="L1522"><span class="n">1522</span><span class="t">requirements described in Subsection (4)(c)(i) are met is public financing that</span></div>
+<div class="r i2" id="L1523"><span class="n">1523</span><span class="t">is subject to this part.</span></div>
+<div class="r i1" id="L1524"><span class="n">1524</span><span class="t">(d) An agreement between the authority or a related entity and another public</span></div>
+<div class="r i1" id="L1525"><span class="n">1525</span><span class="t">entity is a protected obligation only to the extent described in Subsection (4)(c).</span></div>
+<div class="r i1" id="L1526"><span class="n">1526</span><span class="t">(e) An assignment of a right under a protected obligation does not enlarge the</span></div>
+<div class="r i1" id="L1527"><span class="n">1527</span><span class="t">amount or the purposes that are protected.</span></div>
+<div class="r i1" id="L1528"><span class="n">1528</span><span class="t">(f) A bond is a protected obligation only to the extent described in Subsection</span></div>
+<div class="r i1" id="L1529"><span class="n">1529</span><span class="t">63H-1-901(13), notwithstanding an agreement to purchase, fund, or accept an advance</span></div>
+<div class="r i1" id="L1530"><span class="n">1530</span><span class="t">on the bond.</span></div>
+<div class="r i1" id="L1531"><span class="n">1531</span><span class="t">(g) A term of an agreement that governs the membership of a deciding body, the</span></div>
+<div class="r i1" id="L1532"><span class="n">1532</span><span class="t">selection or retention of a covered official, or the confidentiality of information</span></div>
+<div class="r i1" id="L1533"><span class="n">1533</span><span class="t">described in Subsection 63H-1-907.5(3)(a) is not protected under this Subsection</span></div>
+<div class="r i1" id="L1534"><span class="n">1534</span><span class="t">(4).</span></div>
+<div class="r i0" id="L1535"><span class="n">1535</span><span class="t">(5) (a) This part applies to public financing that, under the terms of a protected</span></div>
+<div class="r i0" id="L1536"><span class="n">1536</span><span class="t">obligation, the authority or a related entity has discretion to withhold, reduce, or</span></div>
+<div class="r i0" id="L1537"><span class="n">1537</span><span class="t">decline to provide, including by declining to issue a bond or to approve a cost, to</span></div>
+<div class="r i0" id="L1538"><span class="n">1538</span><span class="t">the extent that the authority or related entity may do so without breaching the</span></div>
+<div class="r i0" id="L1539"><span class="n">1539</span><span class="t">protected obligation.</span></div>
+<div class="r i1" id="L1540"><span class="n">1540</span><span class="t">(b) The authority and each related entity shall exercise the discretion described</span></div>
+<div class="r i1" id="L1541"><span class="n">1541</span><span class="t">in Subsection (5)(a) in compliance with this part.</span></div>
+<div class="r i0" id="L1542"><span class="n">1542</span><span class="t">(6) (a) The authority, a related entity, or another public entity may not refund,</span></div>
+<div class="r i0" id="L1543"><span class="n">1543</span><span class="t">refinance, exchange, remarket, or modify a protected obligation unless:</span></div>
+<div class="r i2" id="L1544"><span class="n">1544</span><span class="t">(i) the proceeds, including any premium, are used only to retire the refunded</span></div>
+<div class="r i2" id="L1545"><span class="n">1545</span><span class="t">obligation and to pay costs of issuance that do not exceed 2% of the refunded</span></div>
+<div class="r i2" id="L1546"><span class="n">1546</span><span class="t">principal;</span></div>
+<div class="r i2" id="L1547"><span class="n">1547</span><span class="t">(ii) the total debt service on the refunding obligation, computed for a variable</span></div>
+<div class="r i2" id="L1548"><span class="n">1548</span><span class="t">rate obligation at the maximum rate the obligation permits, does not exceed the</span></div>
+<div class="r i2" id="L1549"><span class="n">1549</span><span class="t">total remaining scheduled debt service on the refunded obligation, and at the</span></div>
+<div class="r i2" id="L1550"><span class="n">1550</span><span class="t">end of each fiscal year the unpaid principal of the refunding obligation does</span></div>
+<div class="r i2" id="L1551"><span class="n">1551</span><span class="t">not exceed the principal of the refunded obligation that would have remained</span></div>
+<div class="r i2" id="L1552"><span class="n">1552</span><span class="t">unpaid on that day under the refunded obligation's scheduled maturities and</span></div>
+<div class="r i2" id="L1553"><span class="n">1553</span><span class="t">sinking fund payments;</span></div>
+<div class="r i2" id="L1554"><span class="n">1554</span><span class="t">(iii) the final maturity of the refunding obligation is not later than the final</span></div>
+<div class="r i2" id="L1555"><span class="n">1555</span><span class="t">maturity of the refunded obligation;</span></div>
+<div class="r i2" id="L1556"><span class="n">1556</span><span class="t">(iv) the refunding obligation does not accrete or defer interest;</span></div>
+<div class="r i2" id="L1557"><span class="n">1557</span><span class="t">(v) the refunding obligation is payable only from the revenue pledged to the</span></div>
+<div class="r i2" id="L1558"><span class="n">1558</span><span class="t">refunded obligation; and</span></div>
+<div class="r i2" id="L1559"><span class="n">1559</span><span class="t">(vi) the refunding obligation does not remove or relax a term of the refunded</span></div>
+<div class="r i2" id="L1560"><span class="n">1560</span><span class="t">obligation that requires pledged revenue to be applied to early redemption.</span></div>
+<div class="r i1" id="L1561"><span class="n">1561</span><span class="t">(b) A refunding obligation may depart from Subsection (6)(a)(ii) or (iv) only to</span></div>
+<div class="r i1" id="L1562"><span class="n">1562</span><span class="t">the extent necessary to avoid a payment default, and only if:</span></div>
+<div class="r i2" id="L1563"><span class="n">1563</span><span class="t">(i) an independent financial advisor that meets the requirements of Subsection</span></div>
+<div class="r i2" id="L1564"><span class="n">1564</span><span class="t">63H-1-904(6), as if the advisor were an analyst, certifies, in a report posted</span></div>
+<div class="r i2" id="L1565"><span class="n">1565</span><span class="t">on the Utah Public Notice Website, created in Section 63A-16-601, for at least</span></div>
+<div class="r i2" id="L1566"><span class="n">1566</span><span class="t">30 days, that pledged revenue will be insufficient to pay scheduled debt service</span></div>
+<div class="r i2" id="L1567"><span class="n">1567</span><span class="t">within 24 months and that the insufficiency does not result from an act or</span></div>
+<div class="r i2" id="L1568"><span class="n">1568</span><span class="t">omission of the authority, a related entity, or a project participant;</span></div>
+<div class="r i2" id="L1569"><span class="n">1569</span><span class="t">(ii) no refunded or refunding obligation is owned by the authority, a related</span></div>
+<div class="r i2" id="L1570"><span class="n">1570</span><span class="t">entity, or a project participant; and</span></div>
+<div class="r i2" id="L1571"><span class="n">1571</span><span class="t">(iii) the governor approves the refunding in writing and states the reasons.</span></div>
+<div class="r i1" id="L1572"><span class="n">1572</span><span class="t">(c) Subsections 63H-1-906(2) and (3) do not apply to an approval under Subsection</span></div>
+<div class="r i1" id="L1573"><span class="n">1573</span><span class="t">(6)(b)(iii).</span></div>
+<div class="r i1" id="L1574"><span class="n">1574</span><span class="t">(d) Subsections (6)(a)(ii) and (iii) apply separately to each series and maturity</span></div>
+<div class="r i1" id="L1575"><span class="n">1575</span><span class="t">that is refunded.</span></div>
+<div class="r i1" id="L1576"><span class="n">1576</span><span class="t">(e) Subsection (6)(a) does not apply to a conversion, tender, remarketing,</span></div>
+<div class="r i1" id="L1577"><span class="n">1577</span><span class="t">interest-rate reset, or redemption that the terms of a protected obligation, as</span></div>
+<div class="r i1" id="L1578"><span class="n">1578</span><span class="t">those terms existed when the obligation became a protected obligation, require</span></div>
+<div class="r i1" id="L1579"><span class="n">1579</span><span class="t">without further approval by the issuer, and does not limit a remedy that those</span></div>
+<div class="r i1" id="L1580"><span class="n">1580</span><span class="t">terms or Section 63H-1-605 give a holder or trustee.</span></div>
+<div class="r i0" id="L1581"><span class="n">1581</span><span class="t">(7) (a) When a protected obligation is retired, the authority and a related entity may</span></div>
+<div class="r i0" id="L1582"><span class="n">1582</span><span class="t">receive property tax allocation, dedicated tax collections, or a payment under</span></div>
+<div class="r i0" id="L1583"><span class="n">1583</span><span class="t">Subsection 63H-1-501(4) that was pledged to the protected obligation only to the</span></div>
+<div class="r i0" id="L1584"><span class="n">1584</span><span class="t">extent Sections 63H-1-903 and 63H-1-904 permit.</span></div>
+<div class="r i1" id="L1585"><span class="n">1585</span><span class="t">(b) For purposes of this Subsection (7), an agreement described in Subsection</span></div>
+<div class="r i1" id="L1586"><span class="n">1586</span><span class="t">(4)(c) or (d) is retired when each bond to which the agreement pledges revenue is</span></div>
+<div class="r i1" id="L1587"><span class="n">1587</span><span class="t">retired.</span></div>
+<div class="r i1" id="L1588"><span class="n">1588</span><span class="t">(c) A protected obligation that is owned by the authority, a related entity, or a</span></div>
+<div class="r i1" id="L1589"><span class="n">1589</span><span class="t">project participant is retired, for purposes of this Subsection (7), no later than</span></div>
+<div class="r i1" id="L1590"><span class="n">1590</span><span class="t">the final maturity stated in the obligation on the day on which the obligation</span></div>
+<div class="r i1" id="L1591"><span class="n">1591</span><span class="t">became a protected obligation, whether or not the obligation has been paid.</span></div>
+<div class="r i0" id="L1592"><span class="n">1592</span><span class="t">(8) (a) The authority, a related entity, or a project participant may not take an</span></div>
+<div class="r i0" id="L1593"><span class="n">1593</span><span class="t">action that has the effect of avoiding a requirement of this part, including by:</span></div>
+<div class="r i2" id="L1594"><span class="n">1594</span><span class="t">(i) dividing an obligation or an agreement into smaller parts or among</span></div>
+<div class="r i2" id="L1595"><span class="n">1595</span><span class="t">affiliates;</span></div>
+<div class="r i2" id="L1596"><span class="n">1596</span><span class="t">(ii) using a related entity, another public entity, or a different type of</span></div>
+<div class="r i2" id="L1597"><span class="n">1597</span><span class="t">obligation; or</span></div>
+<div class="r i2" id="L1598"><span class="n">1598</span><span class="t">(iii) transferring a project area, or responsibility for public financing in a</span></div>
+<div class="r i2" id="L1599"><span class="n">1599</span><span class="t">project area, to another public entity.</span></div>
+<div class="r i1" id="L1600"><span class="n">1600</span><span class="t">(b) This Subsection (8) and Subsection (9) do not apply to a public entity that is</span></div>
+<div class="r i1" id="L1601"><span class="n">1601</span><span class="t">not a related entity, to the extent the public entity spends only revenue that the</span></div>
+<div class="r i1" id="L1602"><span class="n">1602</span><span class="t">public entity levies, imposes, or receives under law other than this chapter and</span></div>
+<div class="r i1" id="L1603"><span class="n">1603</span><span class="t">does not receive from, or under an agreement with, the authority or a related</span></div>
+<div class="r i1" id="L1604"><span class="n">1604</span><span class="t">entity.</span></div>
+<div class="r i0" id="L1605"><span class="n">1605</span><span class="t">(9) A public entity that succeeds to or assumes the authority's role in a nonmilitary</span></div>
+<div class="r i0" id="L1606"><span class="n">1606</span><span class="t">project area is subject to this part.</span></div>
+<div class="r i1 sec" id="L1607" data-sec="63H-1-909"><span class="n">1607</span><span class="t"><b>Section 13.</b> Section 63H-1-909 is enacted to read:</span></div>
+<div class="r i1 catch" id="L1608"><span class="n">1608</span><span class="t"><b>63H-1-909. Enforcement -- Remedies -- Severability.</b></span></div>
+<div class="r i0" id="L1609"><span class="n">1609</span><span class="t">(1) The following may bring an action in district court to enforce this part against</span></div>
+<div class="r i0" id="L1610"><span class="n">1610</span><span class="t">the authority, a related entity, a covered official, or a person that received public</span></div>
+<div class="r i0" id="L1611"><span class="n">1611</span><span class="t">financing in violation of this part:</span></div>
+<div class="r i1" id="L1612"><span class="n">1612</span><span class="t">(a) an affected taxing entity;</span></div>
+<div class="r i1" id="L1613"><span class="n">1613</span><span class="t">(b) a taxing entity that levies a property tax on property within a project area or</span></div>
+<div class="r i1" id="L1614"><span class="n">1614</span><span class="t">on land for the benefit of which public financing is used; and</span></div>
+<div class="r i1" id="L1615"><span class="n">1615</span><span class="t">(c) the county attorney or district attorney of a county in which the project area</span></div>
+<div class="r i1" id="L1616"><span class="n">1616</span><span class="t">or the land is located.</span></div>
+<div class="r i0" id="L1617"><span class="n">1617</span><span class="t">(2) In an action under this section, the court may:</span></div>
+<div class="r i1" id="L1618"><span class="n">1618</span><span class="t">(a) declare an obligation or action void or voidable as provided in Subsection (5);</span></div>
+<div class="r i1" id="L1619"><span class="n">1619</span><span class="t">(b) enjoin a violation of this part;</span></div>
+<div class="r i1" id="L1620"><span class="n">1620</span><span class="t">(c) order property tax revenue that was received in violation of Section 63H-1-903</span></div>
+<div class="r i1" id="L1621"><span class="n">1621</span><span class="t">or 63H-1-904 to be paid to the taxing entities that would otherwise have received</span></div>
+<div class="r i1" id="L1622"><span class="n">1622</span><span class="t">the revenue;</span></div>
+<div class="r i1" id="L1623"><span class="n">1623</span><span class="t">(d) order a project participant to repay, with interest at the rate described in</span></div>
+<div class="r i1" id="L1624"><span class="n">1624</span><span class="t">Subsection 15-1-1(2), public financing that was used in violation of Sections</span></div>
+<div class="r i1" id="L1625"><span class="n">1625</span><span class="t">63H-1-905 through 63H-1-905.2 and that was paid to the project participant, or was</span></div>
+<div class="r i1" id="L1626"><span class="n">1626</span><span class="t">used to acquire, construct, or operate a facility that the project participant owns</span></div>
+<div class="r i1" id="L1627"><span class="n">1627</span><span class="t">or operates or in which the project participant holds a participant right; and</span></div>
+<div class="r i1" id="L1628"><span class="n">1628</span><span class="t">(e) order a person that is not a project participant to repay public financing that</span></div>
+<div class="r i1" id="L1629"><span class="n">1629</span><span class="t">the person received in violation of Sections 63H-1-905 through 63H-1-905.2, but</span></div>
+<div class="r i1" id="L1630"><span class="n">1630</span><span class="t">only if the person knew of the violation or did not give value.</span></div>
+<div class="r i0" id="L1631"><span class="n">1631</span><span class="t">(3) An amount recovered under Subsection (2)(d) or (e) shall be paid to the fund or</span></div>
+<div class="r i0" id="L1632"><span class="n">1632</span><span class="t">trustee from which the public financing was paid or, if each obligation that funded</span></div>
+<div class="r i0" id="L1633"><span class="n">1633</span><span class="t">the payment has been retired, distributed to the affected taxing entities in</span></div>
+<div class="r i0" id="L1634"><span class="n">1634</span><span class="t">proportion to the revenue each has forgone.</span></div>
+<div class="r i0" id="L1635"><span class="n">1635</span><span class="t">(4) An action for an order described in Subsection (2)(d) or (e) shall be filed within</span></div>
+<div class="r i0" id="L1636"><span class="n">1636</span><span class="t">four years after the day on which the public financing is paid.</span></div>
+<div class="r i0" id="L1637"><span class="n">1637</span><span class="t">(5) (a) An obligation incurred on or after the effective date in violation of this</span></div>
+<div class="r i0" id="L1638"><span class="n">1638</span><span class="t">part is void and unenforceable to the extent of the violation.</span></div>
+<div class="r i1" id="L1639"><span class="n">1639</span><span class="t">(b) An action of a deciding body is not void solely because of a violation of</span></div>
+<div class="r i1" id="L1640"><span class="n">1640</span><span class="t">Section 63H-1-907 or Subsection 63H-1-907.5(3), but is voidable in an action filed</span></div>
+<div class="r i1" id="L1641"><span class="n">1641</span><span class="t">within 90 days after the day on which the action is taken.</span></div>
+<div class="r i1" id="L1642"><span class="n">1642</span><span class="t">(c) Subsection 17D-4-301(12), Section 17D-4-305, and Section 63H-1-601 do not bar</span></div>
+<div class="r i1" id="L1643"><span class="n">1643</span><span class="t">an action under this section to invalidate an obligation, if the action is filed</span></div>
+<div class="r i1" id="L1644"><span class="n">1644</span><span class="t">within 30 days after the day on which the issuer posts on the Utah Public Notice</span></div>
+<div class="r i1" id="L1645"><span class="n">1645</span><span class="t">Website, created in Section 63A-16-601, a notice that states the amount, security,</span></div>
+<div class="r i1" id="L1646"><span class="n">1646</span><span class="t">and purposes of the obligation, and the issuer may post the notice before the</span></div>
+<div class="r i1" id="L1647"><span class="n">1647</span><span class="t">obligation is incurred.</span></div>
+<div class="r i1" id="L1648"><span class="n">1648</span><span class="t">(d) An obligation that is delivered for value, after the period described in</span></div>
+<div class="r i1" id="L1649"><span class="n">1649</span><span class="t">Subsection (5)(c), to a person that is not the authority, a related entity, or a</span></div>
+<div class="r i1" id="L1650"><span class="n">1650</span><span class="t">project participant is not void because public financing is later used in violation</span></div>
+<div class="r i1" id="L1651"><span class="n">1651</span><span class="t">of this part.</span></div>
+<div class="r i1" id="L1652"><span class="n">1652</span><span class="t">(e) Subsection (5)(c) applies only to an action to invalidate an obligation.</span></div>
+<div class="r i0" id="L1653"><span class="n">1653</span><span class="t">(6) A person that is not a project participant and that in good faith provided labor,</span></div>
+<div class="r i0" id="L1654"><span class="n">1654</span><span class="t">materials, or services under an obligation that Subsection (5)(a) makes unenforceable</span></div>
+<div class="r i0" id="L1655"><span class="n">1655</span><span class="t">may recover the reasonable value of what the person provided from a project</span></div>
+<div class="r i0" id="L1656"><span class="n">1656</span><span class="t">participant that owns, operates, or is primarily benefited by the facility for which</span></div>
+<div class="r i0" id="L1657"><span class="n">1657</span><span class="t">the labor, materials, or services were provided.</span></div>
+<div class="r i0" id="L1658"><span class="n">1658</span><span class="t">(7) An action under this section may not reduce the revenue pledged to a protected</span></div>
+<div class="r i0" id="L1659"><span class="n">1659</span><span class="t">obligation.</span></div>
+<div class="r i0" id="L1660"><span class="n">1660</span><span class="t">(8) Title 63G, Chapter 7, Governmental Immunity Act of Utah, does not bar an action</span></div>
+<div class="r i0" id="L1661"><span class="n">1661</span><span class="t">under this section.</span></div>
+<div class="r i0" id="L1662"><span class="n">1662</span><span class="t">(9) If any provision of this part, or the application of any provision of this part to</span></div>
+<div class="r i0" id="L1663"><span class="n">1663</span><span class="t">any person or circumstance, is held invalid, the remainder of this part shall be given</span></div>
+<div class="r i0" id="L1664"><span class="n">1664</span><span class="t">effect without the invalid provision or application.</span></div>
+<div class="r i1 sec" id="L1665"><span class="n">1665</span><span class="t"><b>Section 14.</b> Effective date.</span></div>
+<div class="r i0" id="L1666"><span class="n">1666</span><span class="t">This bill takes effect:</span></div>
+<div class="r i0" id="L1667"><span class="n">1667</span><span class="t">(1) except as provided in Subsection (2), May 5, 2027; or</span></div>
+<div class="r i0" id="L1668"><span class="n">1668</span><span class="t">(2) if approved by two-thirds of all members elected to each house:</span></div>
+<div class="r i1" id="L1669"><span class="n">1669</span><span class="t">(a) upon approval by the governor;</span></div>
+<div class="r i1" id="L1670"><span class="n">1670</span><span class="t">(b) without the governor's signature, the day following the constitutional time</span></div>
+<div class="r i1" id="L1671"><span class="n">1671</span><span class="t">limit of Utah Constitution, Article VII, Section 8; or</span></div>
+<div class="r i1" id="L1672"><span class="n">1672</span><span class="t">(c) in the case of a veto, the date of veto override.</span></div>
+<div class="r i1 sec" id="L1673"><span class="n">1673</span><span class="t"><b>Section 15.</b> Retrospective operation.</span></div>
+<div class="r i0" id="L1674"><span class="n">1674</span><span class="t">Subsection 63H-1-908(3), enacted by this bill, has retrospective operation to the</span></div>
+<div class="r i0" id="L1675"><span class="n">1675</span><span class="t">cutoff date, as defined in Section 63H-1-901.</span></div>
 </div>
 
 *Drafted by David G. Byrd, a Utah resident, in his personal capacity. Free for any legislator or member of the public to use, copy, or adapt without attribution.*

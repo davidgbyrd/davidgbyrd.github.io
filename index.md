@@ -11,7 +11,7 @@ description: Draft Utah legislation by David G. Byrd, a private citizen, each bi
 <p class="section-label" id="bills">Bills · 2027 General Session</p>
 
 <div class="card">
-  <div class="meta"><span class="pill session">2027 General Session</span><span class="pill status">Seeking sponsor</span><span>v2.0 · Dec 12, 2026</span></div>
+  <div class="meta"><span class="pill session">2027 General Session</span><span class="pill status">Seeking sponsor</span><span>v2.1 · Dec 12, 2026</span></div>
   <h2><a href="bills/mida-accountability-amendments/">MIDA Accountability Amendments</a></h2>
   <p class="summary">Stops the Military Installation Development Authority from using Utahns' property taxes to pay for private, off-base projects like ski lifts and luxury hotels.</p>
   <ul>

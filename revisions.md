@@ -9,6 +9,14 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 ## December 12, 2026
 
+### MIDA Accountability Amendments: version 2.1
+
+**What was revised.** The rule for a facility that serves both a military installation and other land. The exception for a small off-base share is narrower (under 10% and under $1,000,000), the share is measured by both capacity and actual use, it is measured again every five years and before any expansion, and the exception no longer applies to money raised from an off-base project area.
+
+**Why.** A percentage alone says nothing about dollars, and a share measured once can grow later. The exception is meant only for truly incidental use.
+
+[Full change log](/bills/mida-accountability-amendments/CHANGELOG.html)
+
 ### MIDA Accountability Amendments: version 2.0
 
 **What was revised.** The bill was redrafted from start to finish. It grew from ten sections to thirteen.

@@ -8,6 +8,20 @@ title: Change log — MIDA Accountability Amendments
 
 This page records each version of the bill, what changed, and why.
 
+## v2.1 — December 12, 2026
+
+One subsection changed: the rule for a facility that serves both a military installation and other land (Subsection 63H-1-905(7)(f)).
+
+**What changed**
+
+- **The small-share exception is smaller.** Version 2.0 left a shared facility outside the limits when less than 20% of its use was off-base. Now the off-base share must be under 10% and under $1,000,000.
+- **The share is measured two ways,** by what the facility is built to carry and by how it is actually used, and the larger number controls.
+- **A piece that serves only off-base land counts as its own facility.**
+- **The share is measured again** every five years and before any new connection or expansion, and each measurement is posted.
+- **The exception never applies to money raised from an off-base project area.** That money is always subject to the limits.
+
+**Why.** A percentage alone says nothing about dollars: a small share of a very large facility can still be a large public subsidy, and a share measured once can grow afterward. The exception is meant for truly incidental use, and the text now says so.
+
 ## v2.0 — December 12, 2026
 
 A full redraft. Version 1.0 was put through an adversarial review by an AI red team, with each reviewer assigned to read the bill the way a specialist on the other side would (bond counsel, a land title lawyer, a tax increment consultant, a lobbyist, a constitutional litigator, a developer's compliance officer, a political strategist and a fiscal analyst). The review produced 27 findings. Nearly every fix was then attacked a second time before it went into the text. The net effect: the limits are harder to avoid, each local government controls its own share, and the terms are public before anyone votes. This entry explains what changed and why.
