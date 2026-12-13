@@ -15,6 +15,8 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 **Why.** A hearing with no vote lets a deal be approved in one form and built in another.
 
+**Attorney redline:** [Complete redline of the full bill text, v3.1 to v3.2](/bills/mida-accountability-amendments/redlines/v3.1-to-v3.2.html). Every deletion and insertion is marked, for attorney review.
+
 [Full change log](/bills/mida-accountability-amendments/CHANGELOG.html)
 
 ### MIDA Accountability Amendments: version 3.1
@@ -22,6 +24,8 @@ What was revised, and why. Each bill also keeps its own change log with the full
 **What was revised.** Three things were added. New debt must be backed by property that is already built and on the tax roll, not by forecasts. MIDA must post actual revenue next to the forecast every year, and new borrowing stops if revenue falls well short. A developer's list of owners is signed under oath and checked against the company's records, and hiding a public official who has a stake means paying the money back and a five-year ban. Benefits for service members at a developer's property, the way the 20 years are counted, and the penalty for a false ownership list were repaired. Then a separate reviewer read the finished bill cold, and about a dozen places where the wording fell short of the intent were fixed, including the test for public infrastructure, the window to challenge a bond, and enforcement of a developer's repayment promise.
 
 **Why.** The bill limited what tax money could be spent on, but not how much could be borrowed against a rosy forecast, and it took a developer's word for who owns it. The independent read was added because a reviewer that has not heard the reasoning reads only the words, the way a court will.
+
+**Attorney redline:** [Complete redline of the full bill text, v2.1 to v3.1](/bills/mida-accountability-amendments/redlines/v2.1-to-v3.1.html). Every deletion and insertion is marked, for attorney review.
 
 [Full change log](/bills/mida-accountability-amendments/CHANGELOG.html)
 
@@ -32,6 +36,8 @@ What was revised, and why. Each bill also keeps its own change log with the full
 **What was revised.** One rule: what happens when something like a road or a water line serves both a military base and the private land next to it. Before, the private part could skip the bill's limits if it was less than 20% of the use. Now it can skip them only if it is less than 10% and costs less than $1 million. The private part is checked again every five years and before anything new is hooked up, and money raised from private development never gets the pass.
 
 **Why.** 19% of a $100 million project is $19 million of public money with no limits on it. And a private part that starts small can grow once the land around it is built out. The pass is for small overlaps only, like a base road that a few neighbors also drive on.
+
+**Attorney redline:** [Complete redline of the full bill text, v2.0 to v2.1](/bills/mida-accountability-amendments/redlines/v2.0-to-v2.1.html). Every deletion and insertion is marked, for attorney review.
 
 [Full change log](/bills/mida-accountability-amendments/CHANGELOG.html)
 
@@ -48,6 +54,8 @@ What was revised, and why. Each bill also keeps its own change log with the full
 - The bill applies going forward to every project area, honors bonds already sold, and can be enforced in court.
 
 **Why.** Version 1.0 was put through an adversarial review, described on the [front page](/#how). The review produced 27 findings. The most serious were that the limits bound only the authority while most financing runs through its districts, that the tests turned on paper title, and that the bill had no enforcement section. The review also found two wrong citations; all citations were then checked against the current Utah Code.
+
+**Attorney redline:** [Complete redline of the full bill text, v1.0 to v2.0](/bills/mida-accountability-amendments/redlines/v1.0-to-v2.0.html). Every deletion and insertion is marked, for attorney review.
 
 [Full change log](/bills/mida-accountability-amendments/CHANGELOG.html) · [Bill text](/bills/mida-accountability-amendments/) · [Why this bill](/bills/mida-accountability-amendments/why.html)
 
@@ -82,3 +90,5 @@ What was revised, and why. Each bill also keeps its own change log with the full
 **What was revised.** First public versions of the MIDA Accountability Amendments and the Citizen Legislature Protection Act, as sent to Utah legislators with a request to sponsor.
 
 **Why.** To put finished, fileable text in front of the people who can carry it, and to keep a public record of every version from the start.
+
+**Attorney redline:** None. These are the first public texts of both bills. The earlier Citizen Legislature draft (v0.9) is not stored, so there is nothing to compare against.

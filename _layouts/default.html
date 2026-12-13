@@ -79,6 +79,12 @@
   .about { color: var(--muted); font-size: 16px; margin-top: 36px; }
 
   /* Bill text, laid out like an introduced Utah bill */
+  .redline { font: 15px/1.7 Georgia, "Times New Roman", serif; border-top: 2px solid #111; padding-top: 14px; margin-top: 18px; overflow-wrap: anywhere; }
+  .redline p { margin: 0 0 10px; }
+  .redline del, .rl-key del { color: #b00020; text-decoration: line-through; background: #fdecee; }
+  .redline ins, .rl-key ins { color: #0b4fa8; text-decoration: underline; background: #e8f0fb; }
+  .redline .pm, .rl-key .pm { font-weight: 700; }
+  .rl-line { font-size: 15px; }
   .bill { font: 13.5px/1.6 Tahoma, Verdana, "Segoe UI", Arial, sans-serif; color: #111; margin: 22px 0 26px; border-top: 2px solid #111; padding-top: 14px; }
   .bill .r { display: grid; grid-template-columns: 3.4em 1fr; }
   .bill .n { color: #7a828c; text-align: right; padding-right: 1.1em; font-variant-numeric: tabular-nums; user-select: none; -webkit-user-select: none; }

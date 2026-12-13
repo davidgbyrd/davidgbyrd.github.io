@@ -17,6 +17,8 @@ Two changes, both about who has to say yes again when something changes. They ha
 
 **Why.** A hearing with no vote lets a deal be approved in one form and built in another. The list of what counts is written from the public's side of the table so that routine changes, and changes in the public's favor, do not send a project back for a vote.
 
+**Attorney redline:** [Complete redline of the full bill text, v3.1 to v3.2](redlines/v3.1-to-v3.2.md). Every deletion and insertion is marked, for attorney review.
+
 ## v3.1 — December 13, 2026
 
 This is the first public version since 2.1. Version 3.0 was a private draft, so its changes are listed here too.
@@ -55,6 +57,8 @@ After 3.0 was drafted, a separate reviewer that had not seen any of the earlier 
 
 **Why.** The bill limited what tax money could be spent on, but not how much could be borrowed against an optimistic forecast, and it took a developer's word for who owns it. An outside reader pointed out both gaps, and the bill was run against two real MIDA project areas, one at a ski resort and one at an Air Force base. The independent read came last. A reviewer that has not heard the reasoning reads only the words, which is how a court or an opposing lawyer will read them.
 
+**Attorney redline:** [Complete redline of the full bill text, v2.1 to v3.1](redlines/v2.1-to-v3.1.md). Every deletion and insertion is marked, for attorney review.
+
 ## v2.1 — December 12, 2026
 
 One rule changed: what happens when something like a road or a water line serves both a military base and the private land next to it (Subsection 63H-1-905(7)(f)).
@@ -68,6 +72,8 @@ One rule changed: what happens when something like a road or a water line serves
 - **Money raised from private development never gets the pass.** It always follows the limits.
 
 **Why.** 19% of a $100 million project is $19 million of public money with no limits on it. And a private part that starts small can grow once the land around it is built out. The pass is for small overlaps only, like a base road that a few neighbors also drive on.
+
+**Attorney redline:** [Complete redline of the full bill text, v2.0 to v2.1](redlines/v2.0-to-v2.1.md). Every deletion and insertion is marked, for attorney review.
 
 ## v2.0 — December 12, 2026
 
@@ -115,7 +121,11 @@ A full redraft. Version 1.0 was put through an adversarial review by an AI red t
 - **Citations corrected.** Version 1.0 cited one section that does not do what the bill said, and it called lobbyists "registered" when Utah licenses them. In this version every citation to existing law was checked against the current Utah Code on December 12, 2026, and four more were corrected.
 - **Length.** The bill grew from about 3,000 words to about 17,500. Most of the added text is definitions and the rules that keep the limits from being avoided.
 
+**Attorney redline:** [Complete redline of the full bill text, v1.0 to v2.0](redlines/v1.0-to-v2.0.md). Every deletion and insertion is marked, for attorney review.
+
 ## v1.0 — December 11, 2026
 
 - First public version.
 - Sent to selected Utah legislators (committee members and members already acting on MIDA) with a request to sponsor.
+
+**Attorney redline:** None. Version 1.0 is the first public text.
