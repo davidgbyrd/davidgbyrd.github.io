@@ -21,7 +21,7 @@ The Military Installation Development Authority (MIDA) was created in 2007 to su
 
 House leadership asked MIDA to pause the latest bond, and it did. A pause is not a fix.
 
-The problem is in the structure. People with a stake in a development help decide whether it gets public money, the local governments giving up the revenue do not each get a vote, and the public cannot see the terms until the deal is done. This bill changes the structure. It does not accuse anyone of wrongdoing.
+The problem, beyond public tax money ending up as private profit, is in the structure. People with a stake in a development help decide whether it gets public money, the local governments giving up the revenue do not each get a vote, and the public cannot see the terms until the deal is done. This bill changes the structure. It does not accuse anyone of wrongdoing.
 
 ## What the bill does
 
