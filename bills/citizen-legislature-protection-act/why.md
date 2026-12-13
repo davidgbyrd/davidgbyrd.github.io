@@ -4,7 +4,7 @@ title: Why the Citizen Legislature Protection Act
 
 # Why the Citizen Legislature Protection Act
 
-[← Bill text](index.md) · [Change log](CHANGELOG.md)
+[← Bill text](index.md) · [Section-by-Section Analysis](analysis.md) · [Change log](CHANGELOG.md)
 
 ## The problem
 

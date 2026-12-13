@@ -22,12 +22,13 @@ description: Draft Utah legislation by David G. Byrd, a private citizen, each bi
   <div class="actions">
     <a class="btn primary" href="bills/mida-accountability-amendments/">Read the bill</a>
     <a class="btn" href="bills/mida-accountability-amendments/why.html">Why it's needed</a>
+    <a class="btn" href="bills/mida-accountability-amendments/analysis.html">Section-by-Section Analysis</a>
     <a class="btn" href="bills/mida-accountability-amendments/CHANGELOG.html">Change log</a>
   </div>
 </div>
 
 <div class="card">
-  <div class="meta"><span class="pill session">2027 General Session</span><span class="pill status">Seeking sponsor</span><span>v1.0 · Dec 11, 2026</span></div>
+  <div class="meta"><span class="pill session">2027 General Session</span><span class="pill status">Seeking sponsor</span><span>v1.1 · Dec 13, 2026</span></div>
   <h2><a href="bills/citizen-legislature-protection-act/">Citizen Legislature Protection Act</a></h2>
   <p class="summary">Bars legislators and other public officials from being paid to influence government decisions, with no need to prove a corrupt agreement.</p>
   <ul>
@@ -38,6 +39,7 @@ description: Draft Utah legislation by David G. Byrd, a private citizen, each bi
   <div class="actions">
     <a class="btn primary" href="bills/citizen-legislature-protection-act/">Read the bill</a>
     <a class="btn" href="bills/citizen-legislature-protection-act/why.html">Why it's needed</a>
+    <a class="btn" href="bills/citizen-legislature-protection-act/analysis.html">Section-by-Section Analysis</a>
     <a class="btn" href="bills/citizen-legislature-protection-act/CHANGELOG.html">Change log</a>
   </div>
 </div>
@@ -45,7 +47,7 @@ description: Draft Utah legislation by David G. Byrd, a private citizen, each bi
 <p class="section-label" id="how">How these bills are written</p>
 
 <div class="card">
-  <p>I am an attorney. I draft these bills with my AI legal research and drafting tools, then put each draft through adversarial review by an AI red team. Each agent is assigned one specialist role, such as public finance counsel, tax increment consultant, lobbyist, white-collar defense counsel, or constitutional litigator, and is instructed to find how a motivated party could evade or defeat the bill. A separate agent verifies every citation, and another consolidates and scores the findings. I decide which changes are made.</p>
+  <p>I am an attorney. I draft these bills with my AI legal research and drafting tools, then put each draft through adversarial review by an AI red team. Each agent is assigned one specialist role, such as public finance counsel, tax increment consultant, lobbyist, white-collar defense counsel, or constitutional litigator, and is instructed to find how a motivated party could evade or defeat the bill. A separate agent verifies every citation, and another consolidates and scores the findings. I decide which changes are made and paper-copy redline between each revision.</p>
   <p>The bills are comprehensive by design, to close the loopholes that well-funded, well-advised parties often exploit. A sponsor can still narrow one to the provisions that can pass. These are drafts and may contain errors; the Legislature's own attorneys review any bill before it is introduced.</p>
 </div>
 

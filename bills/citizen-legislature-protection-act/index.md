@@ -6,7 +6,7 @@ title: Citizen Legislature Protection Act
 
 **2027 General Session, State of Utah. Citizen draft, prepared for sponsor review.**
 
-Current version: **v1.0** (December 11, 2026) · [Why this bill](why.md) · [Change log](CHANGELOG.md)
+Current version: **v1.1** (December 13, 2026) · [Why this bill](why.md) · [Section-by-Section Analysis](analysis.md) · [Change log](CHANGELOG.md)
 
 Chief Sponsor: ____________
 
@@ -42,7 +42,7 @@ This bill appropriates $2,500,000 in ongoing funds from the General Fund to the 
 This bill provides a special effective date.
 
 **Utah Code Sections Affected:**
-ENACTS 67-28-101 through 67-28-103, 67-28-201 through 67-28-205, 67-28-301 through 67-28-303, 67-28-401 through 67-28-406, 67-28-501 through 67-28-506, and 67-28-601, Utah Code Annotated 1953.
+ENACTS 67-29-101 through 67-29-103, 67-29-201 through 67-29-205, 67-29-301 through 67-29-303, 67-29-401 through 67-29-406, 67-29-501 through 67-29-506, and 67-29-601, Utah Code Annotated 1953.
 
 *Be it enacted by the Legislature of the state of Utah:*
 
@@ -50,15 +50,15 @@ ENACTS 67-28-101 through 67-28-103, 67-28-201 through 67-28-205, 67-28-301 throu
 
 ## PART 1. GENERAL PROVISIONS
 
-### Section 1. Sections 67-28-101 through 67-28-103 are enacted to read:
+### Section 1. Sections 67-29-101 through 67-29-103 are enacted to read:
 
-**67-28-101. Definitions.**
+<span id="draft-101"></span>**67-29-101. Definitions.**
 
 As used in this chapter:
 
 (1) "Advocacy" means a communication with an officer or employee of a government entity, made with the intent to influence the award, terms, or administration of a government benefit or the content of legislation or a rule.
 
-(2) "Commission" means the Public Integrity Commission created in Section 67-28-401.
+(2) "Commission" means the Public Integrity Commission created in Section 67-29-401.
 
 (3) "Compensation" means anything of economic value, including salary, commission, bonus, advance, loan, loan forgiveness, equity, or a promise of future employment.
 
@@ -98,13 +98,13 @@ As used in this chapter:
   (b) the governor, the lieutenant governor, the attorney general, the state auditor, or the state treasurer; or
   (c) a chief of staff, deputy, or general counsel to an individual described in Subsection (15)(a) or (b).
 
-**67-28-102. Attribution.**
+<span id="draft-102"></span>**67-29-102. Attribution.**
 
 (1) For purposes of this chapter, compensation, a financial interest, or a gift received or held by a family member or a controlled entity is received or held by the covered official.
 
 (2) A payment made through an intermediary is a payment by the person who is the source of the funds.
 
-**67-28-103. Application -- Relation to other law.**
+<span id="draft-103"></span>**67-29-103. Application -- Relation to other law.**
 
 (1) This chapter applies to a legislator and a legislative employee, notwithstanding an exclusion in Title 67, Chapter 16, Utah Public Officers' and Employees' Ethics Act.
 
@@ -114,9 +114,9 @@ As used in this chapter:
 
 ## PART 2. PROHIBITED CONDUCT
 
-### Section 2. Sections 67-28-201 through 67-28-205 are enacted to read:
+### Section 2. Sections 67-29-201 through 67-29-205 are enacted to read:
 
-**67-28-201. Compensated advocacy prohibited.**
+<span id="draft-201"></span>**67-29-201. Compensated advocacy prohibited.**
 
 (1) A covered official may not solicit, accept, or agree to accept compensation:
   (a) for advocacy on behalf of another person; or
@@ -135,7 +135,7 @@ As used in this chapter:
   (d) representation by a licensed attorney in a judicial proceeding; or
   (e) advocacy by a covered official on behalf of the government entity that employs the covered official.
 
-**67-28-202. Recusal.**
+<span id="draft-202"></span>**67-29-202. Recusal.**
 
 (1) A covered official may not take, participate in, or attempt to influence an official action in which the covered official has a financial interest.
 
@@ -147,7 +147,7 @@ As used in this chapter:
   (a) the official action affects the covered official in the same manner as the general public or as a class of at least 500 persons; or
   (b) the covered official's participation is required by law and no other individual may lawfully act, in which case the covered official shall disclose the financial interest in writing to the commission before acting.
 
-**67-28-203. Restrictions after public service.**
+<span id="draft-203"></span>**67-29-203. Restrictions after public service.**
 
 (1) For two years after the day on which an individual ceases to be a senior official, a decision-making official, or a local official, the individual may not:
   (a) accept compensation for advocacy before a government entity in which the individual served; or
@@ -155,7 +155,7 @@ As used in this chapter:
 
 (2) A person may not offer or provide compensation that an individual is prohibited from accepting under this section.
 
-**67-28-204. Gifts.**
+<span id="draft-204"></span>**67-29-204. Gifts.**
 
 (1) A senior official, a decision-making official, or a local official may not accept gifts exceeding $50 in aggregate value in a calendar year from a person who:
   (a) holds or is seeking a government benefit from a government entity in which the official serves; or
@@ -163,15 +163,15 @@ As used in this chapter:
 
 (2) This section does not apply to a gift from a relative that is unrelated to the official's position.
 
-**67-28-205. Retaliation prohibited.**
+<span id="draft-205"></span>**67-29-205. Retaliation prohibited.**
 
 A person may not take adverse action against an individual because the individual, in good faith, filed a complaint with the commission, provided information to the commission, or testified in a proceeding under this chapter.
 
 ## PART 3. DISCLOSURE
 
-### Section 3. Sections 67-28-301 through 67-28-303 are enacted to read:
+### Section 3. Sections 67-29-301 through 67-29-303 are enacted to read:
 
-**67-28-301. Disclosure by payer.**
+<span id="draft-301"></span>**67-29-301. Disclosure by payer.**
 
 (1) A person shall file a statement with the commission if the person:
   (a) pays a covered official more than $5,000 in compensation in a calendar year; and
@@ -187,7 +187,7 @@ A person may not take adverse action against an individual because the individua
 
 (4) The commission shall publish the statement on the commission's website no later than five business days after the day on which the commission receives the statement.
 
-**67-28-302. Disclosure by covered official.**
+<span id="draft-302"></span>**67-29-302. Disclosure by covered official.**
 
 (1) A senior official, a decision-making official, or a local official shall file with the commission, no later than January 31 of each year, a statement that identifies each source of compensation exceeding $5,000 received in the preceding calendar year.
 
@@ -195,23 +195,23 @@ A person may not take adverse action against an individual because the individua
 
 (3) A statement filed under Section 20A-11-1604 satisfies this section to the extent the statement contains the information this section requires.
 
-**67-28-303. Certification in government contracts.**
+<span id="draft-303"></span>**67-29-303. Certification in government contracts.**
 
 (1) A contract or grant agreement exceeding $25,000 between a government entity and another person shall contain a certification, signed under penalty of perjury, that the person has not provided compensation or a gift in violation of this chapter.
 
-(2) A false certification is a ground for the commission to void the contract or grant under Section 67-28-502.
+(2) A false certification is a ground for the commission to void the contract or grant under Section 67-29-502.
 
 ## PART 4. PUBLIC INTEGRITY COMMISSION
 
-### Section 4. Sections 67-28-401 through 67-28-406 are enacted to read:
+### Section 4. Sections 67-29-401 through 67-29-406 are enacted to read:
 
-**67-28-401. Commission created.**
+<span id="draft-401"></span>**67-29-401. Commission created.**
 
 (1) There is created the Public Integrity Commission, an independent entity composed of five commissioners.
 
 (2) The commission is not subject to the direction or control of the governor, the Legislature, the attorney general, or any other covered official.
 
-**67-28-402. Selection by lot -- Terms -- Removal.**
+<span id="draft-402"></span>**67-29-402. Selection by lot -- Terms -- Removal.**
 
 (1) The state court administrator shall maintain a list of each individual who:
   (a) is a retired judge of a Utah court of record, or a retired federal judge who resides in Utah;
@@ -226,7 +226,7 @@ A person may not take adverse action against an individual because the individua
 
 (5) A commissioner may be removed only by the Supreme Court, and only for neglect of duty, incapacity, or misconduct.
 
-**67-28-403. Powers and duties.**
+<span id="draft-403"></span>**67-29-403. Powers and duties.**
 
 (1) The commission shall:
   (a) receive a complaint from any person;
@@ -241,7 +241,7 @@ A person may not take adverse action against an individual because the individua
   (d) employ an executive director, investigators, and counsel who are independent of the attorney general; and
   (e) refer a matter to a prosecuting agency.
 
-**67-28-404. Procedure -- Confidentiality -- Review.**
+<span id="draft-404"></span>**67-29-404. Procedure -- Confidentiality -- Review.**
 
 (1) A complaint and the commission's investigation are confidential until the commission finds probable cause that a violation occurred.
 
@@ -253,7 +253,7 @@ A person may not take adverse action against an individual because the individua
 
 (5) A party may seek judicial review of a final determination in the Court of Appeals.
 
-**67-28-405. Special prosecutor.**
+<span id="draft-405"></span>**67-29-405. Special prosecutor.**
 
 (1) The commission may petition the presiding judge of the Third District Court to appoint a special prosecutor if:
   (a) the commission refers a matter for prosecution; and
@@ -261,7 +261,7 @@ A person may not take adverse action against an individual because the individua
 
 (2) A special prosecutor appointed under this section has the authority of the attorney general to prosecute a violation of this chapter.
 
-**67-28-406. Funding.**
+<span id="draft-406"></span>**67-29-406. Funding.**
 
 (1) The Legislature shall appropriate to the commission each fiscal year no less than $2,500,000, adjusted annually for inflation.
 
@@ -271,9 +271,9 @@ A person may not take adverse action against an individual because the individua
 
 ## PART 5. PENALTIES AND REMEDIES
 
-### Section 5. Sections 67-28-501 through 67-28-506 are enacted to read:
+### Section 5. Sections 67-29-501 through 67-29-506 are enacted to read:
 
-**67-28-501. Civil penalty.**
+<span id="draft-501"></span>**67-29-501. Civil penalty.**
 
 (1) A covered official who violates this chapter is liable for a civil penalty equal to the greater of:
   (a) three times the value of the compensation or gift received in violation of this chapter; or
@@ -283,7 +283,7 @@ A person may not take adverse action against an individual because the individua
 
 (3) A person who fails to file a statement required under Part 3, Disclosure, is liable for a civil penalty of $100 for each day the statement is late, not to exceed $25,000.
 
-**67-28-502. Government benefit voidable -- Debarment.**
+<span id="draft-502"></span>**67-29-502. Government benefit voidable -- Debarment.**
 
 (1) If the commission determines that a person obtained a government benefit in connection with a violation of this chapter, the commission may:
   (a) declare the government benefit void;
@@ -292,7 +292,7 @@ A person may not take adverse action against an individual because the individua
 
 (2) In deciding whether to void a government benefit, the commission shall consider the harm to the public from interrupting performance.
 
-**67-28-503. Collateral consequences.**
+<span id="draft-503"></span>**67-29-503. Collateral consequences.**
 
 (1) A covered official whom the commission determines knowingly violated this chapter:
   (a) shall be dismissed from public employment or removed from appointed office;
@@ -302,23 +302,23 @@ A person may not take adverse action against an individual because the individua
 
 (2) If the covered official holds elective office, the commission shall transmit the commission's determination and record to the body with constitutional authority to expel, impeach, or remove the official.
 
-**67-28-504. Criminal penalties.**
+<span id="draft-504"></span>**67-29-504. Criminal penalties.**
 
-(1) A person who knowingly violates Section 67-28-201 or 67-28-203 is guilty of:
+(1) A person who knowingly violates Section 67-29-201 or 67-29-203 is guilty of:
   (a) a third degree felony; or
   (b) a second degree felony, if the compensation is or exceeds $5,000.
 
 (2) A person who knowingly files a false statement under Part 3, Disclosure, is guilty of a class A misdemeanor.
 
-(3) A person who violates Section 67-28-205 is guilty of a class A misdemeanor.
+(3) A person who violates Section 67-29-205 is guilty of a class A misdemeanor.
 
-**67-28-505. Time for commencing action.**
+<span id="draft-505"></span>**67-29-505. Time for commencing action.**
 
 The commission may commence a proceeding under this chapter no later than seven years after the day on which the violation occurred.
 
-**67-28-506. Private right of action.**
+<span id="draft-506"></span>**67-29-506. Private right of action.**
 
-(1) A resident of the state may bring a civil action in district court to enforce Section 67-28-501 or 67-28-502 if:
+(1) A resident of the state may bring a civil action in district court to enforce Section 67-29-501 or 67-29-502 if:
   (a) the resident filed a complaint with the commission; and
   (b) the commission did not issue a final determination within 180 days after the day on which the resident filed the complaint.
 
@@ -328,13 +328,14 @@ The commission may commence a proceeding under this chapter no later than seven 
 
 ## PART 6. SEVERABILITY AND EFFECTIVE DATE
 
-### Section 6. Section 67-28-601 is enacted to read:
+### Section 6. Section 67-29-601 is enacted to read:
 
-**67-28-601. Severability.**
+<span id="draft-601"></span>**67-29-601. Severability.**
 
 If any provision of this chapter, or the application of any provision to any person or circumstance, is held invalid, the remainder of this chapter shall be given effect without the invalid provision or application.
 
 ### Section 7. Effective date.
+{: #draft-date}
 
 This bill takes effect on July 1, 2027.
 

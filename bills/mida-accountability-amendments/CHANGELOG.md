@@ -4,9 +4,13 @@ title: Change log — MIDA Accountability Amendments
 
 # Change log — MIDA Accountability Amendments
 
-[← Bill text](index.md)
+[← Bill text](index.md) · [Why this bill](why.md) · [Section-by-Section Analysis](analysis.md)
 
 This page records each version of the bill, what changed, and why.
+
+## Section-by-Section Analysis added — December 13, 2026
+
+- A new [page](analysis.md) walks through version 3.2 one section at a time, with a short example for each. The bill text did not change.
 
 ## v3.2 — December 13, 2026
 

@@ -6,7 +6,7 @@ title: Military Installation Development Authority Accountability Amendments
 
 **2027 General Session, State of Utah. Citizen draft, prepared for sponsor review.**
 
-Current version: **v3.2** (December 13, 2026) · [Why this bill](why.md) · [Change log](CHANGELOG.md)
+Current version: **v3.2** (December 13, 2026) · [Why this bill](why.md) · [Section-by-Section Analysis](analysis.md) · [Change log](CHANGELOG.md)
 
 *The cutoff date in Section 63H-1-901 is the date of a publicly noticed bond hearing that was canceled. The hearing notice is a public record; the cancellation is known from news reports.*
 

@@ -9,6 +9,28 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 ## December 13, 2026
 
+### Section-by-Section Analysis for both bills
+
+**What was revised.** Each bill now has a Section-by-Section Analysis page: [MIDA Accountability Amendments](/bills/mida-accountability-amendments/analysis.html) and [Citizen Legislature Protection Act](/bills/citizen-legislature-protection-act/analysis.html). Each section gets a short explanation, a made-up example with numbers, and links to the lines of the bill it describes.
+
+**Why.** The bills are long. A reader should be able to find one protection and see how it works without reading the whole text.
+
+### How the bills are written
+
+**What was revised.** The front page now says the author redlines a paper copy between each revision.
+
+**Why.** To describe the method accurately.
+
+### Citizen Legislature Protection Act: version 1.1
+
+**What was revised.** The bill's sections were renumbered from Chapter 28 to Chapter 29 of Title 67. No other word changed.
+
+**Why.** Chapter 28 is already taken by a law passed in 2025.
+
+**Attorney redline:** Not applicable. Only the chapter number changed between v1.0 and v1.1.
+
+[Full change log](/bills/citizen-legislature-protection-act/CHANGELOG.html)
+
 ### MIDA Accountability Amendments: version 3.2
 
 **What was revised.** If a deal changes in a way that costs the public more or gives the public less after the local governments have voted, each one must vote again before its taxes can back anything not yet signed. Changes that only help the public do not need a new vote. Separately, every new bond or agreement that uses public money from land that has stopped being military land needs the governor's written approval, whatever its size.
