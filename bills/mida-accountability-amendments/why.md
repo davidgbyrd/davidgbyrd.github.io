@@ -27,7 +27,7 @@ The problem, beyond public tax money ending up as private profit, is in the stru
 
 The bill keeps MIDA's tools for real military projects and limits everything else. It does not dissolve MIDA, and it does not take money from investors who already bought MIDA bonds.
 
-- **Sorts land by what it is used for.** Land that the military owns and uses stays under current law. Everything else is treated as ordinary development, whatever the paperwork calls it.
+- **Sorts land into military and everything else.** Federal military land, and National Guard land the Guard actually occupies, stays under current law. Everything else is treated as ordinary development unless the board proves otherwise with title records, and handing a deed to the state does not change that.
 - **Caps the tax capture at 50% for 20 years,** with no extension. School taxes are off the table entirely.
 - **Gives each local government its own vote.** A county, city or district gives up its share only by a recorded vote in a public meeting, after an independent analysis of whether the project needs the subsidy at all. The local governments pick the analyst and the developer pays for it.
 - **Limits public money to public things.** Roads, water, sewer and similar infrastructure that the public owns and a public body runs. No lifts, snowmaking, golf courses, hotels, restaurants or shops.
@@ -51,7 +51,7 @@ The bill keeps MIDA's tools for real military projects and limits everything els
 | Topic | Current law | This bill (off-base areas only) |
 |---|---|---|
 | Tax capture | Up to 75% for 25 years, plus 15 more | 50% for 20 years, no extension, no school taxes |
-| What counts as military land | Includes land MIDA itself owns or leases "for the benefit of the military" | Land the military owns and actually uses |
+| What counts as military land | Includes land MIDA itself owns or leases "for the benefit of the military" | Federal military land, and Guard land the Guard actually occupies |
 | Use of the money | Includes development of private land and promotion of private projects | Publicly owned, publicly run infrastructure |
 | Local consent | MIDA may act as the consenting local government | Each local government votes on its own share |
 | Board's finding of public benefit | Final | Reviewable by a court |
