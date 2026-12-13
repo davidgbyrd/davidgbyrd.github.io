@@ -35,8 +35,9 @@
   .masthead-inner { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; flex-wrap: wrap; }
   .brand { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 700; color: var(--ink); }
   .brand:hover { text-decoration: none; }
-  .masthead nav a { margin-left: 20px; font-size: 15px; color: var(--muted); }
-  .masthead nav a:first-child { margin-left: 0; }
+  .masthead nav { display: flex; gap: 10px; flex-wrap: wrap; }
+  .masthead nav a { display: inline-block; padding: 6px 14px; border: 1px solid var(--accent); border-radius: 6px; font-size: 15px; font-weight: 600; color: var(--accent); background: var(--paper); }
+  .masthead nav a:hover { background: var(--accent); color: #fff; text-decoration: none; }
 
   main { padding-top: 40px; padding-bottom: 56px; }
   .page { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 40px 44px; }
