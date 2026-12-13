@@ -45,7 +45,7 @@ description: Draft Utah legislation by David G. Byrd, a private citizen, each bi
 <p class="section-label" id="how">How these bills are written</p>
 
 <div class="card">
-  <p>I'm an attorney. I draft these bills with AI legal tools, including Anthropic's Claude, and then set a panel of AI reviewers against each draft. Each reviewer reads the bill from one angle, such as a bond lawyer, a tax consultant, a lobbyist, or a defense lawyer, and looks for ways around it. I decide what changes, and the errors are mine.</p>
+  <p>I'm an attorney. I draft these bills with AI legal tools, including Anthropic's Claude, and then set an AI red team against each draft. Each reviewer reads the bill from one angle, such as a bond lawyer, a tax consultant, a lobbyist, or a defense lawyer, and looks for ways around it. I decide what changes, and the errors are mine.</p>
   <p>The bills are comprehensive on purpose. A sponsor can pare one down to what will pass.</p>
 </div>
 
