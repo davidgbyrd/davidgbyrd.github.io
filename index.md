@@ -45,16 +45,8 @@ description: Draft Utah legislation by David G. Byrd, a private citizen, each bi
 <p class="section-label" id="how">How these bills are written</p>
 
 <div class="card">
-  <h2>Directed and reviewed by a licensed attorney, with AI as a drafting tool</h2>
-  <p>I draft with specialized AI legal research and drafting tools, including Anthropic's frontier Claude models, to research current law, stress-test language, and find gaps. I review every provision, cross-reference, and figure myself; and I am responsible for everything published here, including the errors due to knowledge and practice gaps.</p>
-  <p><strong>How the review works.</strong> After I write a draft, I set a panel of AI reviewers against it. Each one gets a single role and is told to read the bill the way that specialist would if a client stood to profit from getting around it: a bond lawyer, a land title lawyer, a tax increment consultant, a lobbyist, a white-collar defense lawyer, a constitutional litigator, a contractor's compliance officer, and a political strategist. A separate reviewer checks every citation first, and a fiscal analyst prices the bill. A fresh reviewer then merges the findings, scores them, and proposes fixes, and the specialists attack the fixes a second time. I decide what changes. Version 2.0 of the MIDA bill is the first published result, and its change log says what the review changed and why. The Citizen Legislature bill's new version is in drafting.</p>
-  <p>Every bill follows four rules:</p>
-  <ul>
-    <li><strong>Lowest cost to taxpayers.</strong> Prefer rules that cost little or nothing to enforce, like consent requirements, bans, and voidable contracts, over new programs. When a bill needs money, it states the amount up front.</li>
-    <li><strong>Bright lines over discretion.</strong> Tests turn on things anyone can check, like recorded votes, posted documents, and payment amounts, not on board findings that can be argued around.</li>
-    <li><strong>No room to engineer around them.</strong> Anti-evasion clauses close the usual workarounds, like splitting deals, routing money through affiliates, and refinancing, so consultants and financial engineers can't structure their way past what the law is for.</li>
-    <li><strong>Public by default.</strong> Full text, plain-English explanations, and every revision are published here.</li>
-  </ul>
+  <p>I'm an attorney. I draft these bills with AI legal tools, including Anthropic's Claude, and then set a panel of AI reviewers against each draft. Each reviewer reads the bill from one angle, such as a bond lawyer, a tax consultant, a lobbyist, or a defense lawyer, and looks for ways around it. I decide what changes, and the errors are mine.</p>
+  <p>The bills are comprehensive on purpose. A sponsor can pare one down to what will pass.</p>
 </div>
 
 <p class="section-label" id="author">Contact</p>
