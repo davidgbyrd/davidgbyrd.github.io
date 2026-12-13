@@ -6,51 +6,74 @@ title: Why the MIDA Accountability Amendments
 
 [← Bill text](index.md) · [Change log](CHANGELOG.md)
 
+*This page describes version 2.0 of the bill.*
+
 ## The problem
 
-The Military Installation Development Authority was created in 2007 to protect Hill Air Force Base. Today it does much more than that:
+The Military Installation Development Authority (MIDA) was created in 2007 to support Utah's military installations. It now finances far more than that. These facts come from news reports, linked at the bottom of the page:
 
 - Since 2020, MIDA and its Wasatch County districts have issued about $1.1 billion in bonds for resort development at Deer Valley.
-- In November 2026 a MIDA district approved up to $450 million more, for chairlifts, gondolas, snowmaking, restaurants, shops and parking. Repayment could pass $1 billion over 40 years.
-- The money comes from 75% of the area's new property tax growth for 40 years. That is revenue the county and schools don't get.
-- An adult day pass at that resort runs over $300 for much of the season.
-- MIDA's director has said part of a luxury hotel there is "a military installation."
-- MIDA pushed a 40,000-acre data center through Box Elder County before environmental and traffic studies were finished. The governor called that process "not good."
+- In November 2026 a MIDA district approved up to $450 million more for ski resort upgrades. Repayment was reported at about $1 billion.
+- The money comes from 75% of the area's new property tax growth for 40 years. That is revenue the county and other local governments do not receive.
+- An adult day pass at that resort has been reported at more than $300.
+- MIDA has described 100 of a luxury hotel's 400 rooms as "a military installation."
+- The governor called the approval process for a MIDA data center project "not good."
 
-Legislative leadership was right to ask MIDA to pause the bond. A pause is not a fix.
+House leadership asked MIDA to pause the latest bond, and it did. A pause is not a fix.
 
-The structural problem is that people in the development business decide which developments get public money, and the public can't see the terms. This bill fixes the structure. It does not accuse anyone of wrongdoing.
+The problem is in the structure. People with a stake in a development help decide whether it gets public money, the local governments giving up the revenue do not each get a vote, and the public cannot see the terms until the deal is done. This bill changes the structure. It does not accuse anyone of wrongdoing.
 
 ## What the bill does
 
-The bill keeps MIDA's tools for real military projects and limits everything else. It does not dissolve MIDA and does not touch bonds already issued.
+The bill keeps MIDA's tools for real military projects and limits everything else. It does not dissolve MIDA, and it does not take money from investors who already bought MIDA bonds.
 
-- **Sorts every project by who holds title to the land.** On a military installation, current law stays. Off it, the limits below apply.
-- **Caps the tax capture** at 50% for 20 years, and takes school district levies off the table entirely.
-- **Requires local consent.** Each county, city and school board votes on its own share, after 30 days' notice and an independent analysis of whether the project needs the subsidy at all.
-- **Limits public money to publicly owned infrastructure.** No lifts, gondolas, hotels, tax rebates or special tax rates for one company.
-- **Requires the governor's written approval,** with published findings and a state treasurer fiscal note, for new off-base project areas and large bonds.
-- **Opens the books.** The state auditor runs the audit, registered lobbyists are barred from the board, conflicted members recuse, and nondisclosure agreements are banned.
-- **Reaches back to December 2, 2026,** so nothing gets rushed through before the session ends.
+- **Sorts land by what it is used for.** Land that the military owns and uses stays under current law. Everything else is treated as ordinary development, whatever the paperwork calls it.
+- **Caps the tax capture at 50% for 20 years,** with no extension. School taxes are off the table entirely.
+- **Gives each local government its own vote.** A county, city or district gives up its share only by a recorded vote in a public meeting, after an independent analysis of whether the project needs the subsidy at all. The local governments pick the analyst and the developer pays for it.
+- **Limits public money to public things.** Roads, water, sewer and similar infrastructure that the public owns and a public body runs. No lifts, snowmaking, golf courses, hotels, restaurants or shops.
+- **Pays developers only what public infrastructure cost.** The work must be competitively bid, the price is capped, and it is paid once.
+- **Makes promises enforceable.** If a developer misses the commitments it made to get public money, it pays the money back. Part of each payment is held until the commitments are met.
+- **Sets one energy tax rate for everyone.** The rate is the same in every off-base project area, it is set by a recorded vote of the MIDA board after a public hearing, and no company gets a rebate or a side agreement.
+- **Requires the governor's written approval,** with published reasons, for a new off-base project area or a large financing.
+- **Keeps developers and lobbyists off the deciding bodies.** A developer may apply and negotiate, but may not sit on, staff or appoint the body that decides. Recent lobbyists are barred. Members with a conflict step aside.
+- **Opens the books.** The state auditor picks the auditor. Nondisclosure agreements about public financing are void. The terms of a deal are posted 30 days before the vote, and a developer must disclose who actually owns it.
+- **Follows the money.** The same rules apply to every district, subsidiary and other entity MIDA creates or controls, so the limits cannot be avoided by moving a deal to a different entity.
+- **Can be enforced.** A local government that loses revenue may sue, and so may the county or district attorney.
+
+## Who it applies to
+
+- **Every MIDA project area, existing and new,** for anything done after the bill takes effect.
+- **Bonds already sold to outside investors are honored** on their existing terms. When they are paid off, the new limits apply.
+- **A limited look-back** covers financings rushed through between the date House leaders asked for the pause and the date the bill takes effect. It sits in its own subsection so the Legislature can keep it or remove it without affecting the rest.
 
 ## What changes from current law
 
-| Topic | Current law | This bill |
+| Topic | Current law | This bill (off-base areas only) |
 |---|---|---|
-| Tax capture | Up to 75% for 25 years plus a 15-year extension | 50% for 20 years, no extension, no school levies (off-base only) |
-| "Military land" | Includes land MIDA itself owns or leases "for the benefit of the military" | Title test: federal or National Guard land, or land leased from the federal government |
-| Use of funds | Includes privately owned facilities if the board finds a "substantial benefit," plus promotion of private development | Publicly owned infrastructure only |
-| Local consent | MIDA can act as the consenting local government | Each taxing entity consents for itself |
-| Audit | MIDA arranges its own | State auditor conducts or contracts it |
-| Board | Annual conflict disclosure | Adds lobbyist bar, recusal, and NDA ban |
-| New | — | Governor approval with findings, repayment if a developer misses its commitments, anti-evasion rules |
-| Unchanged | — | On-installation projects and every bond already issued |
+| Tax capture | Up to 75% for 25 years, plus 15 more | 50% for 20 years, no extension, no school taxes |
+| What counts as military land | Includes land MIDA itself owns or leases "for the benefit of the military" | Land the military owns and actually uses |
+| Use of the money | Includes development of private land and promotion of private projects | Publicly owned, publicly run infrastructure |
+| Local consent | MIDA may act as the consenting local government | Each local government votes on its own share |
+| Board's finding of public benefit | Final | Reviewable by a court |
+| Energy tax | Set project by project, up to 6% | One rate, set in public, no rebates |
+| Audit | MIDA arranges its own | State auditor selects the auditor |
+| Who decides | Annual conflict disclosure | No developers or recent lobbyists; recusal; public terms |
+| Enforcement | | Local governments and county or district attorneys may sue |
+| Unchanged | | Projects on real military installations; bonds already sold |
+
+## What it costs
+
+The bill is written to cost the state nothing. It creates no new office, and the independent analysis and the audits are paid for by the developer and by MIDA. Only the Legislative Fiscal Analyst can confirm the number.
 
 ## Why it matters
 
-Property taxes go to schools, roads and public safety instead of a resort most Utah families can't afford. Local governments decide what happens in their own counties. And the next deal gets read in public before anyone votes.
+School taxes stay with schools. Counties and cities keep at least half of their own tax growth and give up the rest only if their own elected officials vote to. The next deal is read in public before anyone votes on it.
 
-It is limited government and local control written into statute, and it protects the military mission MIDA was built for.
+That is limited government and local control written into statute, and it protects the military mission MIDA was created for.
+
+## How this version was tested
+
+Version 1.0 was reviewed by a panel of AI reviewers, each assigned to read the bill the way a specialist on the other side would: bond counsel, a land title lawyer, a tax increment consultant, a lobbyist, a constitutional litigator, a developer's compliance officer, a political strategist and a fiscal analyst. Their job was to find ways around the bill. Version 2.0 is the result. The citations to existing Utah law were then checked against the current code on December 12, 2026. The [change log](CHANGELOG.md) describes what changed and why.
 
 ## Sources
 
@@ -58,4 +81,3 @@ It is limited government and local control written into statute, and it protects
 - KSL: [MIDA's plan to issue up to $450M in bonds for ski resort upgrades draws fire](https://www.ksl.com/article/51649757/midas-plans-to-issue-up-to-450m-in-bonds-to-facilitate-ski-resort-upgrades-draws-fire)
 - KUTV: [MIDA considers 100 rooms at luxury hotel a "military installation"](https://kutv.com/news/local/utahs-mida-considers-100-rooms-at-luxury-hotel-a-military-installation)
 - Salt Lake Tribune: [Gov. Cox calls Stratos data center approval process "not good"](https://www.sltrib.com/news/politics/2026/08/20/utah-gov-cox-calls-stratos-data/)
-- Salt Lake Tribune: [Who serves on MIDA?](https://www.sltrib.com/news/2026/05/09/mida-board-members-breaking-down/)

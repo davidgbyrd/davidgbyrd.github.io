@@ -1,0 +1,52 @@
+---
+title: Revision log
+permalink: /revisions/
+---
+
+# Revision log
+
+What was revised, and why. Each bill also keeps its own change log with the full detail.
+
+## December 12, 2026
+
+### MIDA Accountability Amendments: version 2.0
+
+**What was revised.** The bill was redrafted from start to finish. It grew from ten sections to thirteen.
+
+- The limits now apply to the authority and to every district and other entity it creates or controls.
+- Land is sorted by what it is used for, not by whose name is on the title.
+- The tax cap is measured separately for each local government, and each one votes on its own share.
+- Public money is limited to infrastructure the public owns and runs, with real limits on what a developer can be reimbursed.
+- One energy tax rate for every off-base project area, set in public.
+- Developers and recent lobbyists are kept off the bodies that decide, and the terms are posted before the vote.
+- The bill applies going forward to every project area, honors bonds already sold, and can be enforced in court.
+
+**Why.** Version 1.0 was put through an adversarial review, described on the [front page](/#how). The review produced 27 findings. The most serious were that the limits bound only the authority while most financing runs through its districts, that the tests turned on paper title, and that the bill had no enforcement section. The review also found two wrong citations; all citations were then checked against the current Utah Code.
+
+[Full change log](/bills/mida-accountability-amendments/CHANGELOG.html) · [Bill text](/bills/mida-accountability-amendments/) · [Why this bill](/bills/mida-accountability-amendments/why.html)
+
+### Bill text laid out like an introduced bill
+
+**What was revised.** The MIDA bill page now uses the Legislature's layout: title block, long title, bold section headings, subsections indented by level, and a number on every line. The words did not change.
+
+**Why.** Sponsors and legislative staff read and cite bills in that format, by line number.
+
+### How the bills are written
+
+**What was revised.** The front page now says that the bills are drafted with AI tools and directed and reviewed by a licensed attorney, and it describes the adversarial review step by step. The headline now says the bills are almost ready to file.
+
+**Why.** To describe the method accurately. The drafting is a collaboration, and a citizen draft still needs a sponsor and the Legislature's own attorneys before it is a bill.
+
+### Citizen Legislature Protection Act: explainer
+
+**What was revised.** The [Why](/bills/citizen-legislature-protection-act/why.html) page gained a short example showing how a consulting contract can defeat a bribery charge.
+
+**Why.** It is the plainest illustration of the gap the bill closes. A new version of the bill itself is in drafting after the same adversarial review.
+
+## December 11, 2026
+
+### Version 1.0 of both bills
+
+**What was revised.** First public versions of the MIDA Accountability Amendments and the Citizen Legislature Protection Act, as sent to Utah legislators with a request to sponsor.
+
+**Why.** To put finished, fileable text in front of the people who can carry it, and to keep a public record of every version from the start.

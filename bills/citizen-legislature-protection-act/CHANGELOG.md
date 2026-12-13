@@ -6,7 +6,7 @@ title: Change log — Citizen Legislature Protection Act
 
 [← Bill text](index.md)
 
-Every edit to this bill is also recorded, word for word, in this repository's commit history. This page summarizes the versions that were sent to anyone.
+This page records each version of the bill, what changed, and why.
 
 ## v1.0 — December 11, 2026
 
