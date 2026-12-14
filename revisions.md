@@ -9,6 +9,12 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 ## December 13, 2026
 
+### MIDA Section-by-Section Analysis corrected
+
+**What was revised.** A second outside review of the new [analysis page](/bills/mida-accountability-amendments/analysis.html) found five places where it was not exact, and they are fixed. Current law lets MIDA pay school districts back only in limited circumstances, and those payments rank behind MIDA's bonds. A late revenue report counts as zero once 12 months have passed since the fiscal year ended. The stand-alone cost rule applies to infrastructure that shares a structure with a private amenity. MIDA must use the same municipal tax rate for every taxpayer in a project area. An interim agreement counts only when it is fully executed, which takes more than signatures. Some jargon was replaced with plain words, and the short note at the end of each section now says what the rule does. No bill text changed.
+
+**Why.** The explanation should say exactly what the bill and current law say.
+
 ### Citizen Legislature Protection Act: version 1.2
 
 **What was revised.** Only the summary at the top of the bill. It said the bill "debars the recipient for five years." The text says the ethics commission may bar the recipient, case by case. The summary now says the bill authorizes the commission to do it. No rule in the bill changed.

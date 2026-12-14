@@ -8,6 +8,18 @@ title: Change log — MIDA Accountability Amendments
 
 This page records each version of the bill, what changed, and why.
 
+## Section-by-Section Analysis corrected — December 13, 2026
+
+Five statements on the [analysis page](analysis.md) were made exact after a second outside review. The bill text did not change.
+
+- **School districts under current law.** MIDA may pay a school district back only in limited circumstances, and those payments rank behind MIDA's bonds. The page had made it sound like a general power.
+- **Late revenue reports.** A year's revenue counts as zero if the figures are not posted within 12 months after the fiscal year ends. The page had said "12 months overdue."
+- **Infrastructure in a shared building.** The rule that public money pays only the stand-alone cost applies to infrastructure that shares a structure with a private amenity. The page had said "inside a private development," which is broader.
+- **Municipal tax.** MIDA must use the same rate for every taxpayer in a project area. The page had said the taxes must be uniform. Amounts can differ.
+- **Interim agreements.** An agreement counts when it is fully executed, which takes more than signatures. The page had said "signed."
+
+Some jargon was replaced with plain words, and the note at the end of each section now says what the rule does.
+
 ## v3.4 — December 13, 2026
 
 One change, to the summary at the top of the bill (the "long title"). No rule in the bill changed.
