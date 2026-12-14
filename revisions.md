@@ -9,6 +9,12 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 ## December 13, 2026
 
+### "Why this bill" pages corrected
+
+**What was revised.** Four sentences on the two "Why this bill" pages said more than the bills do. The MIDA page now says public infrastructure may be run by a public body or an operator chosen by open bidding, or owned by a regulated utility, and that the ownership list is signed under penalty of law. The Citizen Legislature page now says the ethics commission may bar the payer for five years, and that a violation rests on three core facts with listed exceptions.
+
+**Why.** The explanation pages should say exactly what the bill text says. No bill text changed.
+
 ### Section-by-Section Analysis for both bills
 
 **What was revised.** Each bill now has a Section-by-Section Analysis page: [MIDA Accountability Amendments](/bills/mida-accountability-amendments/analysis.html) and [Citizen Legislature Protection Act](/bills/citizen-legislature-protection-act/analysis.html). Each section gets a short explanation, a made-up example with numbers, and links to the lines of the bill it describes.

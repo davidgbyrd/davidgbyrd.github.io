@@ -16,7 +16,7 @@ Meanwhile the Legislature appropriates tens of billions of dollars a year with n
 
 ## What the bill does
 
-The bill bars any public official, including legislators, from being paid to influence a government decision. Proving a violation needs only three facts: the person's office, the payment, and the act. No proof of a corrupt agreement is required, because the bill works the way conflict-of-interest and recusal rules do: the official has to stay out of the decision, so the bargain never needs to be proved. Where there is proof of an agreement, it is still strong evidence of intent.
+The bill bars any public official, including legislators, from being paid to influence a government decision. Proving a violation rests on three core facts: the person's office, the payment, and the act. The bill lists exceptions. No proof of a corrupt agreement is required, because the bill works the way conflict-of-interest and recusal rules do: the official has to stay out of the decision, so the bargain never needs to be proved. Where there is proof of an agreement, it is still strong evidence of intent.
 
 It does five things:
 
@@ -24,7 +24,7 @@ It does five things:
 2. **Requires recusal, not just disclosure,** when an official has a financial interest in a decision.
 3. **Binds legislators to the same rules** as every other public official.
 4. **Creates an enforcement commission** whose members are retired judges chosen by lot, so no officeholder picks the people who police officeholders.
-5. **Sets penalties at three times the money received,** makes tainted contracts voidable, and bars the payer from government business for five years.
+5. **Sets penalties at three times the money received,** makes tainted contracts voidable, and lets the ethics commission bar the payer from government business for five years.
 
 It also puts the company that pays at risk, because a contract obtained this way can be voided.
 
