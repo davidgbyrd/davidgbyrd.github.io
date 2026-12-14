@@ -16,7 +16,7 @@ Three sentences on the [Why this bill](why.md) page said more than the bill does
 - **How the ownership list is signed.** It is signed under penalty of law. The page had said "under oath." The bill also accepts a signed declaration that carries the same penalty.
 - **Lifts and golf courses.** Ski lifts, gondolas, snowmaking and golf courses are not barred outright. They qualify only if the state, a county, a city or a public transit district owns them and runs them with its own employees, and a resort that charges for what they reach pays its share of the cost. Hotels, restaurants and shops never qualify. The page had said "no lifts, snowmaking, golf courses."
 
-The version 2.0 entry in this log made the first and third of these mistakes too, and is corrected below. The Why page was also brought up to version 3.3.
+Older entries in this log repeated these mistakes and are corrected too: the version 2.0 entry on the first and third points, and the version 3.1 entry on the second. The Why page was also brought up to version 3.3.
 
 ## Section-by-Section Analysis rewritten — December 13, 2026
 
@@ -63,7 +63,7 @@ Each of these was attacked by the review panel, fixed, and attacked again.
 
 - **No borrowing against buildings that don't exist yet.** New debt backed by property taxes must be covered 1.25 times by taxes from property that is already on the tax roll. Forecasts do not count. A building under construction counts only for the part already built, at the value the county assessor has already put on it.
 - **A bad-case forecast and a yearly report card.** The independent analysis must show what happens if everything takes one and a half times as long and is worth 25% less. After that, MIDA posts actual tax revenue next to the forecast every year.
-- **Ownership statements are checked.** A developer already had to list who owns it. Now the chief executive signs that list under oath, every large owner signs too, and the yearly audit compares the list with the company's own records. Above $5 million, the auditor reports first and the developer pays for the check. The list must say plainly when an owner is a public official or an official's relative, and which office.
+- **Ownership statements are checked.** A developer already had to list who owns it. Now the chief executive signs that list under penalty of law, every large owner signs too, and the yearly audit compares the list with the company's own records. Above $5 million, the auditor reports first and the developer pays for the check. The list must say plainly when an owner is a public official or an official's relative, and which office.
 
 **What was repaired (from 3.0)**
 
