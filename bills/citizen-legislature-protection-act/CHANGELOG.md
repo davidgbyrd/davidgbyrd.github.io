@@ -8,6 +8,13 @@ title: Change log — Citizen Legislature Protection Act
 
 This page records each version of the bill, what changed, and why.
 
+## Why page corrected — December 13, 2026
+
+Two sentences on the [Why this bill](why.md) page said more than the bill does. They were corrected. The bill text did not change.
+
+- **Barring the payer.** The ethics commission may bar the payer from government business for five years. The page had said the bill bars the payer. The commission decides.
+- **What has to be proved.** A violation rests on three core facts: the person's office, the payment, and the act. The bill also lists exceptions. The page had said "only three facts."
+
 ## v1.1 — December 13, 2026
 
 - **New chapter number.** The bill's sections are now numbered 67-29-101 through 67-29-601. Version 1.0 used Chapter 28 of Title 67, and that chapter number is already taken by a law passed in 2025. Chapter 29 is unused. No other word of the bill changed. The Legislature's attorneys assign the final number when a bill is opened.

@@ -8,6 +8,20 @@ title: Change log — MIDA Accountability Amendments
 
 This page records each version of the bill, what changed, and why.
 
+## Why page corrected — December 13, 2026
+
+Three sentences on the [Why this bill](why.md) page said more than the bill does. They were corrected. The bill text did not change.
+
+- **Who can run public infrastructure.** A public body can, and so can an operator chosen by open bidding. A regulated utility may own what it serves under its published rates. The page had said only "a public body runs."
+- **How the ownership list is signed.** It is signed under penalty of law. The page had said "under oath." The bill also accepts a signed declaration that carries the same penalty.
+- **Lifts and golf courses.** Ski lifts, gondolas, snowmaking and golf courses are not barred outright. They qualify only if the state, a county, a city or a public transit district owns them and runs them with its own employees, and a resort that charges for what they reach pays its share of the cost. Hotels, restaurants and shops never qualify. The page had said "no lifts, snowmaking, golf courses."
+
+The version 2.0 entry in this log made the first and third of these mistakes too, and is corrected below. The Why page was also brought up to version 3.3.
+
+## Section-by-Section Analysis rewritten — December 13, 2026
+
+- The [analysis page](analysis.md) was rewritten for version 3.3. It opens with how the money moves, follows one made-up project through every section, and adds tables for what public money can buy, which earlier commitments survive, and which deadline applies to which lawsuit. The bill text did not change.
+
 ## v3.3 — December 13, 2026
 
 The parts of the bill that were new in versions 3.1 and 3.2 were put through the same adversarial review as the rest, and the repairs were then tested a second time. This version carries those repairs. Nothing here changes what the bill sets out to do.
@@ -23,10 +37,6 @@ The parts of the bill that were new in versions 3.1 and 3.2 were put through the
 - **Smaller repairs.** A paid manager of a MIDA-owned commercial building is treated as using it for tax purposes. A board member with a stake in a bidder steps aside. A missed mailing can no longer keep land classified as military indefinitely. Audit and report costs outside the 5% cap are limited to actual cost. The borrowing pause cannot be avoided by alternating weak and strong years. A seasonal garage is judged on its real use after its first full season.
 
 **Why.** The two earlier versions were written quickly and had not been tested. Testing found that several of the new rules could be stepped around by timing, by relabeling money, or by describing a project loosely at the start.
-
-## Section-by-Section Analysis rewritten — December 13, 2026
-
-- The [analysis page](analysis.md) was rewritten for version 3.3. It opens with how the money moves, follows one made-up project through every section, and adds tables for what public money can buy, which earlier commitments survive, and which deadline applies to which lawsuit. The bill text did not change.
 
 ## Section-by-Section Analysis added — December 13, 2026
 
@@ -119,7 +129,7 @@ A full redraft. Version 1.0 was put through an adversarial review by an AI red t
 
 **Where the money can go**
 
-- **Public money pays for public infrastructure that the public owns and a public body runs.** Version 1.0 required public ownership but said nothing about who operates the asset or who has rights to it. Lifts, snowmaking, golf, lodging, restaurants and retail are excluded by name.
+- **Public money pays for public infrastructure that the public owns and that a public body or an independent operator runs.** Version 1.0 required public ownership but said nothing about who operates the asset or who has rights to it. Lodging, restaurants and retail are excluded by name. Lifts, snowmaking and golf qualify only when a state or local government owns them and runs them directly. *(Corrected December 13, 2026. This entry first said "a public body runs" and listed lifts, snowmaking and golf as excluded outright. The bill text was never that strict.)*
 - **Reimbursing a developer for infrastructure has real limits.** Payment is capped at the lower of actual cost or an independent engineer's estimate, the work must be competitively bid, it is paid once, and the public does not pay for infrastructure that serves only the developer's own land.
 - **Commitments can be enforced.** If a developer misses the commitments it made to get public money, it repays it, and part of each payment is held back until the commitments are met. Version 1.0 had a repayment clause that did not say how much was owed or how it would be collected.
 - **One energy tax rate.** Version 1.0 set a minimum rate. Version 2.0 instead requires the same rate in every off-base project area, set by a recorded vote of the board after a public hearing, with no rebates or side agreements. A uniform, public rate is harder to tailor to one company than a floor is.
