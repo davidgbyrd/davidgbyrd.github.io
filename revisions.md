@@ -11,7 +11,7 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 ### "Why this bill" pages corrected
 
-**What was revised.** Four sentences on the two "Why this bill" pages said more than the bills do. The MIDA page now says public infrastructure may be run by a public body or an operator chosen by open bidding, or owned by a regulated utility, and that the ownership list is signed under penalty of law. The Citizen Legislature page now says the ethics commission may bar the payer for five years, and that a violation rests on three core facts with listed exceptions.
+**What was revised.** Four sentences on the two "Why this bill" pages said more than the bills do. The MIDA page now says public infrastructure may be run by a public body or an operator chosen by open bidding, or owned by a regulated utility, and that the ownership list is signed under penalty of law. The Citizen Legislature page now says the ethics commission may bar the payer for five years, and that a violation rests on three core facts with listed exceptions. The MIDA page was also brought up to version 3.3: the governor's approval line, the comparison table and the paragraph on how the bill was tested.
 
 **Why.** The explanation pages should say exactly what the bill text says. No bill text changed.
 

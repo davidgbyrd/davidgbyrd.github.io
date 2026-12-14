@@ -35,7 +35,7 @@ The bill keeps MIDA's tools for real military projects and limits everything els
 - **Makes promises enforceable.** If a developer misses the commitments it made to get public money, it pays the money back. Part of each payment is held until the commitments are met.
 - **No borrowing against buildings that don't exist yet.** New debt backed by property taxes must be covered 1.25 times by taxes from property already on the tax roll. If revenue falls well short of the forecast two years in a row, new borrowing stops until the local governments vote again.
 - **Sets one energy tax rate for everyone.** The rate is the same in every off-base project area, it is set by a recorded vote of the MIDA board after a public hearing, and no company gets a rebate or a side agreement.
-- **Requires the governor's written approval,** with published reasons, for a new off-base project area or a large financing.
+- **Requires the governor's written approval,** with published reasons, for a new off-base project area, a large financing, or any new deal on land that stops being military land.
 - **Keeps developers and lobbyists off the deciding bodies.** A developer may apply and negotiate, but may not sit on, staff or appoint the body that decides. Recent lobbyists are barred. Members with a conflict step aside.
 - **Opens the books.** The state auditor picks the auditor. Nondisclosure agreements about public financing are void. The terms of a deal are posted 30 days before the vote, and a developer must disclose who actually owns it. That list is signed under penalty of law and checked against the company's own records. Hiding a public official who has a stake means paying the money back and a five-year ban.
 - **Follows the money.** The same rules apply to every district, subsidiary and other entity MIDA creates or controls, so the limits cannot be avoided by moving a deal to a different entity.
@@ -53,7 +53,7 @@ The bill keeps MIDA's tools for real military projects and limits everything els
 |---|---|---|
 | Tax capture | Up to 75% for 25 years, plus 15 more | 50% for 20 years, no extension, no school taxes |
 | What counts as military land | Includes land MIDA itself owns or leases "for the benefit of the military" | Federal military land, and Guard land the Guard actually occupies |
-| Use of the money | Includes development of private land and promotion of private projects | Publicly owned, publicly run infrastructure |
+| Use of the money | Includes development of private land and promotion of private projects | Publicly owned infrastructure that is open to the public |
 | Local consent | MIDA may act as the consenting local government | Each local government votes on its own share |
 | Board's finding of public benefit | Final | Reviewable by a court |
 | Energy tax | Set project by project, up to 6% | One rate, set in public, no rebates |
@@ -74,7 +74,7 @@ That is limited government and local control written into statute, and it protec
 
 ## How this version was tested
 
-Version 1.0 was reviewed by an AI red team, with each reviewer assigned to read the bill the way a specialist on the other side would: bond counsel, a land title lawyer, a tax increment consultant, a lobbyist, a constitutional litigator, a developer's compliance officer, a political strategist and a fiscal analyst. Their job was to find ways around the bill. Version 2.0 is the result. The citations to existing Utah law were then checked against the current code on December 12, 2026. The [change log](CHANGELOG.md) describes what changed and why.
+Version 1.0 was reviewed by an AI red team, with each reviewer assigned to read the bill the way a specialist on the other side would: bond counsel, a land title lawyer, a tax increment consultant, a lobbyist, a constitutional litigator, a developer's compliance officer, a political strategist and a fiscal analyst. Their job was to find ways around the bill. Version 2.0 was the result. Each later version repeated the process on whatever text was new, and the repairs were tested a second time before they went in. Version 3.3 carries the latest round. The citations to existing Utah law were then checked against the current code on December 12, 2026. The [change log](CHANGELOG.md) describes what changed and why.
 
 ## Sources
 
