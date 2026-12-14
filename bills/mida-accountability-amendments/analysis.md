@@ -6,7 +6,7 @@ guide: true
 [← Bill text](index.md) · [Why this bill](why.md) · [Change log](CHANGELOG.md)
 
 
-<div class="guide" id="guide"><p class="eyebrow">MIDA Accountability Amendments &nbsp; / &nbsp; v3.3</p><h1>Section-by-Section Analysis</h1><p class="intro">Who can commit local taxes, what can those taxes buy, and what happens if a promise falls short?</p><p class="small">Guide to the December 13, 2026 citizen draft. These explanations describe what the draft would do if enacted. Examples are hypothetical. The bill text controls.</p>
+<div class="guide" id="guide"><p class="eyebrow">MIDA Accountability Amendments &nbsp; / &nbsp; v3.4</p><h1>Section-by-Section Analysis</h1><p class="intro">Who can commit local taxes, what can those taxes buy, and what happens if a promise falls short?</p><p class="small">Guide to the December 13, 2026 citizen draft. These explanations describe what the draft would do if enacted. Examples are hypothetical. The bill text controls.</p>
 <nav class="index" aria-label="Protection index">
 <h2>Find a protection</h2><div><b>Start here</b><span><a href="#basics">How the money moves</a></span></div><div><b>Military land and benefits</b><span><a href="#note-1">Sec. 1</a> <a href="#note-2">Sec. 2</a> <a href="#note-5">Sec. 5</a></span></div><div><b>Local budgets and school taxes</b><span><a href="#note-3">Sec. 3</a> <a href="#note-4">Sec. 4</a> <a href="#note-8">Sec. 8</a></span></div><div><b>Debt and existing commitments</b><span><a href="#note-3">Sec. 3</a> <a href="#note-4">Sec. 4</a> <a href="#note-12">Sec. 12</a> <a href="#note-14">Sec. 14</a> <a href="#note-15">Sec. 15</a></span></div><div><b>Infrastructure price and delivery</b><span><a href="#note-5">Sec. 5</a> <a href="#note-6">Sec. 6</a> <a href="#note-7">Sec. 7</a></span></div><div><b>Independent decisions and oversight</b><span><a href="#note-4">Sec. 4</a> <a href="#note-9">Sec. 9</a> <a href="#note-10">Sec. 10</a></span></div><div><b>Public records and recovery</b><span><a href="#note-7">Sec. 7</a> <a href="#note-11">Sec. 11</a> <a href="#note-13">Sec. 13</a></span></div></nav>
 <div class="tools"></div>
@@ -18,7 +18,7 @@ guide: true
 <p>Imagine a county collects $3 million in property tax from a designated area. At the same tax rates, the property would generate $2 million at its original taxable value. The difference, $1 million, is the county’s share of what Utah law calls the <strong>property tax allocation</strong>, often called the tax increment. The county’s levy is its own property tax charge. Other taxing bodies have separate levies.</p>
 <p>If the county commits half of that $1 million to MIDA, $500,000 goes toward the project. That leaves $2.5 million before any separate payments for services or other obligations. The allocation changes where the tax goes. By itself, it does not change the property owner’s bill.</p>
 <h3>What would change outside qualifying military land?</h3>
-<table><thead><tr><th scope="col">Question</th><th scope="col">Utah law used for comparison</th><th scope="col">Citizen draft v3.3</th></tr></thead><tbody>
+<table><thead><tr><th scope="col">Question</th><th scope="col">Utah law used for comparison</th><th scope="col">Citizen draft v3.4</th></tr></thead><tbody>
 <tr><td>How much can MIDA collect?</td><td>Generally up to 75% of the increment.</td><td>Up to 50% from each eligible levy. School district and public education levies contribute zero under the new rule.</td></tr>
 <tr><td>When does collection end?</td><td>Generally 25 years from the first receipt for each parcel. The board can add up to 15 years on a significant-benefit finding.</td><td>One 20-tax-year period for the nonmilitary area. It can start before the first receipt. A parcel added later may have only a few years left.</td></tr>
 <tr><td>Who agrees?</td><td>The project plan process covers consent to include land. Utah also gives MIDA a general local-consent role in project areas.</td><td>Each affected taxing body decides separately whether to commit its revenue. MIDA cannot give that consent for it.</td></tr>
@@ -45,7 +45,7 @@ guide: true
 <p>Narrowing coverage to checks MIDA writes directly would cut out parts of the financing chain that the spending and disclosure rules expressly reach.</p>
 <div class="tail"><strong>Read together</strong>
 <p>Section 2 uses the land definition to choose a financing regime. Section 11 uses the ownership definition to identify the people the public can see.</p><a href="#note-2">Sec. 2</a> <a href="#note-5">Sec. 5</a> <a href="#note-11">Sec. 11</a> <a href="#note-12">Sec. 12</a> <a href="#note-15">Sec. 15</a></div></details>
-<div class="tail screen"><a href="./#L86">Section 1 · L86–356</a><a href="./#L106">Ownership · L106</a><a href="./#L154">Services and land · L154</a><a href="./#L207">Execution · L207</a><a href="./#L240">Private rights · L240</a><a href="./#L269">Participants · L269</a><a href="./#L309">Public financing · L309</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L91">Section 1 · L91–361</a><a href="./#L111">Ownership · L111</a><a href="./#L159">Services and land · L159</a><a href="./#L212">Execution · L212</a><a href="./#L245">Private rights · L245</a><a href="./#L274">Participants · L274</a><a href="./#L314">Public financing · L314</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-2"><div class="ref">Section 2 &nbsp; / &nbsp; § 63H-1-902</div>
 <h2>Which land qualifies for installation treatment?</h2>
@@ -65,7 +65,7 @@ guide: true
 <p>Without the continuing eligibility test, the initial resolution would say little about how to treat later changes in ownership or use.</p>
 <div class="tail"><strong>Read together</strong>
 <p>Section 3 sets the remaining tax period. Section 9 supplies the approval process even for a small new covered agreement on reclassified land.</p><a href="#note-1">Sec. 1</a> <a href="#note-3">Sec. 3</a> <a href="#note-5">Sec. 5</a> <a href="#note-9">Sec. 9</a> <a href="#note-12">Sec. 12</a></div></details>
-<div class="tail screen"><a href="./#L357">Section 2 · L357–473</a><a href="./#L359">Transition · L359</a><a href="./#L371">Evidence · L371</a><a href="./#L398">Challenge · L398</a><a href="./#L417">Reclassification · L417</a><a href="./#L447">Existing pledges · L447</a><a href="./#L469">Exceptions · L469</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L362">Section 2 · L362–478</a><a href="./#L364">Transition · L364</a><a href="./#L376">Evidence · L376</a><a href="./#L403">Challenge · L403</a><a href="./#L422">Reclassification · L422</a><a href="./#L452">Existing pledges · L452</a><a href="./#L474">Exceptions · L474</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-3"><div class="ref">Section 3 &nbsp; / &nbsp; § 63H-1-903</div>
 <h2>How much can MIDA collect and borrow?</h2>
@@ -97,7 +97,7 @@ guide: true
 <p>A percentage cap limits receipts. Without the separate coverage test, the cap alone would say nothing about the size of the repayment schedule.</p>
 <div class="tail"><strong>Read together</strong>
 <p>Section 4 supplies the local vote that can reduce the amount further. Section 12 determines which earlier pledges must still be honored.</p><a href="#note-2">Sec. 2</a> <a href="#note-4">Sec. 4</a> <a href="#note-9">Sec. 9</a> <a href="#note-12">Sec. 12</a> <a href="#note-13">Sec. 13</a></div></details>
-<div class="tail screen"><a href="./#L474">Section 3 · L474–649</a><a href="./#L478">Caps and clock · L478</a><a href="./#L507">Services · L507</a><a href="./#L532">Tax base · L532</a><a href="./#L552">Shared limit · L552</a><a href="./#L565">Debt calculation · L565</a><a href="./#L597">Coverage · L597</a><a href="./#L623">Posting and exceptions · L623</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L479">Section 3 · L479–654</a><a href="./#L483">Caps and clock · L483</a><a href="./#L512">Services · L512</a><a href="./#L537">Tax base · L537</a><a href="./#L557">Shared limit · L557</a><a href="./#L570">Debt calculation · L570</a><a href="./#L602">Coverage · L602</a><a href="./#L628">Posting and exceptions · L628</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-4"><div class="ref">Section 4 &nbsp; / &nbsp; § 63H-1-904</div>
 <h2>Who can commit local taxes?</h2>
@@ -129,7 +129,7 @@ guide: true
 <p>A hearing alone lets the public comment. The fresh vote gives the body that bears the cost a decision on the changed terms.</p>
 <div class="tail"><strong>Read together</strong>
 <p>Section 3 caps the request, Section 7 turns the projections into commitments and Section 10 supplies audited receipts for the borrowing test.</p><a href="#note-3">Sec. 3</a> <a href="#note-7">Sec. 7</a> <a href="#note-9">Sec. 9</a> <a href="#note-10">Sec. 10</a> <a href="#note-12">Sec. 12</a></div></details>
-<div class="tail screen"><a href="./#L650">Section 4 · L650–918</a><a href="./#L653">Consent · L653</a><a href="./#L673">Forecast · L673</a><a href="./#L703">Selection · L703</a><a href="./#L756">Changes · L756</a><a href="./#L790">Consequences · L790</a><a href="./#L825">Withdrawal · L825</a><a href="./#L848">Equal request · L848</a><a href="./#L875">Receipts · L875</a><a href="./#L897">Borrowing pause · L897</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L655">Section 4 · L655–923</a><a href="./#L658">Consent · L658</a><a href="./#L678">Forecast · L678</a><a href="./#L708">Selection · L708</a><a href="./#L761">Changes · L761</a><a href="./#L795">Consequences · L795</a><a href="./#L830">Withdrawal · L830</a><a href="./#L853">Equal request · L853</a><a href="./#L880">Receipts · L880</a><a href="./#L902">Borrowing pause · L902</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-5"><div class="ref">Section 5 &nbsp; / &nbsp; § 63H-1-905</div>
 <h2>What can public money buy?</h2>
@@ -156,7 +156,7 @@ guide: true
 <p>An ownership-only test would lose the distinction between a public facility people can actually use and one whose access a private operator controls.</p>
 <div class="tail"><strong>Read together</strong>
 <p>Section 6 limits what a participant can receive for an eligible transfer. Section 10 checks the receipts behind a qualifying stay.</p><a href="#note-1">Sec. 1</a> <a href="#note-6">Sec. 6</a> <a href="#note-7">Sec. 7</a> <a href="#note-10">Sec. 10</a> <a href="#note-13">Sec. 13</a></div></details>
-<div class="tail screen"><a href="./#L919">Section 5 · L919–1116</a><a href="./#L921">Permitted uses · L921</a><a href="./#L958">Private benefits · L958</a><a href="./#L976">Military stays · L976</a><a href="./#L986">Infrastructure · L986</a><a href="./#L1012">Recreation · L1012</a><a href="./#L1033">Operation · L1033</a><a href="./#L1054">County · L1054</a><a href="./#L1082">Shared facilities · L1082</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L924">Section 5 · L924–1121</a><a href="./#L926">Permitted uses · L926</a><a href="./#L963">Private benefits · L963</a><a href="./#L981">Military stays · L981</a><a href="./#L991">Infrastructure · L991</a><a href="./#L1017">Recreation · L1017</a><a href="./#L1038">Operation · L1038</a><a href="./#L1059">County · L1059</a><a href="./#L1087">Shared facilities · L1087</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-6"><div class="ref">Section 6 &nbsp; / &nbsp; § 63H-1-905.1</div>
 <h2>How much can a developer be reimbursed?</h2>
@@ -174,7 +174,7 @@ guide: true
 <p>A competitive award alone does not establish what the public should reimburse. The independent ceiling also protects against an unusually thin bidding field.</p>
 <div class="tail"><strong>Read together</strong>
 <p>First apply Section 5 to the facility. Then apply this cost test. A fair price cannot make an ineligible facility eligible.</p><a href="#note-5">Sec. 5</a> <a href="#note-7">Sec. 7</a> <a href="#note-10">Sec. 10</a> <a href="#note-13">Sec. 13</a></div></details>
-<div class="tail screen"><a href="./#L1117">Section 6 · L1117–1227</a><a href="./#L1120">Cost formula · L1120</a><a href="./#L1134">Exclusions · L1134</a><a href="./#L1164">Conveyance · L1164</a><a href="./#L1189">Continuing limits · L1189</a><a href="./#L1197">Bids · L1197</a><a href="./#L1209">Engineer · L1209</a><a href="./#L1218">Records · L1218</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L1122">Section 6 · L1122–1232</a><a href="./#L1125">Cost formula · L1125</a><a href="./#L1139">Exclusions · L1139</a><a href="./#L1169">Conveyance · L1169</a><a href="./#L1194">Continuing limits · L1194</a><a href="./#L1202">Bids · L1202</a><a href="./#L1214">Engineer · L1214</a><a href="./#L1223">Records · L1223</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-7"><div class="ref">Section 7 &nbsp; / &nbsp; § 63H-1-905.2</div>
 <h2>What happens if the promised benefits fall short?</h2>
@@ -193,7 +193,7 @@ guide: true
 <p>Without a statutory repayment duty, the public would lose this express right for authorized plaintiffs outside the agreement to pursue the amount due.</p>
 <div class="tail"><strong>Read together</strong>
 <p>Section 4 records the original forecast. Section 9 records the governor’s findings. Both can set a minimum commitment enforceable under Section 13.</p><a href="#note-4">Sec. 4</a> <a href="#note-5">Sec. 5</a> <a href="#note-6">Sec. 6</a> <a href="#note-9">Sec. 9</a> <a href="#note-13">Sec. 13</a></div></details>
-<div class="tail screen"><a href="./#L1228">Section 7 · L1228–1308</a><a href="./#L1230">Coverage · L1230</a><a href="./#L1239">Measures · L1239</a><a href="./#L1250">Minimum promises · L1250</a><a href="./#L1258">Formula · L1258</a><a href="./#L1272">Changes · L1272</a><a href="./#L1278">Liability · L1278</a><a href="./#L1294">Retention · L1294</a><a href="./#L1299">Reporting · L1299</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L1233">Section 7 · L1233–1313</a><a href="./#L1235">Coverage · L1235</a><a href="./#L1244">Measures · L1244</a><a href="./#L1255">Minimum promises · L1255</a><a href="./#L1263">Formula · L1263</a><a href="./#L1277">Changes · L1277</a><a href="./#L1283">Liability · L1283</a><a href="./#L1299">Retention · L1299</a><a href="./#L1304">Reporting · L1304</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-8"><div class="ref">Section 8 &nbsp; / &nbsp; § 63H-1-905.5</div>
 <h2>Can one taxpayer negotiate a better rate?</h2>
@@ -207,7 +207,7 @@ guide: true
 <p>A common rate alone would leave the amount ultimately paid unclear. The rebate rule protects the same principle after collection.</p>
 <div class="tail"><strong>Read together</strong>
 <p>Section 12 determines whether an existing agreement qualifies for the protected-rate exception.</p><a href="#note-1">Sec. 1</a> <a href="#note-12">Sec. 12</a> <a href="#note-13">Sec. 13</a></div></details>
-<div class="tail screen"><a href="./#L1309">Section 8 · L1309–1335</a><a href="./#L1311">Uniformity · L1311</a><a href="./#L1319">Hearings · L1319</a><a href="./#L1330">Exceptions · L1330</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L1314">Section 8 · L1314–1340</a><a href="./#L1316">Uniformity · L1316</a><a href="./#L1324">Hearings · L1324</a><a href="./#L1335">Exceptions · L1335</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-9"><div class="ref">Section 9 &nbsp; / &nbsp; § 63H-1-906</div>
 <h2>When must the governor approve a deal?</h2>
@@ -238,7 +238,7 @@ guide: true
 <p>Removing the combined calculation would turn a test of total exposure into a test of individual transactions.</p>
 <div class="tail"><strong>Read together</strong>
 <p>The governor evaluates the local resolutions from Section 4 and the financial commitments behind Section 7. Approval cannot supply a missing local vote.</p><a href="#note-2">Sec. 2</a> <a href="#note-4">Sec. 4</a> <a href="#note-7">Sec. 7</a> <a href="#note-12">Sec. 12</a></div></details>
-<div class="tail screen"><a href="./#L1336">Section 9 · L1336–1429</a><a href="./#L1338">Approval · L1338</a><a href="./#L1354">Calculation · L1354</a><a href="./#L1373">Plan · L1373</a><a href="./#L1397">Request · L1397</a><a href="./#L1406">Findings · L1406</a><a href="./#L1419">Decision · L1419</a><a href="./#L1426">Analysis · L1426</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L1341">Section 9 · L1341–1434</a><a href="./#L1343">Approval · L1343</a><a href="./#L1359">Calculation · L1359</a><a href="./#L1378">Plan · L1378</a><a href="./#L1402">Request · L1402</a><a href="./#L1411">Findings · L1411</a><a href="./#L1424">Decision · L1424</a><a href="./#L1431">Analysis · L1431</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-10"><div class="ref">Section 10 &nbsp; / &nbsp; § 63H-1-907</div>
 <h2>Who makes decisions and checks the books?</h2>
@@ -259,7 +259,7 @@ guide: true
 <p>Recusal deals with individual decisions. Removing the separate eligibility rule would lose the broader protection over who can hold a deciding position.</p>
 <div class="tail"><strong>Read together</strong>
 <p>Section 11 makes the communications log public. Section 13 distinguishes a challenge to a decision from a challenge to the financing it approved.</p><a href="#note-1">Sec. 1</a> <a href="#note-4">Sec. 4</a> <a href="#note-6">Sec. 6</a> <a href="#note-11">Sec. 11</a> <a href="#note-13">Sec. 13</a></div></details>
-<div class="tail screen"><a href="./#L1430">Section 10 · L1430–1635</a><a href="./#L1435">Audit · L1435</a><a href="./#L1461">Lobbying · L1461</a><a href="./#L1478">Participant ties · L1478</a><a href="./#L1513">Transition · L1513</a><a href="./#L1542">Vacancy · L1542</a><a href="./#L1565">Recusal · L1565</a><a href="./#L1590">Alternates · L1590</a><a href="./#L1606">Contacts · L1606</a><a href="./#L1630">Delegation · L1630</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L1435">Section 10 · L1435–1640</a><a href="./#L1440">Audit · L1440</a><a href="./#L1466">Lobbying · L1466</a><a href="./#L1483">Participant ties · L1483</a><a href="./#L1518">Transition · L1518</a><a href="./#L1547">Vacancy · L1547</a><a href="./#L1570">Recusal · L1570</a><a href="./#L1595">Alternates · L1595</a><a href="./#L1611">Contacts · L1611</a><a href="./#L1635">Delegation · L1635</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-11"><div class="ref">Section 11 &nbsp; / &nbsp; § 63H-1-907.5</div>
 <h2>What can the public see before a vote?</h2>
@@ -285,7 +285,7 @@ guide: true
 <p>A published name alone cannot establish who controls the recipient. The records check lets an independent reviewer compare the statement to company documents.</p>
 <div class="tail"><strong>Read together</strong>
 <p>Section 10 supplies the audit process. Section 13 identifies who can pursue repayment for omitted ownership information.</p><a href="#note-1">Sec. 1</a> <a href="#note-4">Sec. 4</a> <a href="#note-10">Sec. 10</a> <a href="#note-12">Sec. 12</a> <a href="#note-13">Sec. 13</a></div></details>
-<div class="tail screen"><a href="./#L1636">Section 11 · L1636–1815</a><a href="./#L1640">Confidentiality · L1640</a><a href="./#L1658">Publication · L1658</a><a href="./#L1671">Changes · L1671</a><a href="./#L1686">Exceptions · L1686</a><a href="./#L1699">Statement · L1699</a><a href="./#L1718">Errors · L1718</a><a href="./#L1739">Audit · L1739</a><a href="./#L1764">Omission · L1764</a><a href="./#L1795">Inquiry · L1795</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L1641">Section 11 · L1641–1820</a><a href="./#L1645">Confidentiality · L1645</a><a href="./#L1663">Publication · L1663</a><a href="./#L1676">Changes · L1676</a><a href="./#L1691">Exceptions · L1691</a><a href="./#L1704">Statement · L1704</a><a href="./#L1723">Errors · L1723</a><a href="./#L1744">Audit · L1744</a><a href="./#L1769">Omission · L1769</a><a href="./#L1800">Inquiry · L1800</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-12"><div class="ref">Section 12 &nbsp; / &nbsp; § 63H-1-908</div>
 <h2>Which earlier commitments survive?</h2>
@@ -315,7 +315,7 @@ guide: true
 <p>Removing the distinction between mandatory and discretionary spending would obscure how much money is committed and how much remains available for public choices.</p>
 <div class="tail"><strong>Read together</strong>
 <p>Section 1 defines execution. Section 14 supplies the end of the interim window. Section 15 identifies the part that reaches back.</p><a href="#note-1">Sec. 1</a> <a href="#note-2">Sec. 2</a> <a href="#note-3">Sec. 3</a> <a href="#note-8">Sec. 8</a> <a href="#note-13">Sec. 13</a> <a href="#note-14">Sec. 14</a> <a href="#note-15">Sec. 15</a></div></details>
-<div class="tail screen"><a href="./#L1816">Section 12 · L1816–2026</a><a href="./#L1819">New actions · L1819</a><a href="./#L1844">Required revenue · L1844</a><a href="./#L1854">Findings · L1854</a><a href="./#L1868">Interim rights · L1868</a><a href="./#L1881">Bondholders · L1881</a><a href="./#L1896">Proceeds · L1896</a><a href="./#L1917">Protection · L1917</a><a href="./#L1955">Discretion · L1955</a><a href="./#L1962">Refinancing · L1962</a><a href="./#L1981">Default · L1981</a><a href="./#L2001">Retirement · L2001</a><a href="./#L2012">Evasion · L2012</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L1821">Section 12 · L1821–2031</a><a href="./#L1824">New actions · L1824</a><a href="./#L1849">Required revenue · L1849</a><a href="./#L1859">Findings · L1859</a><a href="./#L1873">Interim rights · L1873</a><a href="./#L1886">Bondholders · L1886</a><a href="./#L1901">Proceeds · L1901</a><a href="./#L1922">Protection · L1922</a><a href="./#L1960">Discretion · L1960</a><a href="./#L1967">Refinancing · L1967</a><a href="./#L1986">Default · L1986</a><a href="./#L2006">Retirement · L2006</a><a href="./#L2017">Evasion · L2017</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-13"><div class="ref">Section 13 &nbsp; / &nbsp; § 63H-1-909</div>
 <h2>Who can sue, and what can a court do?</h2>
@@ -342,7 +342,7 @@ guide: true
 <p>Without a named enforcement route, a taxing body that never signed the developer’s agreement would lose this express means of pursuing performance repayment.</p>
 <div class="tail"><strong>Read together</strong>
 <p>Section 7 directs money recovered for missed commitments to the taxing entities or source fund. Other recoveries follow Section 13’s own distribution rules.</p><a href="#note-4">Sec. 4</a> <a href="#note-7">Sec. 7</a> <a href="#note-10">Sec. 10</a> <a href="#note-11">Sec. 11</a> <a href="#note-12">Sec. 12</a></div></details>
-<div class="tail screen"><a href="./#L2027">Section 13 · L2027–2123</a><a href="./#L2029">Plaintiffs · L2029</a><a href="./#L2040">Orders · L2040</a><a href="./#L2054">Ownership remedy · L2054</a><a href="./#L2062">Distribution · L2062</a><a href="./#L2067">Time limits · L2067</a><a href="./#L2076">Invalidity · L2076</a><a href="./#L2088">Notice · L2088</a><a href="./#L2106">Purchasers · L2106</a><a href="./#L2111">Suppliers · L2111</a><a href="./#L2119">Immunity · L2119</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L2032">Section 13 · L2032–2128</a><a href="./#L2034">Plaintiffs · L2034</a><a href="./#L2045">Orders · L2045</a><a href="./#L2059">Ownership remedy · L2059</a><a href="./#L2067">Distribution · L2067</a><a href="./#L2072">Time limits · L2072</a><a href="./#L2081">Invalidity · L2081</a><a href="./#L2093">Notice · L2093</a><a href="./#L2111">Purchasers · L2111</a><a href="./#L2116">Suppliers · L2116</a><a href="./#L2124">Immunity · L2124</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-14"><div class="ref">Section 14</div>
 <h2>When would the rules begin?</h2>
@@ -358,7 +358,7 @@ guide: true
 <p>Changing the start date also changes the length of the interim window in Section 12 and the start of several compliance periods.</p>
 <div class="tail"><strong>Read together</strong>
 <p>Section 10 counts forward from this date. Section 12 also uses it to separate interim commitments from later transactions.</p><a href="#note-1">Sec. 1</a> <a href="#note-10">Sec. 10</a> <a href="#note-12">Sec. 12</a> <a href="#note-15">Sec. 15</a></div></details>
-<div class="tail screen"><a href="./#L2124">Section 14 · L2124–2131</a><a href="./#L2124">Effective date · L2124</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L2129">Section 14 · L2129–2136</a><a href="./#L2129">Effective date · L2129</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="note-15"><div class="ref">Section 15</div>
 <h2>What reaches back to December 2, 2026?</h2>
@@ -374,11 +374,11 @@ guide: true
 <p>Section 12 also declares retrospective intent. Editing only the final clause would leave that internal direction in place. The two provisions should be read together.</p>
 <div class="tail"><strong>Read together</strong>
 <p>Read Section 1 for the date and Section 12 for the obligations and rights that fall inside the window.</p><a href="#note-1">Sec. 1</a> <a href="#note-12">Sec. 12</a> <a href="#note-14">Sec. 14</a></div></details>
-<div class="tail screen"><a href="./#L2132">Section 15 · L2132–2134</a><a href="./#L154">Cutoff · L154</a><a href="./#L644">Earlier tax years · L644</a><a href="./#L1854">Findings · L1854</a><a href="./#L1868">Interim transactions · L1868</a><a href="./#L1913">Retrospective clause · L1913</a><a href="./#L2132">Section 15 · L2132</a></div><a class="back" href="#guide">↑ Protection index</a>
+<div class="tail screen"><a href="./#L2137">Section 15 · L2137–2139</a><a href="./#L159">Cutoff · L159</a><a href="./#L649">Earlier tax years · L649</a><a href="./#L1859">Findings · L1859</a><a href="./#L1873">Interim transactions · L1873</a><a href="./#L1918">Retrospective clause · L1918</a><a href="./#L2137">Section 15 · L2137</a></div><a class="back" href="#guide">↑ Protection index</a>
 </section>
 <section class="note" id="sources"><div class="ref">Source notes</div>
 <h2>Where the comparisons come from</h2>
-<p><a href="./">Citizen draft · v3.3</a>: All 15 sections. Line references follow the 2,134-line version reviewed on December 13, 2026. If the page changes, use the section numbers to check the new language.</p>
+<p><a href="./">Citizen draft · v3.4</a>: All 15 sections. Line references follow the 2,139-line version reviewed on December 13, 2026. If the page changes, use the section numbers to check the new language.</p>
 <p><a href="https://le.utah.gov/xcode/Title63H/Chapter1/C63H-1_1800010118000101.pdf">Utah Code · Title 63H, Chapter 1</a>: See §§ 102, 201–202 and 401 for definitions, authority and project consent, §§ 501–502 for receipts and spending, and § 704 for existing audit duties.</p>
 <p><a href="https://le.utah.gov/xcode/Title63H/Chapter1/C63H-1-S501_2026050620260506.pdf">Utah Code · § 63H-1-501, effective May 6, 2026</a>: Subsections (1) and (2) set the existing percentage, parcel timing and treatment of certain improved portions. Subsections (4)–(6) address private parcel payments, distribution and resolutions.</p>
 <a class="back" href="#guide">↑ Protection index</a>

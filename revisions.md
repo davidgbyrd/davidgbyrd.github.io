@@ -9,6 +9,14 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 ## December 13, 2026
 
+### MIDA Accountability Amendments: version 3.4
+
+**What was revised.** Only the summary at the top of the bill. It said public money is limited to infrastructure "a public entity owns and operates," and it named two kinds of plaintiff. The bill text allows a utility to own what it serves and an independent operator chosen by open bidding to run public infrastructure, and it lets three kinds of plaintiff sue. The summary now matches. No rule in the bill changed.
+
+**Why.** The summary should say what the text says.
+
+[Full change log](/bills/mida-accountability-amendments/CHANGELOG.html)
+
 ### MIDA Section-by-Section Analysis rewritten
 
 **What was revised.** The [analysis page](/bills/mida-accountability-amendments/analysis.html) for the MIDA bill is new and about twice as long. It now opens with how the money moves: what a tax increment is, and what changes from current law. One made-up project, Canyon Junction, runs through every section as the example. Tables show what public money can and cannot buy, which earlier commitments survive, and which deadline applies to which kind of lawsuit. Rules the old page only hinted at are now stated outright, such as the requirement that tax revenue cover debt payments 1.25 times, and the named list of ski lifts, gondolas, snowmaking and golf courses that must be publicly run. The index, the links between sections and the links to bill lines are kept.

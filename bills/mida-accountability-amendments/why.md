@@ -6,7 +6,7 @@ title: Why the MIDA Accountability Amendments
 
 [← Bill text](index.md) · [Section-by-Section Analysis](analysis.md) · [Change log](CHANGELOG.md)
 
-*This page describes version 3.3 of the bill.*
+*This page describes version 3.4 of the bill.*
 
 ## The problem
 

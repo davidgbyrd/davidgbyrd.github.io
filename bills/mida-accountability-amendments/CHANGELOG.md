@@ -8,6 +8,17 @@ title: Change log — MIDA Accountability Amendments
 
 This page records each version of the bill, what changed, and why.
 
+## v3.4 — December 13, 2026
+
+One change, to the summary at the top of the bill (the "long title"). No rule in the bill changed.
+
+- **What public money can pay for.** The summary said public money is limited "to infrastructure that a public entity owns and operates." The bill itself has always allowed a little more than that. A regulated utility may own what it serves, an independent operator chosen by open bidding may run public infrastructure, and the money may also go to a short list of other uses such as services and audits. The summary now says so. It also now says that ski lifts, golf courses and similar recreation facilities must be publicly owned and publicly run.
+- **Who can enforce the bill.** The summary named two kinds of plaintiff. The bill has three: a local government whose taxes are being used, any other local government that taxes property in the project area or on land the money benefits, and the county or district attorney. The summary now lists all three.
+
+**Why.** The summary should say what the text says. The same wording was corrected on the Why page earlier in the day.
+
+The summary is five lines longer, so every line number after it moved down by five. The links on the analysis page were updated to match.
+
 ## Why page corrected — December 13, 2026
 
 Three sentences on the [Why this bill](why.md) page said more than the bill does. They were corrected. The bill text did not change.
