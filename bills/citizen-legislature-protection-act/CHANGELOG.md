@@ -8,6 +8,14 @@ title: Change log — Citizen Legislature Protection Act
 
 This page records each version of the bill, what changed, and why.
 
+## v1.2 — December 13, 2026
+
+One change, to the summary at the top of the bill (the "long title"). No rule in the bill changed.
+
+- **Barring the payer.** The summary said the bill "debars the recipient for five years." The bill text says the ethics commission may do that. It decides case by case. The summary now says the bill "authorizes the commission to debar the recipient for five years."
+
+**Why.** The summary should say what the text says. The same wording was corrected on the Why page earlier in the day.
+
 ## Why page corrected — December 13, 2026
 
 Two sentences on the [Why this bill](why.md) page said more than the bill does. They were corrected. The bill text did not change.

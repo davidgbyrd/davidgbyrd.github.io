@@ -28,7 +28,7 @@ description: Draft Utah legislation by David G. Byrd, a private citizen, each bi
 </div>
 
 <div class="card">
-  <div class="meta"><span class="pill session">2027 General Session</span><span class="pill status">Seeking sponsor</span><span>v1.1 · Dec 13, 2026</span></div>
+  <div class="meta"><span class="pill session">2027 General Session</span><span class="pill status">Seeking sponsor</span><span>v1.2 · Dec 13, 2026</span></div>
   <h2><a href="bills/citizen-legislature-protection-act/">Citizen Legislature Protection Act</a></h2>
   <p class="summary">Bars legislators and other public officials from being paid to influence government decisions, with no need to prove a corrupt agreement.</p>
   <ul>

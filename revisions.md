@@ -9,6 +9,14 @@ What was revised, and why. Each bill also keeps its own change log with the full
 
 ## December 13, 2026
 
+### Citizen Legislature Protection Act: version 1.2
+
+**What was revised.** Only the summary at the top of the bill. It said the bill "debars the recipient for five years." The text says the ethics commission may bar the recipient, case by case. The summary now says the bill authorizes the commission to do it. No rule in the bill changed.
+
+**Why.** The summary should say what the text says.
+
+[Full change log](/bills/citizen-legislature-protection-act/CHANGELOG.html)
+
 ### MIDA Accountability Amendments: version 3.4
 
 **What was revised.** Only the summary at the top of the bill. It said public money is limited to infrastructure "a public entity owns and operates," and it named two kinds of plaintiff. The bill text allows a utility to own what it serves and an independent operator chosen by open bidding to run public infrastructure, and it lets three kinds of plaintiff sue. The summary now matches. No rule in the bill changed.

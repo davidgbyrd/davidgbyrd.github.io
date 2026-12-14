@@ -6,7 +6,7 @@ title: Citizen Legislature Protection Act
 
 **2027 General Session, State of Utah. Citizen draft, prepared for sponsor review.**
 
-Current version: **v1.1** (December 13, 2026) · [Why this bill](why.md) · [Section-by-Section Analysis](analysis.md) · [Change log](CHANGELOG.md)
+Current version: **v1.2** (December 13, 2026) · [Why this bill](why.md) · [Section-by-Section Analysis](analysis.md) · [Change log](CHANGELOG.md)
 
 Chief Sponsor: ____________
 
@@ -31,7 +31,7 @@ This bill:
 - creates the Public Integrity Commission, whose members are selected by lot from retired judges;
 - grants the commission subpoena, adjudication, and referral powers;
 - provides civil penalties of three times the compensation received, with a $25,000 minimum;
-- makes a government benefit obtained in violation of the act voidable and debars the recipient for five years;
+- makes a government benefit obtained in violation of the act voidable and authorizes the commission to debar the recipient for five years;
 - provides criminal penalties, collateral consequences, and a private right of action; and
 - provides a severability clause.
 
