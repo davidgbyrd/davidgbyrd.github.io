@@ -24,6 +24,10 @@ The parts of the bill that were new in versions 3.1 and 3.2 were put through the
 
 **Why.** The two earlier versions were written quickly and had not been tested. Testing found that several of the new rules could be stepped around by timing, by relabeling money, or by describing a project loosely at the start.
 
+## Section-by-Section Analysis rewritten — December 13, 2026
+
+- The [analysis page](analysis.md) was rewritten for version 3.3. It opens with how the money moves, follows one made-up project through every section, and adds tables for what public money can buy, which earlier commitments survive, and which deadline applies to which lawsuit. The bill text did not change.
+
 ## Section-by-Section Analysis added — December 13, 2026
 
 - A new [page](analysis.md) walks through version 3.2 one section at a time, with a short example for each. The bill text did not change.
